@@ -1,0 +1,236 @@
+{
+ "slug": "pixel_curioso_rof3",
+ "scenes": [
+  {
+   "say": "Solo uno de estos datos es falso. Y te va a costar encontrarlo.",
+   "els": [
+    {
+     "type": "text",
+     "t": "SOLO UNO",
+     "y": 470,
+     "size": 110,
+     "color": "orange",
+     "at": 0.0
+    },
+    {
+     "type": "text",
+     "t": "de estos datos es falso",
+     "y": 610,
+     "size": 76,
+     "at": 0.0
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 820,
+     "size": 64,
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "say": "Uno: GTA 5 vendió más de doscientos treinta millones de copias.",
+   "els": [
+    {
+     "type": "text",
+     "t": "1",
+     "y": 440,
+     "size": 200,
+     "color": "orange",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA 5 vendió más de",
+     "y": 640,
+     "size": 64,
+     "font": "bold",
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "t": "230 MILLONES DE COPIAS",
+     "y": 770,
+     "size": 92,
+     "color": "teal",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "say": "Dos: GTA 6 transcurre en Los Santos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "2",
+     "y": 440,
+     "size": 200,
+     "color": "orange",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 transcurre en",
+     "y": 640,
+     "size": 64,
+     "font": "bold",
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "t": "LOS SANTOS",
+     "y": 770,
+     "size": 92,
+     "color": "teal",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "say": "Tres: GTA 5 ganó más plata que cualquier película de la historia.",
+   "els": [
+    {
+     "type": "text",
+     "t": "3",
+     "y": 440,
+     "size": 200,
+     "color": "orange",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA 5 ganó más plata que",
+     "y": 640,
+     "size": 64,
+     "font": "bold",
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "t": "CUALQUIER PELÍCULA",
+     "y": 770,
+     "size": 92,
+     "color": "teal",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "say": "¿Cuál es el falso? Pausá y escribilo en los comentarios.",
+   "min": 5.0,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁL ES EL FALSO?",
+     "y": 460,
+     "size": 104,
+     "at": 0.1
+    },
+    {
+     "type": "icons",
+     "n": 3,
+     "labels": [
+      "1",
+      "2",
+      "3"
+     ],
+     "lit_idx": [],
+     "y": 700,
+     "at": 0.5
+    },
+    {
+     "type": "text",
+     "t": "Escribí 1, 2 o 3 en los comentarios",
+     "y": 920,
+     "size": 56,
+     "font": "bold",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "say": "El falso es el dos. GTA 6 transcurre en Váis Síti, en el estado ficticio de Leonida.",
+   "els": [
+    {
+     "type": "text",
+     "t": "EL FALSO ES EL",
+     "y": 440,
+     "size": 100,
+     "at": 0.1
+    },
+    {
+     "type": "icons",
+     "n": 3,
+     "labels": [
+      "1",
+      "2",
+      "3"
+     ],
+     "lit_idx": [
+      1
+     ],
+     "y": 660,
+     "at": 0.5
+    },
+    {
+     "type": "text",
+     "t": "Transcurre en Vice City",
+     "y": 880,
+     "size": 56,
+     "font": "bold",
+     "color": "white",
+     "at": 1.8
+    },
+    {
+     "type": "text",
+     "t": "en el estado ficticio de Leonida",
+     "y": 960,
+     "size": 48,
+     "font": "bold",
+     "color": "dim",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "say": "¿Acertaste? Y sí: el tres es real. Para dos mil dieciocho, GTA 5 ya había generado unos seis mil millones de dólares, más que cualquier película.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿ACERTASTE?",
+     "y": 440,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Para 2018, GTA 5 ya había generado",
+     "y": 620,
+     "size": 52,
+     "font": "bold",
+     "color": "white",
+     "at": 1.0
+    },
+    {
+     "type": "text",
+     "t": "US$ 6.000 M",
+     "y": 730,
+     "size": 120,
+     "font": "black",
+     "color": "orange",
+     "at": 1.8
+    },
+    {
+     "type": "text",
+     "t": "más que cualquier película",
+     "y": 840,
+     "size": 52,
+     "font": "bold",
+     "color": "white",
+     "at": 2.6
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "slug": "pixel_curioso_gta6_real_o_falso_1",
+ "scenes": [
+  {
+   "say": "Tres datos de GTA 6. Dos son reales y uno es falso. ¿Lo adivinás?",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 480,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "3 datos de GTA 6",
+     "y": 630,
+     "size": 80,
+     "at": 0.6
+    },
+    {
+     "type": "pop",
+     "t": "UNO ES MENTIRA",
+     "y": 820,
+     "size": 64,
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "say": "Uno: el mapa de GTA 6 es el doble de grande que el de GTA 5.",
+   "els": [
+    {
+     "type": "text",
+     "t": "1",
+     "y": 440,
+     "size": 200,
+     "color": "orange",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "El mapa de GTA 6 es",
+     "y": 640,
+     "size": 64,
+     "font": "bold",
+     "at": 0.5
+    },
+    {
+     "type": "text",
+     "t": "EL DOBLE QUE GTA 5",
+     "y": 760,
+     "size": 96,
+     "color": "teal",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "say": "Dos: Váis Síti, por sí sola, es el doble de grande que Los Santos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "2",
+     "y": 440,
+     "size": 200,
+     "color": "orange",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Vice City, sola, es",
+     "y": 640,
+     "size": 64,
+     "font": "bold",
+     "at": 0.5
+    },
+    {
+     "type": "text",
+     "t": "EL DOBLE QUE LOS SANTOS",
+     "y": 760,
+     "size": 90,
+     "color": "teal",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "say": "Tres: GTA 6 salió con modo online desde el primer día.",
+   "els": [
+    {
+     "type": "text",
+     "t": "3",
+     "y": 440,
+     "size": 200,
+     "color": "orange",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 salió con",
+     "y": 640,
+     "size": 64,
+     "font": "bold",
+     "at": 0.5
+    },
+    {
+     "type": "text",
+     "t": "ONLINE DESDE EL DÍA 1",
+     "y": 760,
+     "size": 96,
+     "color": "teal",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "say": "Pensalo un segundo. ¿Cuál es el falso? Escribilo en los comentarios.",
+   "min": 5.0,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁL ES EL FALSO?",
+     "y": 460,
+     "size": 104,
+     "at": 0.1
+    },
+    {
+     "type": "icons",
+     "n": 3,
+     "lit": 0,
+     "y": 700,
+     "label_off": "?",
+     "at": 0.6,
+     "labels": [
+      "1",
+      "2",
+      "3"
+     ],
+     "lit_idx": []
+    },
+    {
+     "type": "text",
+     "t": "Escribí 1, 2 o 3 en los comentarios",
+     "y": 920,
+     "size": 56,
+     "font": "bold",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "say": "El falso es el tres. GTA 6 salió solo para un jugador. El online que sigue funcionando es el de GTA 5.",
+   "els": [
+    {
+     "type": "text",
+     "t": "EL FALSO ES EL",
+     "y": 440,
+     "size": 100,
+     "at": 0.1
+    },
+    {
+     "type": "icons",
+     "n": 3,
+     "lit": 1,
+     "y": 660,
+     "label_on": "3",
+     "label_off": "",
+     "at": 0.5,
+     "labels": [
+      "1",
+      "2",
+      "3"
+     ],
+     "lit_idx": [
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 salió solo para un jugador",
+     "y": 880,
+     "size": 58,
+     "font": "bold",
+     "at": 1.8
+    },
+    {
+     "type": "text",
+     "t": "El online sigue siendo el de GTA 5",
+     "y": 960,
+     "size": 50,
+     "font": "bold",
+     "color": "dim",
+     "at": 3.2
+    }
+   ]
+  },
+  {
+   "say": "¿Acertaste? Y un dato extra: el mapa es casi tan grande como los de GTA 4, GTA 5 y Red Dead Redemption 2 juntos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿ACERTASTE?",
+     "y": 440,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Dato extra: el mapa es casi tan grande como",
+     "y": 620,
+     "size": 50,
+     "font": "bold",
+     "at": 1.2
+    },
+    {
+     "type": "text",
+     "t": "GTA 4 + GTA 5 + RED DEAD 2",
+     "y": 730,
+     "size": 84,
+     "color": "orange",
+     "at": 2.0
+    },
+    {
+     "type": "text",
+     "t": "juntos",
+     "y": 840,
+     "size": 60,
+     "font": "bold",
+     "at": 2.8
+    },
+    {
+     "type": "text",
+     "t": "Fuentes: Rockstar (vía Edge y TweakTown), Dot Esports",
+     "y": 1020,
+     "size": 32,
+     "font": "bold",
+     "color": "dim",
+     "at": 3.4
+    }
+   ]
+  }
+ ]
+}

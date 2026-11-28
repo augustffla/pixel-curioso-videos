@@ -1,0 +1,173 @@
+{
+ "slug": "pixel_curioso_gta6_40mil_millones",
+ "scenes": [
+  {
+   "say": "Antes de salir, cada persona del planeta ya había visto GTA 6 cinco veces. En promedio.",
+   "els": [
+    {
+     "type": "text",
+     "t": "CADA PERSONA",
+     "y": 440,
+     "size": 110,
+     "at": 0.0
+    },
+    {
+     "type": "text",
+     "t": "DEL PLANETA",
+     "y": 570,
+     "size": 110,
+     "at": 0.0
+    },
+    {
+     "type": "text",
+     "t": "LO VIO 5 VECES",
+     "y": 720,
+     "size": 120,
+     "color": "orange",
+     "at": 0.0
+    },
+    {
+     "type": "pop",
+     "t": "ANTES DE QUE SALIERA",
+     "y": 920,
+     "size": 58,
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "say": "Una semana antes del lanzamiento, YouTube contó cuarenta mil millones de vistas en videos de GTA 6.",
+   "els": [
+    {
+     "type": "text",
+     "t": "Vistas en YouTube antes de salir",
+     "y": 440,
+     "size": 58,
+     "font": "bold",
+     "color": "dim",
+     "at": 0.1
+    },
+    {
+     "type": "count",
+     "to": 40000,
+     "suffix": " M",
+     "y": 620,
+     "size": 160,
+     "color": "orange",
+     "at": 0.6,
+     "dur": 2.4
+    },
+    {
+     "type": "text",
+     "t": "(40 mil millones)",
+     "y": 770,
+     "size": 60,
+     "font": "bold",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "say": "En la Tierra somos unos ocho mil doscientos millones. Hacé la cuenta: casi cinco vistas por persona.",
+   "els": [
+    {
+     "type": "text",
+     "t": "40.000 M de vistas",
+     "y": 460,
+     "size": 84,
+     "color": "orange",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "entre 8.200 M de personas",
+     "y": 590,
+     "size": 84,
+     "color": "teal",
+     "at": 1.6
+    },
+    {
+     "type": "text",
+     "t": "≈ 5 VISTAS",
+     "y": 760,
+     "size": 140,
+     "at": 3.6
+    },
+    {
+     "type": "text",
+     "t": "por cada habitante del planeta",
+     "y": 890,
+     "size": 52,
+     "font": "bold",
+     "at": 4.2
+    }
+   ]
+  },
+  {
+   "say": "Y solo el primer tráiler sumó más de noventa millones de vistas en su primer día. Récord Guinness.",
+   "els": [
+    {
+     "type": "text",
+     "t": "SOLO EL PRIMER TRÁILER",
+     "y": 440,
+     "size": 84,
+     "at": 0.1
+    },
+    {
+     "type": "count",
+     "to": 90,
+     "prefix": "+",
+     "suffix": " MILLONES",
+     "y": 620,
+     "size": 120,
+     "color": "orange",
+     "at": 0.6,
+     "dur": 1.8
+    },
+    {
+     "type": "text",
+     "t": "en 24 horas",
+     "y": 760,
+     "size": 64,
+     "font": "bold",
+     "at": 1.8
+    },
+    {
+     "type": "pop",
+     "t": "RÉCORD GUINNESS",
+     "y": 940,
+     "size": 64,
+     "at": 3.4
+    }
+   ]
+  },
+  {
+   "say": "¿Cuántas de esas vistas son tuyas? Confesá en los comentarios.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTAS",
+     "y": 480,
+     "size": 120,
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "SON TUYAS?",
+     "y": 610,
+     "size": 120,
+     "color": "teal",
+     "at": 0.35
+    },
+    {
+     "type": "text",
+     "t": "Confesá en los comentarios",
+     "y": 770,
+     "size": 60,
+     "font": "bold",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}

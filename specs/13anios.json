@@ -1,0 +1,190 @@
+{
+ "slug": "pixel_curioso_13_anios_espera",
+ "scenes": [
+  {
+   "say": "Si naciste el día que salió GTA 5, hoy ya tenés trece años.",
+   "els": [
+    {
+     "type": "text",
+     "t": "SI NACISTE",
+     "y": 430,
+     "size": 110,
+     "at": 0.0
+    },
+    {
+     "type": "text",
+     "t": "CUANDO SALIÓ GTA 5",
+     "y": 560,
+     "size": 96,
+     "color": "teal",
+     "at": 0.0
+    },
+    {
+     "type": "text",
+     "t": "hoy ya tenés",
+     "y": 700,
+     "size": 70,
+     "font": "bold",
+     "at": 1.6
+    },
+    {
+     "type": "count",
+     "to": 13,
+     "suffix": " AÑOS",
+     "y": 860,
+     "size": 150,
+     "color": "orange",
+     "at": 2.2,
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "say": "GTA 5 salió en septiembre de dos mil trece. GTA 6, en noviembre de dos mil veintiséis. Trece años y dos meses de espera.",
+   "els": [
+    {
+     "type": "text",
+     "t": "GTA 5",
+     "y": 430,
+     "size": 90,
+     "color": "teal",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "septiembre 2013",
+     "y": 530,
+     "size": 64,
+     "font": "bold",
+     "at": 0.5
+    },
+    {
+     "type": "text",
+     "t": "GTA 6",
+     "y": 680,
+     "size": 90,
+     "color": "orange",
+     "at": 2.6
+    },
+    {
+     "type": "text",
+     "t": "noviembre 2026",
+     "y": 780,
+     "size": 64,
+     "font": "bold",
+     "at": 3.0
+    },
+    {
+     "type": "pop",
+     "t": "13 AÑOS Y 2 MESES",
+     "y": 960,
+     "size": 62,
+     "at": 5.0
+    }
+   ]
+  },
+  {
+   "say": "En ese tiempo, GTA 5 vendió más de doscientos treinta millones de copias. Una cada treinta y cinco habitantes del planeta.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MIENTRAS TANTO, GTA 5 VENDIÓ",
+     "y": 430,
+     "size": 64,
+     "at": 0.1
+    },
+    {
+     "type": "count",
+     "to": 230,
+     "prefix": "+",
+     "suffix": " M",
+     "y": 600,
+     "size": 160,
+     "color": "orange",
+     "at": 0.6,
+     "dur": 2.0
+    },
+    {
+     "type": "text",
+     "t": "de copias",
+     "y": 740,
+     "size": 64,
+     "font": "bold",
+     "at": 1.6
+    },
+    {
+     "type": "pop",
+     "t": "1 CADA 35 PERSONAS",
+     "y": 920,
+     "size": 60,
+     "at": 4.2
+    }
+   ]
+  },
+  {
+   "say": "Salió en tres generaciones de consolas, y para dos mil dieciocho ya había generado más plata que cualquier película.",
+   "els": [
+    {
+     "type": "text",
+     "t": "3 GENERACIONES",
+     "y": 440,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "de consolas",
+     "y": 560,
+     "size": 64,
+     "font": "bold",
+     "at": 0.5
+    },
+    {
+     "type": "text",
+     "t": "y más plata que",
+     "y": 720,
+     "size": 64,
+     "font": "bold",
+     "at": 2.6
+    },
+    {
+     "type": "text",
+     "t": "CUALQUIER PELÍCULA",
+     "y": 840,
+     "size": 96,
+     "color": "orange",
+     "at": 3.2
+    }
+   ]
+  },
+  {
+   "say": "¿Cuántos años tenías vos cuando salió GTA 5? Contame en los comentarios.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTOS AÑOS",
+     "y": 480,
+     "size": 110,
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "TENÍAS VOS?",
+     "y": 610,
+     "size": 120,
+     "color": "teal",
+     "at": 0.35
+    },
+    {
+     "type": "text",
+     "t": "Contame en los comentarios",
+     "y": 770,
+     "size": 60,
+     "font": "bold",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}

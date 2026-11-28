@@ -1,0 +1,195 @@
+{
+ "slug": "pixel_curioso_gta6_dias_de_trabajo",
+ "scenes": [
+  {
+   "say": "En Argentina hay que trabajar ocho días para pagar GTA 6. En Uruguay, menos de tres.",
+   "els": [
+    {
+     "type": "text",
+     "t": "EN ARGENTINA:",
+     "y": 440,
+     "size": 96,
+     "at": 0.0
+    },
+    {
+     "type": "text",
+     "t": "8 DÍAS DE TRABAJO",
+     "y": 580,
+     "size": 110,
+     "color": "orange",
+     "at": 0.0
+    },
+    {
+     "type": "text",
+     "t": "para pagar GTA 6",
+     "y": 700,
+     "size": 70,
+     "font": "bold",
+     "at": 0.0
+    },
+    {
+     "type": "pop",
+     "t": "EN URUGUAY, MENOS DE 3",
+     "y": 900,
+     "size": 58,
+     "at": 3.2
+    }
+   ]
+  },
+  {
+   "say": "Hicimos la cuenta con el salario mínimo de cada país, en días hábiles de trabajo.",
+   "els": [
+    {
+     "type": "text",
+     "t": "La cuenta:",
+     "y": 440,
+     "size": 70,
+     "font": "bold",
+     "color": "dim",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "SALARIO MÍNIMO",
+     "y": 580,
+     "size": 110,
+     "color": "teal",
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "t": "en días hábiles de trabajo",
+     "y": 700,
+     "size": 64,
+     "font": "bold",
+     "at": 1.0
+    },
+    {
+     "type": "text",
+     "t": "Precio oficial: US$ 79,99",
+     "y": 840,
+     "size": 54,
+     "font": "bold",
+     "color": "dim",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "say": "Uruguay, dos coma ocho días. Chile, casi tres. México, tres coma tres. Colombia, casi cuatro.",
+   "els": [
+    {
+     "type": "text",
+     "t": "DÍAS PARA PAGARLO",
+     "y": 410,
+     "size": 80,
+     "at": 0.1
+    },
+    {
+     "type": "bar",
+     "label": "Uruguay",
+     "val": 2.8,
+     "max": 8.5,
+     "dec": 1,
+     "suffix": " días",
+     "y": 500,
+     "color": "teal",
+     "at": 0.4
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 2.9,
+     "max": 8.5,
+     "dec": 1,
+     "suffix": " días",
+     "y": 680,
+     "color": "teal",
+     "at": 1.6
+    },
+    {
+     "type": "bar",
+     "label": "México",
+     "val": 3.3,
+     "max": 8.5,
+     "dec": 1,
+     "suffix": " días",
+     "y": 860,
+     "color": "orange",
+     "at": 2.8
+    },
+    {
+     "type": "bar",
+     "label": "Colombia",
+     "val": 3.8,
+     "max": 8.5,
+     "dec": 1,
+     "suffix": " días",
+     "y": 1040,
+     "color": "orange",
+     "at": 4.0
+    }
+   ]
+  },
+  {
+   "say": "Y Argentina: con los impuestos y el sueldo mínimo más bajo de la lista, ocho días y medio.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y ARGENTINA?",
+     "y": 440,
+     "size": 110,
+     "at": 0.1
+    },
+    {
+     "type": "count",
+     "to": 8.5,
+     "dec": 1,
+     "suffix": " DÍAS",
+     "y": 640,
+     "size": 160,
+     "color": "pink",
+     "at": 0.8,
+     "dur": 2.0
+    },
+    {
+     "type": "text",
+     "t": "con impuestos: US$ 96,79",
+     "y": 790,
+     "size": 54,
+     "font": "bold",
+     "color": "dim",
+     "at": 2.4
+    },
+    {
+     "type": "pop",
+     "t": "CASI 3 VECES MÁS QUE URUGUAY",
+     "y": 960,
+     "size": 50,
+     "at": 3.6
+    }
+   ]
+  },
+  {
+   "say": "¿Y en tu país cuántos días son? Dejalo en los comentarios.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 500,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Dejalo en los comentarios",
+     "y": 680,
+     "size": 60,
+     "font": "bold",
+     "at": 0.8
+    }
+   ]
+  }
+ ]
+}

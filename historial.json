@@ -1,0 +1,62 @@
+[
+ {
+  "slug": "pixel_curioso_13_anios_espera",
+  "spec": "specs/13anios.json",
+  "gancho": "Si naciste el día que salió GTA 5, hoy ya tenés trece años.",
+  "formato": "línea de tiempo"
+ },
+ {
+  "slug": "pixel_curioso_costo_gta6_latam",
+  "spec": "specs/long1.json",
+  "gancho": "En Argentina, para jugar GTA 6 necesitás más de cuatro sueldos mínimos. En Estados Unidos, alcanza con medio.",
+  "formato": "video largo países"
+ },
+ {
+  "slug": "pixel_curioso_gta6_precios_mundo",
+  "spec": "specs/precios.json",
+  "gancho": "El mismo GTA 6 puede costar más del doble según el país donde lo compres. ¿Dónde sale más barato?",
+  "formato": "países"
+ },
+ {
+  "slug": "pixel_curioso_gta6_presupuesto",
+  "spec": "specs/presupuesto.json",
+  "gancho": "GTA 6 sería el videojuego más caro de la historia. ¿Cuánto costó hacerlo?",
+  "formato": "escala absurda"
+ },
+ {
+  "slug": "pixel_curioso_gta6_real_o_falso_1",
+  "spec": "specs/realofalso1.json",
+  "gancho": "Tres datos de GTA 6. Dos son reales y uno es falso. ¿Lo adivinás?",
+  "formato": "real o falso"
+ },
+ {
+  "slug": "pixel_curioso_rof2",
+  "spec": "specs/rof2.json",
+  "gancho": "Te apuesto a que no adivinás cuál de estos tres datos de GTA 6 es mentira.",
+  "formato": "real o falso"
+ },
+ {
+  "slug": "pixel_curioso_rof3",
+  "spec": "specs/rof3.json",
+  "gancho": "Solo uno de estos datos es falso. Y te va a costar encontrarlo.",
+  "formato": "real o falso"
+ },
+ {
+  "slug": "pixel_curioso_rof4",
+  "spec": "specs/rof4.json",
+  "gancho": "Uno de estos datos de GTA 6 es mentira. ¿Lo detectás antes del final?",
+  "formato": "real o falso"
+ },
+ {
+  "slug": "pixel_curioso_gta6_dias_de_trabajo",
+  "spec": "specs/salario.json",
+  "gancho": "En Argentina hay que trabajar ocho días para pagar GTA 6. En Uruguay, menos de tres.",
+  "formato": "países"
+ },
+ {
+  "slug": "pixel_curioso_gta6_40mil_millones",
+  "spec": "specs/vistas.json",
+  "gancho": "Antes de salir, cada persona del planeta ya había visto GTA 6 cinco veces. En promedio.",
+  "formato": "escala absurda"
+ }
+]

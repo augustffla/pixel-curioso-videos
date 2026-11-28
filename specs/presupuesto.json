@@ -1,0 +1,227 @@
+{
+ "slug": "pixel_curioso_gta6_presupuesto",
+ "scenes": [
+  {
+   "say": "GTA 6 sería el videojuego más caro de la historia. ¿Cuánto costó hacerlo?",
+   "els": [
+    {
+     "type": "text",
+     "t": "EL VIDEOJUEGO",
+     "y": 440,
+     "size": 104,
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MÁS CARO",
+     "y": 570,
+     "size": 140,
+     "color": "orange",
+     "at": 0.5
+    },
+    {
+     "type": "text",
+     "t": "DE LA HISTORIA",
+     "y": 700,
+     "size": 104,
+     "at": 0.9
+    },
+    {
+     "type": "pop",
+     "t": "¿CUÁNTO COSTÓ?",
+     "y": 900,
+     "size": 64,
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "say": "Los analistas estiman entre mil y mil quinientos millones de dólares. Rockstar nunca confirmó la cifra.",
+   "els": [
+    {
+     "type": "text",
+     "t": "Estimación de analistas",
+     "y": 440,
+     "size": 62,
+     "font": "bold",
+     "color": "dim",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "US$ 1.000 M a",
+     "y": 600,
+     "size": 110,
+     "color": "white",
+     "at": 0.5
+    },
+    {
+     "type": "count",
+     "to": 1500,
+     "prefix": "US$ ",
+     "suffix": " M",
+     "y": 740,
+     "size": 140,
+     "color": "orange",
+     "at": 1.0,
+     "dur": 2.2
+    },
+    {
+     "type": "text",
+     "t": "Rockstar nunca lo confirmó",
+     "y": 900,
+     "size": 52,
+     "font": "bold",
+     "color": "dim",
+     "at": 3.4
+    }
+   ]
+  },
+  {
+   "say": "Para comparar: GTA 5 costó unos doscientos sesenta y cinco millones. Y Cyberpunk, unos cuatrocientos treinta y seis.",
+   "els": [
+    {
+     "type": "text",
+     "t": "COSTO DE DESARROLLO",
+     "y": 430,
+     "size": 76,
+     "at": 0.1
+    },
+    {
+     "type": "bar",
+     "label": "GTA 5 (2013)",
+     "val": 265,
+     "max": 1500,
+     "y": 560,
+     "color": "teal",
+     "prefix": "US$ ",
+     "suffix": " M",
+     "at": 0.6
+    },
+    {
+     "type": "bar",
+     "label": "Cyberpunk 2077",
+     "val": 436,
+     "max": 1500,
+     "y": 760,
+     "color": "orange",
+     "prefix": "US$ ",
+     "suffix": " M",
+     "at": 2.6
+    },
+    {
+     "type": "bar",
+     "label": "GTA 6 (estimación más alta)",
+     "val": 1500,
+     "max": 1500,
+     "y": 960,
+     "color": "pink",
+     "prefix": "US$ ",
+     "suffix": " M",
+     "at": 4.6
+    }
+   ]
+  },
+  {
+   "say": "O sea que, con la estimación más alta, alcanzaba para hacer tres Cyberpunk.",
+   "els": [
+    {
+     "type": "text",
+     "t": "CON ESA PLATA",
+     "y": 440,
+     "size": 104,
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "alcanzaba para hacer",
+     "y": 560,
+     "size": 60,
+     "font": "bold",
+     "at": 0.5
+    },
+    {
+     "type": "icons",
+     "n": 3,
+     "lit": 3,
+     "y": 780,
+     "label_on": "2077",
+     "at": 1.2
+    },
+    {
+     "type": "text",
+     "t": "3 CYBERPUNK",
+     "y": 980,
+     "size": 110,
+     "color": "teal",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "say": "¿Y valió la pena? Su mapa es el doble de grande que el de GTA 5.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿VALIÓ LA PENA?",
+     "y": 440,
+     "size": 100,
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "El mapa de GTA 6 es",
+     "y": 600,
+     "size": 60,
+     "font": "bold",
+     "at": 1.0
+    },
+    {
+     "type": "text",
+     "t": "EL DOBLE QUE GTA 5",
+     "y": 720,
+     "size": 100,
+     "color": "orange",
+     "at": 1.6
+    },
+    {
+     "type": "text",
+     "t": "y el triple que Red Dead Redemption 2",
+     "y": 850,
+     "size": 50,
+     "font": "bold",
+     "color": "dim",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "say": "¿Vos qué decís, valió lo que costó? Te leo en los comentarios.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿VALIÓ LO",
+     "y": 500,
+     "size": 120,
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "QUE COSTÓ?",
+     "y": 640,
+     "size": 120,
+     "color": "teal",
+     "at": 0.35
+    },
+    {
+     "type": "text",
+     "t": "Te leo en los comentarios",
+     "y": 800,
+     "size": 58,
+     "font": "bold",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}

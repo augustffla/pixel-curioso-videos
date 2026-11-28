@@ -1,0 +1,236 @@
+{
+ "slug": "pixel_curioso_rof4",
+ "scenes": [
+  {
+   "say": "Uno de estos datos de GTA 6 es mentira. ¿Lo detectás antes del final?",
+   "els": [
+    {
+     "type": "text",
+     "t": "UNO ES MENTIRA",
+     "y": 470,
+     "size": 110,
+     "color": "orange",
+     "at": 0.0
+    },
+    {
+     "type": "text",
+     "t": "¿lo detectás?",
+     "y": 610,
+     "size": 76,
+     "at": 0.0
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 820,
+     "size": 64,
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "say": "Uno: la edición estándar de GTA 6 sale cincuenta y nueve con noventa y nueve dólares.",
+   "els": [
+    {
+     "type": "text",
+     "t": "1",
+     "y": 440,
+     "size": 200,
+     "color": "orange",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "La edición estándar sale",
+     "y": 640,
+     "size": 64,
+     "font": "bold",
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "t": "US$ 59,99",
+     "y": 770,
+     "size": 92,
+     "color": "teal",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "say": "Dos: la saga GTA ya vendió casi cuatrocientos setenta y cinco millones de juegos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "2",
+     "y": 440,
+     "size": 200,
+     "color": "orange",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "La saga GTA ya vendió casi",
+     "y": 640,
+     "size": 64,
+     "font": "bold",
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "t": "475 MILLONES",
+     "y": 770,
+     "size": 92,
+     "color": "teal",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "say": "Tres: Váis Síti está inspirada en Miami.",
+   "els": [
+    {
+     "type": "text",
+     "t": "3",
+     "y": 440,
+     "size": 200,
+     "color": "orange",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Vice City está inspirada en",
+     "y": 640,
+     "size": 64,
+     "font": "bold",
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "t": "MIAMI",
+     "y": 770,
+     "size": 92,
+     "color": "teal",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "say": "¿Cuál es el falso? Pausá y escribilo en los comentarios.",
+   "min": 5.0,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁL ES EL FALSO?",
+     "y": 460,
+     "size": 104,
+     "at": 0.1
+    },
+    {
+     "type": "icons",
+     "n": 3,
+     "labels": [
+      "1",
+      "2",
+      "3"
+     ],
+     "lit_idx": [],
+     "y": 700,
+     "at": 0.5
+    },
+    {
+     "type": "text",
+     "t": "Escribí 1, 2 o 3 en los comentarios",
+     "y": 920,
+     "size": 56,
+     "font": "bold",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "say": "El falso es el uno. La edición estándar sale setenta y nueve con noventa y nueve dólares, veinte más.",
+   "els": [
+    {
+     "type": "text",
+     "t": "EL FALSO ES EL",
+     "y": 440,
+     "size": 100,
+     "at": 0.1
+    },
+    {
+     "type": "icons",
+     "n": 3,
+     "labels": [
+      "1",
+      "2",
+      "3"
+     ],
+     "lit_idx": [
+      0
+     ],
+     "y": 660,
+     "at": 0.5
+    },
+    {
+     "type": "text",
+     "t": "Sale US$ 79,99",
+     "y": 880,
+     "size": 56,
+     "font": "bold",
+     "color": "white",
+     "at": 1.8
+    },
+    {
+     "type": "text",
+     "t": "veinte dólares más",
+     "y": 960,
+     "size": 48,
+     "font": "bold",
+     "color": "dim",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "say": "¿Acertaste? Con los casi cuatrocientos setenta y cinco millones de juegos vendidos, GTA es una de las sagas más vendidas de la historia.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿ACERTASTE?",
+     "y": 440,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "La saga GTA ya vendió casi",
+     "y": 620,
+     "size": 52,
+     "font": "bold",
+     "color": "white",
+     "at": 1.0
+    },
+    {
+     "type": "text",
+     "t": "475 MILLONES",
+     "y": 730,
+     "size": 120,
+     "font": "black",
+     "color": "orange",
+     "at": 1.8
+    },
+    {
+     "type": "text",
+     "t": "de juegos en todo el mundo",
+     "y": 840,
+     "size": 52,
+     "font": "bold",
+     "color": "white",
+     "at": 2.6
+    }
+   ]
+  }
+ ]
+}
