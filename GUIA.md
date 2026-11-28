@@ -21,6 +21,11 @@ Motor: `cd motor && python3 engine.py ../specs/X.json ../out/X` (vertical). `eng
 Mirá `motor/ejemplo_make_specs.py` y `specs/*.json` para el formato de los specs y los elementos (text, count, bar, pop, icons).
 El contenido va entre y≈380 y y≈1180 (abajo está el sol). El texto del gancho se ve desde el primer cuadro.
 
+## Fondos de video (gameplay real)
+- `clips/` tiene 72 clips verticales de 8 s, sin audio, de gameplay de GTA 6 grabado por un amigo de Augusto (paseo libre y manejo; sin misiones, cinemáticas ni violencia). `clips/index.json` los lista con etiquetas: manejo, autopista, puente, agua, barrio, ciudad, casas, muelle, caminar, atardecer, calle, industrial, deportivo, skyline, negocios.
+- El motor los usa solo: cada escena toma un clip distinto, oscurecido y con tinte violeta. En el spec, `"bg_tags": ["manejo","atardecer"]` prioriza etiquetas que vayan con el tema; `"clip": "c010.mp4"` en una escena fuerza un clip; `"bg": "synthwave"` vuelve al fondo animado viejo.
+- Usar los clips en TODOS los Shorts y variar las etiquetas entre videos para que no se repitan siempre los mismos.
+
 ## Pasos
 1. **Estadísticas.** Con las herramientas de Metricool (blogId 8415052) mirá vistas, likes y comentarios por video de YouTube y TikTok de los últimos 14 días. Identificá qué formatos y temas rinden más (ver `historial.json`, campo `formato`).
 2. **Contexto.** Buscá en la web noticias de GTA 6 de los últimos días (actualizaciones, récords, ventas, precios) por si hay un tema fresco. Si las herramientas dejan leer comentarios y alguno pide algo realmente interesante y verificable, consideralo; si no, seguí sin comentarios.

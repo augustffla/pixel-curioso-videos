@@ -121,8 +121,15 @@ def draw_el(d, e, t):
             lab = e["labels"][i] if "labels" in e else e.get("label_on" if on else "label_off", "")
             if r > 30 and lab: d.text((cx, e["y"]), lab, font=F(int(r * 0.7)), fill=(255, 255, 255, 255), anchor="mm")
 
-def frame(scene, t, gt, dur):
-    im = draw_bg(gt).convert("RGBA")
+def vid_bg(raw):
+    a = np.frombuffer(raw, np.uint8).reshape(H, W, 3).astype(np.float32)
+    y = np.linspace(0, 1, H)[:, None, None]
+    shade = 0.42 - 0.12 * np.abs(y - 0.45)          # oscurece, un poco más arriba y abajo
+    a = a * shade + np.array([48, 12, 70]) * 0.30     # tinte violeta de la marca
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+
+def frame(scene, t, gt, dur, bg=None):
+    im = (bg if bg is not None else draw_bg(gt)).convert("RGBA")
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     first = abs(gt - t) < 1e-6  # this is the first scene
     for e in scene["els"]:
@@ -139,8 +146,14 @@ def render_scene(args):
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                           "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "18", "-preset", "veryfast",
                           "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
+    rd = None
+    if scene.get("_bg"):
+        rd = subprocess.Popen(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-i", scene["_bg"], "-vf", f"scale={W}:{H}:flags=bicubic,fps={FPS}",
+                               "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     for i in range(n):
-        t = i / FPS; p.stdin.write(frame(scene, t, start + t, dur).tobytes())
+        t = i / FPS; bg = vid_bg(rd.stdout.read(W * H * 3)) if rd else None
+        p.stdin.write(frame(scene, t, start + t, dur, bg).tobytes())
+    if rd: rd.kill()
     p.stdin.close()
     if p.wait() == 0: os.replace(tmp, out)
     return out
@@ -198,9 +211,24 @@ def music(dur, path):
     pcm = (out * 32767).astype(np.int16); st = np.repeat(pcm[:, None], 2, axis=1)
     with wave.open(path, "wb") as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(st.tobytes())
 
+CLIPS = os.environ.get("PC_CLIPS", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "clips"))
+def assign_clips(spec):
+    """Fondo de video: spec["bg"] = "clips" (default si hay biblioteca) o "synthwave".
+    spec["bg_tags"] = ["manejo", ...] prioriza clips con esas etiquetas. Cada escena usa un clip distinto."""
+    import random
+    idx_path = os.path.join(CLIPS, "index.json")
+    if spec.get("bg", "clips") != "clips" or not os.path.exists(idx_path): return
+    idx = json.load(open(idx_path)); rnd = random.Random(spec["slug"])
+    want = set(spec.get("bg_tags", []))
+    pool = [e for e in idx if want & set(e["tags"])] or idx
+    rnd.shuffle(pool); rest = [e for e in idx if e not in pool]; rnd.shuffle(rest); pool += rest
+    for i, sc in enumerate(spec["scenes"]):
+        sc["_bg"] = os.path.join(CLIPS, sc.get("clip") or pool[i % len(pool)]["file"])
+
 def main(spec_path, outdir):
     spec = json.load(open(spec_path)); outdir = os.path.abspath(outdir); os.makedirs(outdir, exist_ok=True)
     lines = [s["say"] for s in spec["scenes"]]
+    assign_clips(spec)
     durs_v = tts(lines, outdir)
     durs = [max(s.get("min", 4.0), dv + 0.75) for s, dv in zip(spec["scenes"], durs_v)]
     starts = [sum(durs[:i]) for i in range(len(durs))]; total = sum(durs)
