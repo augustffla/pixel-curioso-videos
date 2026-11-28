@@ -306,7 +306,8 @@
 "tags": [
 "barrio",
 "caminar",
-"autos"
+"autos",
+"interfaz"
 ],
 "fuente": "GTA 6 clip.mp4",
 "inicio": 270
@@ -316,7 +317,8 @@
 "tags": [
 "manejo",
 "ciudad",
-"negocios"
+"negocios",
+"interfaz"
 ],
 "fuente": "GTA 6 clip.mp4",
 "inicio": 275
@@ -592,7 +594,8 @@
 "manejo",
 "autopista",
 "puente",
-"ciudad"
+"ciudad",
+"interfaz"
 ],
 "fuente": "GTA 6 clip 1.mp4",
 "inicio": 150

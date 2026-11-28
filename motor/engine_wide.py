@@ -63,6 +63,7 @@ def text(d, s, y, size, fill, t, bold=False, glow=True, x=None, anchor="mm"):
     d.text((xx, y + dy), s, font=f, fill=fill + (a,), anchor=anchor)
 
 def draw_el(d, e, t):
+    if t > e.get("until", 1e9): return
     lt = lambda dur=0.35: clamp((t - e.get("at", 0)) / dur)
     typ = e["type"]; col = C.get(e.get("color", "white"), C["white"])
     if typ == "text":
@@ -95,8 +96,15 @@ def draw_el(d, e, t):
             d.rounded_rectangle([W / 2 - tw / 2, e["y"] - 52 * k, W / 2 + tw / 2, e["y"] + 52 * k], int(52 * k), fill=C["pink"] + (235,))
             d.text((W / 2, e["y"]), e["t"], font=f, fill=(255, 255, 255, 255), anchor="mm")
 
-def frame(scene, t, gt, dur):
-    im = draw_bg(gt).convert("RGBA")
+def vid_bg(raw):
+    a = np.frombuffer(raw, np.uint8).reshape(H, W, 3).astype(np.float32)
+    x = np.linspace(-1, 1, W)[None, :, None]; y = np.linspace(-1, 1, H)[:, None, None]
+    shade = 0.46 - 0.16 * (x ** 2 + y ** 2) / 2          # viñeta suave
+    a = a * shade + np.array([48, 12, 70]) * 0.28
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+
+def frame(scene, t, gt, dur, bg=None):
+    im = (bg if bg is not None else draw_bg(gt)).convert("RGBA")
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     first = abs(gt - t) < 1e-6
     for e in scene["els"]:
@@ -115,8 +123,14 @@ def render_scene(args):
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                           "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "20", "-preset", "veryfast",
                           "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
+    rd = None
+    if scene.get("_bg"):
+        rd = subprocess.Popen(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-i", scene["_bg"], "-vf", f"scale={W}:{H}:flags=bicubic,fps={FPS}",
+                               "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     for i in range(n):
-        t = i / FPS; p.stdin.write(frame(scene, t, start + t, dur).tobytes())
+        t = i / FPS; bg = vid_bg(rd.stdout.read(W * H * 3)) if rd else None
+        p.stdin.write(frame(scene, t, start + t, dur, bg).tobytes())
+    if rd: rd.kill()
     p.stdin.close()
     if p.wait() == 0:
         os.replace(tmp, out); open(out + ".key", "w").write(json.dumps([scene, round(dur, 2)]))
@@ -177,12 +191,30 @@ def level(a, rms=0.09, peak=0.85):
     a = a * (rms / r); m = np.abs(a).max()
     return a * (peak / m) if m > peak else a
 
+CLIPS = os.environ.get("PC_CLIPS_H", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "clips_h"))
+def assign_clips(spec):
+    import random
+    ip = os.path.join(CLIPS, "index.json")
+    if spec.get("bg", "clips") != "clips" or not os.path.exists(ip): return
+    idx = json.load(open(ip)); rnd = random.Random(spec["slug"]); want = set(spec.get("bg_tags", []))
+    if "sensible" not in want and not os.environ.get("PC_NOFILTER"): idx = [e for e in idx if "sensible" not in e["tags"] and "interfaz" not in e["tags"]]
+    pool = [e for e in idx if want & set(e["tags"])] or idx[:]; rnd.shuffle(pool)
+    rest = [e for e in idx if e not in pool]; rnd.shuffle(rest); pool += rest
+    for i, sc in enumerate(spec["scenes"]):
+        sc["_bg"] = os.path.join(CLIPS, sc.get("clip") or pool[i % len(pool)]["file"])
+
 def main(spec_path, outdir, voice_only=False):
     spec = json.load(open(spec_path)); outdir = os.path.abspath(outdir); os.makedirs(outdir, exist_ok=True)
     lines = [s["say"] for s in spec["scenes"]]
+    assign_clips(spec)
     durs_v = tts(lines, outdir)
     if voice_only:
         verify(lines, outdir); print("VOZ TOTAL", round(sum(durs_v) / 60, 2), "min"); return
+    for s_, dv in zip(spec["scenes"], durs_v):
+        if s_.get("cd"):  # cuenta regresiva 3-2-1 después de la voz
+            for k, n_ in enumerate("321"):
+                s_["els"].append({"type": "text", "t": n_, "y": 820, "size": 170, "color": "orange", "at": dv + 0.4 + k, "until": dv + 1.35 + k})
+            s_["min"] = dv + 3.6
     durs = [max(s.get("min", 5.0), dv + 0.9) for s, dv in zip(spec["scenes"], durs_v)]
     starts = [sum(durs[:i]) for i in range(len(durs))]; total = sum(durs)
     jobs = [(s, d, st, f"{outdir}/scene_{i}.mp4") for i, (s, d, st) in enumerate(zip(spec["scenes"], durs, starts))]

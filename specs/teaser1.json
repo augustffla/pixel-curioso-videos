@@ -1,0 +1,131 @@
+{
+ "slug": "pixel_curioso_teaser_anios",
+ "bg_tags": [
+  "atardecer",
+  "barrio"
+ ],
+ "scenes": [
+  {
+   "say": "Este dato de GTA 6 parece obvio. Pero ojo.",
+   "els": [
+    {
+     "type": "text",
+     "t": "PARECE OBVIO…",
+     "y": 470,
+     "size": 100,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "pero ojo",
+     "y": 600,
+     "size": 76,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 800,
+     "at": 2.2,
+     "size": 62
+    }
+   ]
+  },
+  {
+   "say": "Entre GTA 5 y GTA 6 pasaron diez años. ¿Real o falso? Pensalo.",
+   "min": 6.0,
+   "els": [
+    {
+     "type": "text",
+     "t": "Entre GTA 5 y GTA",
+     "y": 540,
+     "size": 78,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "6 pasaron 10 años",
+     "y": 650,
+     "size": 78,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 840,
+     "at": 2.5,
+     "size": 62
+    }
+   ]
+  },
+  {
+   "say": "Falso. Pasaron trece años y dos meses.",
+   "els": [
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 450,
+     "at": 0.2,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "13 AÑOS Y 2 MESES",
+     "y": 660,
+     "size": 84,
+     "color": "orange",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "sept. 2013 → nov. 2026",
+     "y": 780,
+     "size": 58,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Este es uno de los dieciséis datos del video completo en el canal. ¿Te animás con los otros quince?",
+   "min": 5.0,
+   "els": [
+    {
+     "type": "text",
+     "t": "1 DE 16 DATOS",
+     "y": 470,
+     "size": 110,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el video completo está en el canal",
+     "y": 620,
+     "size": 58,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "¿TE ANIMÁS CON LOS OTROS 15?",
+     "y": 820,
+     "at": 4.0,
+     "size": 48
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "slug": "pixel_curioso_teaser_protagonista",
+ "bg_tags": [
+  "ciudad",
+  "puente"
+ ],
+ "scenes": [
+  {
+   "say": "A ver si sabés esto de GTA 6.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿SABÉS ESTO",
+     "y": 470,
+     "size": 100,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DE GTA 6?",
+     "y": 600,
+     "size": 76,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 800,
+     "at": 2.2,
+     "size": 62
+    }
+   ]
+  },
+  {
+   "say": "GTA 6 tiene un solo protagonista. ¿Real o falso? Pensalo.",
+   "min": 6.0,
+   "els": [
+    {
+     "type": "text",
+     "t": "GTA 6 tiene un",
+     "y": 540,
+     "size": 78,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "solo protagonista",
+     "y": 650,
+     "size": 78,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 840,
+     "at": 2.5,
+     "size": 62
+    }
+   ]
+  },
+  {
+   "say": "Falso. Tiene dos protagonistas: Yéison y Lucía.",
+   "els": [
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 450,
+     "at": 0.2,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "SON DOS",
+     "y": 660,
+     "size": 84,
+     "color": "orange",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Jason y Lucía",
+     "y": 780,
+     "size": 58,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Este es uno de los dieciséis datos del video completo en el canal. ¿Te animás con los otros quince?",
+   "min": 5.0,
+   "els": [
+    {
+     "type": "text",
+     "t": "1 DE 16 DATOS",
+     "y": 470,
+     "size": 110,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el video completo está en el canal",
+     "y": 620,
+     "size": 58,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "¿TE ANIMÁS CON LOS OTROS 15?",
+     "y": 820,
+     "at": 4.0,
+     "size": 48
+    }
+   ]
+  }
+ ]
+}
