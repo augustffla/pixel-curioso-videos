@@ -220,6 +220,7 @@ def assign_clips(spec):
     if spec.get("bg", "clips") != "clips" or not os.path.exists(idx_path): return
     idx = json.load(open(idx_path)); rnd = random.Random(spec["slug"])
     want = set(spec.get("bg_tags", []))
+    if "sensible" not in want: idx = [e for e in idx if "sensible" not in e["tags"] and "interfaz" not in e["tags"]]
     pool = [e for e in idx if want & set(e["tags"])] or idx
     rnd.shuffle(pool); rest = [e for e in idx if e not in pool]; rnd.shuffle(rest); pool += rest
     for i, sc in enumerate(spec["scenes"]):
