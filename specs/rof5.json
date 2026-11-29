@@ -1,0 +1,241 @@
+{
+ "slug": "pixel_curioso_rof5",
+ "scenes": [
+  {
+   "say": "Dos de estos datos de GTA 6 son reales y uno es mentira. ¿Cuál es?",
+   "els": [
+    {
+     "type": "text",
+     "t": "DOS SON REALES",
+     "y": 470,
+     "size": 110,
+     "color": "orange",
+     "at": 0.0
+    },
+    {
+     "type": "text",
+     "t": "y uno es mentira",
+     "y": 610,
+     "size": 76,
+     "at": 0.0
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 820,
+     "size": 64,
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "say": "Uno: en GTA 6 hay huracanes y tormentas tropicales.",
+   "els": [
+    {
+     "type": "text",
+     "t": "1",
+     "y": 440,
+     "size": 200,
+     "color": "orange",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "En GTA 6 hay",
+     "y": 640,
+     "size": 64,
+     "font": "bold",
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "t": "HURACANES",
+     "y": 770,
+     "size": 92,
+     "color": "teal",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "say": "Dos: el juego tiene más de ciento setenta especies de animales.",
+   "els": [
+    {
+     "type": "text",
+     "t": "2",
+     "y": 440,
+     "size": 200,
+     "color": "orange",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "El juego tiene más de",
+     "y": 640,
+     "size": 64,
+     "font": "bold",
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "t": "170 ESPECIES",
+     "y": 770,
+     "size": 92,
+     "color": "teal",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "say": "Tres: antes de salir, GTA 6 vendió tres millones de copias.",
+   "els": [
+    {
+     "type": "text",
+     "t": "3",
+     "y": 440,
+     "size": 200,
+     "color": "orange",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Antes de salir vendió",
+     "y": 640,
+     "size": 64,
+     "font": "bold",
+     "at": 0.4
+    },
+    {
+     "type": "text",
+     "t": "3 MILLONES",
+     "y": 770,
+     "size": 92,
+     "color": "teal",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "say": "¿Cuál es el falso? Pausá y escribilo en los comentarios.",
+   "min": 5.0,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁL ES EL FALSO?",
+     "y": 460,
+     "size": 104,
+     "at": 0.1
+    },
+    {
+     "type": "icons",
+     "n": 3,
+     "labels": [
+      "1",
+      "2",
+      "3"
+     ],
+     "lit_idx": [],
+     "y": 700,
+     "at": 0.5
+    },
+    {
+     "type": "text",
+     "t": "Escribí 1, 2 o 3 en los comentarios",
+     "y": 920,
+     "size": 56,
+     "font": "bold",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "say": "El falso es el tres. Antes de salir ya había vendido treinta y dos millones y medio de copias. Más de diez veces más.",
+   "els": [
+    {
+     "type": "text",
+     "t": "EL FALSO ES EL",
+     "y": 440,
+     "size": 100,
+     "at": 0.1
+    },
+    {
+     "type": "icons",
+     "n": 3,
+     "labels": [
+      "1",
+      "2",
+      "3"
+     ],
+     "lit_idx": [
+      2
+     ],
+     "y": 660,
+     "at": 0.5
+    },
+    {
+     "type": "text",
+     "t": "Vendió 32,5 millones antes de salir",
+     "y": 880,
+     "size": 56,
+     "font": "bold",
+     "color": "white",
+     "at": 1.8
+    },
+    {
+     "type": "text",
+     "t": "más de diez veces más",
+     "y": 960,
+     "size": 48,
+     "font": "bold",
+     "color": "dim",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "say": "¿Acertaste? Treinta y dos millones y medio de copias antes del lanzamiento es un récord en todas las plataformas.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿ACERTASTE?",
+     "y": 440,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Antes del lanzamiento vendió",
+     "y": 620,
+     "size": 52,
+     "font": "bold",
+     "color": "white",
+     "at": 1.0
+    },
+    {
+     "type": "text",
+     "t": "32,5 MILLONES",
+     "y": 730,
+     "size": 120,
+     "font": "black",
+     "color": "orange",
+     "at": 1.8
+    },
+    {
+     "type": "text",
+     "t": "récord en todas las plataformas",
+     "y": 840,
+     "size": 52,
+     "font": "bold",
+     "color": "white",
+     "at": 2.6
+    }
+   ]
+  }
+ ],
+ "bg_tags": [
+  "agua",
+  "atardecer",
+  "muelle"
+ ]
+}
