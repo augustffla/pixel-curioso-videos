@@ -62,7 +62,7 @@ El contenido va entre y≈380 y y≈1180 (abajo está el sol). El texto del ganc
 - Capítulos: poner `"chapter": "Nombre"` en la escena que abre cada bloque; el motor escribe `capitulos.txt` (va al final de la descripción, el primero es 00:00).
 - Re-encodear a < 100 MB: `ffmpeg -i X.mp4 -c:v libx264 -crf 24 -maxrate 2200k -bufsize 4400k -preset veryfast -c:a aac -b:a 128k out.mp4`.
 - **3 miniaturas**: escribir `mini.json` (ver docstring de `motor/miniaturas.py`) y correr `python3 motor/miniaturas.py mini.json out/L`. Tres enfoques distintos (A: tema + sellos, B: pregunta, C: número/desafío). Máx. ~4 palabras grandes por línea. Mirar las 3 imágenes antes de seguir.
-- **3 títulos** distintos (< 70 caracteres, gancho al principio, sin #shorts).
+- **3 títulos** distintos (< 70 caracteres, gancho al principio, sin #shorts). **El título NUNCA repite el texto de la miniatura**: la miniatura y el título se complementan (ej. miniatura "¿MÁS O MENOS?" → título "Creí que sabía todo de GTA 6… hasta que vi estos números"). Nada de estadísticas inventadas en el título ("1 de cada 10…").
 - Programar en Metricool: youtubeData type "video", title = título A, `videoThumbnailUrl` = raw URL de miniatura_A.jpg (subirla a la rama media junto al video), madeForKids false, category "GAMING". text = descripción (2–3 oraciones + pregunta + capítulos + #gta6 #gtavi).
 - **Entrega a Augusto**: crear subcarpeta "AAAA-MM-DD <tema>" dentro de la carpeta de Drive y subir miniatura_A/B/C.jpg y titulos.txt (3 títulos + descripción) con create_file (cada archivo < 3 MB). Él carga B y C en la prueba A/B de YouTube.
 
