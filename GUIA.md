@@ -66,7 +66,7 @@ El contenido va entre y≈380 y y≈1180 (abajo está el sol). El texto del ganc
   Los prompts 2 y 3 empiezan con "Ahora otra miniatura distinta, mismo formato 16:9 y mismo estilo…" para que Augusto los pegue en la misma conversación.
 - **3 títulos** distintos (< 70 caracteres, gancho al principio, sin #shorts). **El título NUNCA repite el texto de la miniatura**: la miniatura y el título se complementan (ej. miniatura "¿MÁS O MENOS?" → título "Creí que sabía todo de GTA 6… hasta que vi estos números"). Nada de estadísticas inventadas en el título ("1 de cada 10…").
 - Programar en Metricool: youtubeData type "video", title = título A, SIN `videoThumbnailUrl` (Augusto pone la de Gemini), madeForKids false, category "GAMING". text = descripción (2–3 oraciones + pregunta + capítulos + #gta6 #gtavi).
-- **Entrega a Augusto**: crear subcarpeta "AAAA-MM-DD <tema>" dentro de la carpeta de Drive y subir miniatura_A/B/C.jpg y titulos.txt (3 títulos + descripción) con create_file (cada archivo < 3 MB). Él carga B y C en la prueba A/B de YouTube.
+- **Entrega a Augusto**: crear en la carpeta de Drive un archivo "AAAA-MM-DD <tema>.txt" (create_file) con los 3 títulos, los 3 prompts de Gemini y la descripción. Poner también los 3 títulos y los 3 prompts completos en el resumen final (va a la notificación). Él genera las miniaturas en Gemini, cambia la miniatura y arma la prueba A/B.
 
 ## Si algo falla
 - Metricool rechaza el post: no reintentar a ciegas; corregir el campo que indica el error una vez, y si sigue fallando, informarlo en el resumen.
