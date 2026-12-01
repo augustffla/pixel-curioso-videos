@@ -217,6 +217,10 @@ def main(spec_path, outdir, voice_only=False):
             s_["min"] = dv + 3.6
     durs = [max(s.get("min", 5.0), dv + 0.9) for s, dv in zip(spec["scenes"], durs_v)]
     starts = [sum(durs[:i]) for i in range(len(durs))]; total = sum(durs)
+    caps = [(st, sc["chapter"]) for st, sc in zip(starts, spec["scenes"]) if sc.get("chapter")]
+    if caps:
+        if caps[0][0] > 0.5: caps.insert(0, (0, "Intro"))
+        open(f"{outdir}/capitulos.txt", "w").write("".join(f"{int(st//60):02d}:{int(st%60):02d} {n}\n" for st, n in caps))
     jobs = [(s, d, st, f"{outdir}/scene_{i}.mp4") for i, (s, d, st) in enumerate(zip(spec["scenes"], durs, starts))]
     with ProcessPoolExecutor() as ex: list(ex.map(render_scene, jobs))
     open(f"{outdir}/list.txt", "w").write("".join(f"file 'scene_{i}.mp4'\n" for i in range(len(jobs))))

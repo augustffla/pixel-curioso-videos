@@ -1,6 +1,6 @@
 # Pixel Curioso — guía de la corrida diaria
 
-Canal de Shorts de curiosidades animadas sobre GTA 6 (YouTube + TikTok), en español rioplatense neutro.
+Canal de Shorts de curiosidades animadas sobre GTA 6 (solo YouTube; TikTok pausado hasta que Augusto diga), en español rioplatense neutro.
 Dueño: Augusto (Montevideo, GMT-3). La corrida es 100 % automática: nadie revisa los videos antes de publicarse,
 así que los controles de calidad de esta guía son obligatorios.
 
@@ -8,7 +8,9 @@ así que los controles de calidad de esta guía son obligatorios.
 - Metricool: marca **Pixel Curioso**, blogId **8415052** (YouTube UCb2n6lPk3HKN2nSppzsIuqQ + TikTok). Zona horaria America/Montevideo.
   NUNCA publicar en otra marca (Somos.rein = 7321384 y August = 8415042 son de otros proyectos).
 - Repositorio: augustffla/pixel-curioso-videos. Rama `main` = motor, specs, historial. Rama `media` = archivos temporales para Metricool.
-- Horarios: 2 Shorts por día, 12:00 y 20:00 (Montevideo).
+- Por día: **1 video largo (17:00) + 2 Shorts (12:00 y 20:00)**, Montevideo, siempre para el día siguiente. Los Shorts tratan temas que NO tienen nada que ver con el largo del día.
+- Drive de entregas a Augusto: carpeta "Pixel Curioso - videos" id `1im_GOsirYlgx4itv1HG_9IIx2_a9mLl9`.
+- `aprendizajes.md`: lo que se aprendió de las estadísticas. Leerlo al empezar y actualizarlo al terminar. Cada día tiene que salir mejor que el anterior.
 
 ## Preparación del entorno
 ```
@@ -27,9 +29,9 @@ El contenido va entre y≈380 y y≈1180 (abajo está el sol). El texto del ganc
 - Usar los clips en TODOS los Shorts y variar las etiquetas entre videos para que no se repitan siempre los mismos.
 
 ## Pasos
-1. **Estadísticas.** Con las herramientas de Metricool (blogId 8415052) mirá vistas, likes y comentarios por video de YouTube y TikTok de los últimos 14 días. Identificá qué formatos y temas rinden más (ver `historial.json`, campo `formato`).
+1. **Estadísticas.** Con las herramientas de Metricool (blogId 8415052) mirá vistas, likes y comentarios por video de YouTube de los últimos 14 días. Identificá qué formatos y temas rinden más (ver `historial.json`, campo `formato`).
 2. **Contexto.** Buscá en la web noticias de GTA 6 de los últimos días (actualizaciones, récords, ventas, precios) por si hay un tema fresco. Si las herramientas dejan leer comentarios y alguno pide algo realmente interesante y verificable, consideralo; si no, seguí sin comentarios.
-3. **Elegir 2 ideas.** Priorizá el formato que mejor rinde (hoy: "¿Real o falso?" y comparaciones entre países latinos), pero alterná: no dos videos iguales el mismo día. No repetir temas ni datos de `historial.json`. Ideas de reserva en el banco: precios por país, escala absurda, real vs juego (Vice City vs Miami), récords.
+3. **Elegir 3 ideas** (1 largo + 2 Shorts de temas distintos al largo). Priorizá el formato que mejor rinde (hoy: "¿Real o falso?" y comparaciones entre países latinos), pero alterná: no dos videos iguales el mismo día. No repetir temas ni datos de `historial.json`. Ideas de reserva en el banco: precios por país, escala absurda, real vs juego (Vice City vs Miami), récords.
 4. **Verificar datos.** Cada número se confirma con al menos una fuente web confiable antes de usarlo. Si es una estimación, decirlo ("unos", "aproximado"). Nada de rumores presentados como hechos. Sin spoilers de la historia.
 5. **Guion (spec JSON en specs/).** Reglas:
    - Gancho fuerte en la primera frase y en el texto del primer cuadro (desafío, número que choca, "si naciste…").
@@ -45,14 +47,24 @@ El contenido va entre y≈380 y y≈1180 (abajo está el sol). El texto del ganc
    ```
    URL: `https://raw.githubusercontent.com/augustffla/pixel-curioso-videos/media/v/<archivo>.mp4`
 8. **Programar en Metricool** (createScheduledPost, blogId 8415052, draft false, autoPublish true), para **el día siguiente** a las 12:00 y 20:00:
-   - providers: youtube y tiktok.
+   - providers: solo youtube.
    - youtubeData: title (gancho + emoji + #shorts, < 90 caracteres), type "short", privacy "public", madeForKids false, isAiGeneratedContent false, category "GAMING".
-   - tiktokData: title igual al título, privacyOption "PUBLIC_TO_EVERYONE".
    - text: hashtags primero (#gta6 #gtavi + 1 del formato) y después una oración normal con la pregunta. Sin fuentes.
    - Confirmar que la respuesta trae `media` en static.metricool.com (Metricool ya copió el video).
-9. **Limpiar** la rama media (commit vacío con push -f) una vez programados los dos.
+8b. **Video largo** (ver sección de abajo) y programarlo para mañana 17:00.
+9. **Limpiar** la rama media (commit vacío con push -f) una vez programados los tres.
 10. **Historial.** Agregar a `historial.json` {slug, spec, gancho, formato, fecha_publicacion, plannerUrl} y hacer push a `main` (specs incluidos).
-11. **Resumen** final corto: qué se programó, a qué hora, qué formato rindió mejor y por qué se eligieron las ideas.
+11. **Resumen** final corto: qué se programó, a qué hora, qué formato rindió mejor, qué se cambió para mejorar, y el **link a la carpeta de Drive del día con las 3 miniaturas y los 3 títulos** (también en la notificación).
+
+## Video largo diario
+- 5–8 minutos, horizontal: `cd motor && python3 engine_wide.py ../specs/L.json ../out/L` (fondos de `clips_h/`, mismas reglas de voz y verificación). Usar `--voice` primero para chequear solo la voz.
+- Formatos con movimiento y participación: "¿Real o falso?" con cuenta 3-2-1 (`cd`), rankings, comparaciones por país, "¿cuánto sabés?". Cambiar de escena cada 4–8 s; gancho en los primeros 5 s que promete un pago al final.
+- Capítulos: poner `"chapter": "Nombre"` en la escena que abre cada bloque; el motor escribe `capitulos.txt` (va al final de la descripción, el primero es 00:00).
+- Re-encodear a < 100 MB: `ffmpeg -i X.mp4 -c:v libx264 -crf 24 -maxrate 2200k -bufsize 4400k -preset veryfast -c:a aac -b:a 128k out.mp4`.
+- **3 miniaturas**: escribir `mini.json` (ver docstring de `motor/miniaturas.py`) y correr `python3 motor/miniaturas.py mini.json out/L`. Tres enfoques distintos (A: tema + sellos, B: pregunta, C: número/desafío). Máx. ~4 palabras grandes por línea. Mirar las 3 imágenes antes de seguir.
+- **3 títulos** distintos (< 70 caracteres, gancho al principio, sin #shorts).
+- Programar en Metricool: youtubeData type "video", title = título A, `videoThumbnailUrl` = raw URL de miniatura_A.jpg (subirla a la rama media junto al video), madeForKids false, category "GAMING". text = descripción (2–3 oraciones + pregunta + capítulos + #gta6 #gtavi).
+- **Entrega a Augusto**: crear subcarpeta "AAAA-MM-DD <tema>" dentro de la carpeta de Drive y subir miniatura_A/B/C.jpg y titulos.txt (3 títulos + descripción) con create_file (cada archivo < 3 MB). Él carga B y C en la prueba A/B de YouTube.
 
 ## Si algo falla
 - Metricool rechaza el post: no reintentar a ciegas; corregir el campo que indica el error una vez, y si sigue fallando, informarlo en el resumen.
