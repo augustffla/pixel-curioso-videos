@@ -123,5 +123,13 @@
   "fecha_publicacion": "2026-12-02 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=8366963625082768398",
   "nota": "Se atrasó dos veces (real), 3 de cada 4 copias en PS5 1ª semana (real, estimación Alinea ~76%), <1M jugadores con 50 h (falso: ~7M, estimación); extra 250.000 con +100 h"
+ },
+ {
+  "slug": "pixel_curioso_mas_o_menos_12",
+  "spec": "specs/long3.json",
+  "gancho": "Doce números de GTA 6. ¿Más o menos? El último casi nadie lo acierta.",
+  "formato": "video largo más o menos",
+  "fecha_publicacion": "2026-12-01T20:05",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-4801278531025091493"
  }
 ]

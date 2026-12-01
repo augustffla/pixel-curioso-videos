@@ -11,6 +11,7 @@ from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import engine_wide as E
 CL = E.CLIPS
+cfg_dark = 0.62
 
 def bg(tag, k):
     idx = json.load(open(os.path.join(CL, "index.json")))
@@ -19,7 +20,7 @@ def bg(tag, k):
     f = pool[k % len(pool)]["file"]
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "3", "-i", os.path.join(CL, f), "-frames:v", "1",
                     "-vf", "crop=iw*0.84:ih*0.84:iw*0.08:0,scale=1920:1080", "/tmp/_bgf.png"], check=True)
-    a = np.array(Image.open("/tmp/_bgf.png").convert("RGB")).astype(np.float32) * 0.55 + np.array([48, 12, 70]) * 0.25
+    a = np.array(Image.open("/tmp/_bgf.png").convert("RGB")).astype(np.float32) * cfg_dark + np.array([48, 12, 70]) * 0.22
     return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert("RGBA")
 
 def pill(d, txt, cx, cy, col, size=130):
