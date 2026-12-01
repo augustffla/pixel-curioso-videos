@@ -1,0 +1,204 @@
+{
+ "slug": "pixel_curioso_gta6_semana_paises",
+ "bg_tags": [
+  "ciudad",
+  "skyline",
+  "negocios"
+ ],
+ "scenes": [
+  {
+   "say": "En una semana, GTA 6 vendió más copias que habitantes tiene Argentina.",
+   "els": [
+    {
+     "type": "text",
+     "t": "EN UNA SEMANA",
+     "y": 450,
+     "size": 96,
+     "at": 0.0
+    },
+    {
+     "type": "text",
+     "t": "MÁS COPIAS",
+     "y": 590,
+     "size": 116,
+     "color": "orange",
+     "at": 0.0
+    },
+    {
+     "type": "text",
+     "t": "que habitantes tiene Argentina",
+     "y": 710,
+     "size": 62,
+     "font": "bold",
+     "at": 0.0
+    },
+    {
+     "type": "pop",
+     "t": "¿EN SERIO?",
+     "y": 900,
+     "size": 64,
+     "at": 2.6
+    }
+   ],
+   "clip": "c140.mp4"
+  },
+  {
+   "say": "Según estimaciones del mercado, vendió unos cincuenta y tres millones de copias en sus primeros siete días.",
+   "els": [
+    {
+     "type": "text",
+     "t": "ESTIMACIÓN",
+     "y": 440,
+     "size": 60,
+     "font": "bold",
+     "color": "dim",
+     "at": 0.1
+    },
+    {
+     "type": "count",
+     "to": 53,
+     "suffix": " MILLONES",
+     "y": 620,
+     "size": 120,
+     "color": "orange",
+     "at": 1.2,
+     "dur": 2.0
+    },
+    {
+     "type": "text",
+     "t": "de copias en 7 días",
+     "y": 780,
+     "size": 64,
+     "font": "bold",
+     "at": 2.4
+    }
+   ],
+   "clip": "c143.mp4"
+  },
+  {
+   "say": "Para comparar: Uruguay tiene unos tres millones y medio de habitantes. Chile, unos dieciocho millones y medio.",
+   "els": [
+    {
+     "type": "text",
+     "t": "HABITANTES",
+     "y": 430,
+     "size": 84,
+     "color": "teal",
+     "at": 0.1
+    },
+    {
+     "type": "bar",
+     "label": "Uruguay",
+     "val": 3.4,
+     "max": 55,
+     "dec": 1,
+     "suffix": " M",
+     "y": 540,
+     "color": "teal",
+     "at": 1.2
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 18.5,
+     "max": 55,
+     "dec": 1,
+     "suffix": " M",
+     "y": 740,
+     "color": "teal",
+     "at": 4.0
+    }
+   ]
+  },
+  {
+   "say": "Argentina, unos cuarenta y seis millones. Y GTA 6 vendió más que eso en una sola semana.",
+   "els": [
+    {
+     "type": "text",
+     "t": "HABITANTES VS COPIAS",
+     "y": 430,
+     "size": 76,
+     "at": 0.1
+    },
+    {
+     "type": "bar",
+     "label": "Argentina (habitantes)",
+     "val": 46,
+     "max": 55,
+     "suffix": " M",
+     "y": 540,
+     "color": "orange",
+     "at": 0.3
+    },
+    {
+     "type": "bar",
+     "label": "GTA 6 (copias en 1 semana)",
+     "val": 53,
+     "max": 55,
+     "suffix": " M",
+     "y": 740,
+     "color": "pink",
+     "at": 2.6
+    },
+    {
+     "type": "text",
+     "t": "copias: estimación",
+     "y": 980,
+     "size": 46,
+     "font": "bold",
+     "color": "dim",
+     "at": 3.2
+    }
+   ]
+  },
+  {
+   "say": "Es como venderle quince copias a cada uruguayo.",
+   "els": [
+    {
+     "type": "text",
+     "t": "ES COMO VENDERLE",
+     "y": 450,
+     "size": 84,
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "15 COPIAS",
+     "y": 610,
+     "size": 140,
+     "color": "orange",
+     "at": 0.8
+    },
+    {
+     "type": "text",
+     "t": "a cada uruguayo",
+     "y": 770,
+     "size": 70,
+     "font": "bold",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "say": "¿Y vos ya lo jugaste, o todavía no? Contalo en los comentarios.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿YA LO JUGASTE?",
+     "y": 500,
+     "size": 112,
+     "color": "teal",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Contalo en los comentarios",
+     "y": 680,
+     "size": 60,
+     "font": "bold",
+     "at": 0.8
+    }
+   ]
+  }
+ ]
+}

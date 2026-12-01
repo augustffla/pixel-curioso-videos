@@ -105,5 +105,23 @@
   "fecha_publicacion": "2026-11-30 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-3342639210156438171",
   "nota": "Huracanes y tormentas tropicales (real), +170 especies de animales (real), 3M copias antes de salir (falso: 32,5M, récord)"
+ },
+ {
+  "slug": "pixel_curioso_gta6_semana_paises",
+  "spec": "specs/semana.json",
+  "gancho": "En una semana, GTA 6 vendió más copias que habitantes tiene Argentina.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-02 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=3742381083952500449",
+  "nota": "~53M copias 1ª semana (estimación Alinea), Argentina 46M (censo 2022), Chile 18,5M (censo 2024), Uruguay 3,4M (censo 2023), ~15 copias por uruguayo"
+ },
+ {
+  "slug": "pixel_curioso_rof6",
+  "spec": "specs/rof6.json",
+  "gancho": "Uno de estos tres datos de GTA 6 es falso. Y es más difícil de lo que parece.",
+  "formato": "real o falso",
+  "fecha_publicacion": "2026-12-02 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=8366963625082768398",
+  "nota": "Se atrasó dos veces (real), 3 de cada 4 copias en PS5 1ª semana (real, estimación Alinea ~76%), <1M jugadores con 50 h (falso: ~7M, estimación); extra 250.000 con +100 h"
  }
 ]

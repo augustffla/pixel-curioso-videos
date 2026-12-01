@@ -1,0 +1,45 @@
+{
+ "slug": "pixel_curioso_rof6",
+ "bg_tags": ["autopista", "puente", "casas"],
+ "scenes": [
+  {"say": "Uno de estos tres datos de GTA 6 es falso. Y es más difícil de lo que parece.",
+   "els": [
+    {"type": "text", "t": "UNO ES FALSO", "y": 470, "size": 116, "color": "orange", "at": 0.0},
+    {"type": "text", "t": "y no es tan fácil", "y": 610, "size": 76, "at": 0.0},
+    {"type": "pop", "t": "¿REAL O FALSO?", "y": 820, "size": 64, "at": 1.2}]},
+  {"say": "Uno: GTA 6 se atrasó dos veces antes de salir.",
+   "els": [
+    {"type": "text", "t": "1", "y": 440, "size": 200, "color": "orange", "at": 0.1},
+    {"type": "text", "t": "Antes de salir se atrasó", "y": 640, "size": 64, "font": "bold", "at": 0.4},
+    {"type": "text", "t": "DOS VECES", "y": 770, "size": 100, "color": "teal", "at": 1.2}]},
+  {"say": "Dos: en su primera semana, tres de cada cuatro copias se vendieron en Pléistéishon.",
+   "els": [
+    {"type": "text", "t": "2", "y": 440, "size": 200, "color": "orange", "at": 0.1},
+    {"type": "text", "t": "En su primera semana", "y": 640, "size": 64, "font": "bold", "at": 0.4},
+    {"type": "text", "t": "3 DE CADA 4", "y": 770, "size": 100, "color": "teal", "at": 1.6},
+    {"type": "text", "t": "copias en PlayStation (estimado)", "y": 880, "size": 56, "font": "bold", "at": 2.6}]},
+  {"say": "Tres: en la primera semana, menos de un millón de jugadores llegó a las cincuenta horas de juego.",
+   "els": [
+    {"type": "text", "t": "3", "y": 440, "size": 200, "color": "orange", "at": 0.1},
+    {"type": "text", "t": "Llegaron a 50 horas de juego", "y": 640, "size": 60, "font": "bold", "at": 1.6},
+    {"type": "text", "t": "MENOS DE 1 MILLÓN", "y": 770, "size": 92, "color": "teal", "at": 1.6}]},
+  {"say": "¿Cuál es el falso? Pausá y escribilo en los comentarios.", "min": 5.0,
+   "els": [
+    {"type": "text", "t": "¿CUÁL ES EL FALSO?", "y": 460, "size": 104, "at": 0.1},
+    {"type": "icons", "n": 3, "labels": ["1", "2", "3"], "lit_idx": [], "y": 700, "at": 0.5},
+    {"type": "text", "t": "Escribí 1, 2 o 3 en los comentarios", "y": 920, "size": 56, "font": "bold", "at": 1.6}]},
+  {"say": "El falso es el tres. Se estima que casi siete millones de jugadores ya pasaron las cincuenta horas en esa primera semana.",
+   "els": [
+    {"type": "text", "t": "EL FALSO ES EL", "y": 440, "size": 100, "at": 0.1},
+    {"type": "icons", "n": 3, "labels": ["1", "2", "3"], "lit_idx": [2], "y": 660, "at": 0.5},
+    {"type": "text", "t": "Casi 7 millones pasaron las 50 horas", "y": 880, "size": 54, "font": "bold", "at": 1.8},
+    {"type": "text", "t": "estimación, primera semana", "y": 960, "size": 46, "font": "bold", "color": "dim", "at": 3.0}]},
+  {"say": "¿Acertaste? Y unos doscientos cincuenta mil ya superaron las cien horas. ¿Cuántas llevás vos?",
+   "els": [
+    {"type": "text", "t": "¿ACERTASTE?", "y": 440, "size": 120, "color": "teal", "at": 0.1},
+    {"type": "text", "t": "Ya superaron las 100 horas", "y": 620, "size": 56, "font": "bold", "at": 1.2},
+    {"type": "text", "t": "250.000", "y": 740, "size": 130, "color": "orange", "at": 2.0},
+    {"type": "text", "t": "jugadores (estimado)", "y": 850, "size": 50, "font": "bold", "color": "dim", "at": 2.4},
+    {"type": "pop", "t": "¿CUÁNTAS LLEVÁS VOS?", "y": 1010, "size": 56, "at": 4.4}]}
+ ]
+}
