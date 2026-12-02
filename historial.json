@@ -131,5 +131,32 @@
   "formato": "video largo más o menos",
   "fecha_publicacion": "2026-12-01T20:05",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-4801278531025091493"
+ },
+ {
+  "slug": "pixel_curioso_caimanes_montevideo",
+  "spec": "specs/caimanes.json",
+  "gancho": "En la Florida real, la que inspira GTA 6, hay casi tantos caimanes como gente en Montevideo.",
+  "formato": "real vs juego / países",
+  "fecha_publicacion": "2026-12-03 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=1663516960461964276",
+  "nota": "~1,3M caimanes en Florida (estimación FWC y UF/IFAS), en los 67 condados; Montevideo 1.302.954 hab. (censo 2023). 26,7 s"
+ },
+ {
+  "slug": "pixel_curioso_cuanto_sabes_saga",
+  "spec": "specs/long4.json",
+  "gancho": "¿Cuánto sabés de la saga GTA? Veinte preguntas, de fácil a imposible.",
+  "formato": "video largo quiz opción múltiple",
+  "fecha_publicacion": "2026-12-03 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=3009696988312128274",
+  "nota": "20 preguntas A/B/C de la saga (Liberty City=NY, Los Santos=LA, Las Venturas=Las Vegas, 3 protagonistas GTA5, vista desde arriba, GTA3 1º en 3D, GTA1 1997, Vice City 1986, San Andreas 1992, GTA4 2008, GTA Online 2013, GTA5 en 3 generaciones, San Andreas más vendido PS2 17,3M, Escocia/Dundee, ibas a ser policía, Race'n'Chase, London 1969, Chinatown Wars DS, US$1.000M en 3 días, 7 Guinness). 5,93 min. Títulos B/C y prompts en Drive 2026-12-03"
+ },
+ {
+  "slug": "pixel_curioso_rof_musica",
+  "spec": "specs/rof_musica.json",
+  "gancho": "¿Real o falso? GTA 6 saca un disco aparte con su música, y sale el once de diciembre.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-03 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=8135995516060254447",
+  "nota": "Original Score de Justice, 11/12/2026, 30 temas, streaming/CD/vinilo (anunciado por Rockstar 29/10). 22,8 s, cuenta 3-2-1"
  }
 ]
