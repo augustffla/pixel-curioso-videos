@@ -1,0 +1,164 @@
+{
+ "slug": "pixel_curioso_caimanes_montevideo",
+ "bg_tags": [
+  "agua",
+  "naturaleza",
+  "atardecer"
+ ],
+ "scenes": [
+  {
+   "say": "En la Florida real, la que inspira GTA 6, hay casi tantos caimanes como gente en Montevideo.",
+   "els": [
+    {
+     "type": "text",
+     "t": "CASI TANTOS CAIMANES",
+     "y": 450,
+     "size": 100,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "como gente en Montevideo",
+     "y": 590,
+     "size": 66,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "FLORIDA REAL",
+     "y": 780,
+     "at": 2.2,
+     "size": 64
+    }
+   ]
+  },
+  {
+   "say": "Se estima que en Florida viven un millón trescientos mil caimanes.",
+   "els": [
+    {
+     "type": "text",
+     "t": "CAIMANES EN FLORIDA",
+     "y": 440,
+     "size": 78,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 1.3,
+     "dec": 1,
+     "suffix": " MILLONES",
+     "y": 620,
+     "size": 120,
+     "color": "orange",
+     "at": 0.8,
+     "dur": 1.6
+    },
+    {
+     "type": "text",
+     "t": "estimación oficial",
+     "y": 770,
+     "size": 54,
+     "color": "dim",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Y Montevideo tiene un millón trescientos dos mil habitantes. Prácticamente empate.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿QUIÉN GANA?",
+     "y": 430,
+     "size": 96,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "bar",
+     "label": "Caimanes en Florida (est.)",
+     "val": 1.3,
+     "max": 1.4,
+     "dec": 1,
+     "suffix": " M",
+     "y": 540,
+     "color": "orange",
+     "at": 0.3
+    },
+    {
+     "type": "bar",
+     "label": "Habitantes de Montevideo",
+     "val": 1.3,
+     "max": 1.4,
+     "dec": 1,
+     "suffix": " M",
+     "y": 740,
+     "color": "teal",
+     "at": 1.6
+    },
+    {
+     "type": "pop",
+     "t": "EMPATE",
+     "y": 1000,
+     "at": 3.6,
+     "size": 70
+    }
+   ]
+  },
+  {
+   "say": "Están en los sesenta y siete condados del estado. Por eso en GTA 6 te los cruzás.",
+   "els": [
+    {
+     "type": "text",
+     "t": "EN LOS 67 CONDADOS",
+     "y": 470,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de Florida hay caimanes",
+     "y": 620,
+     "size": 62,
+     "color": "white",
+     "at": 0.6,
+     "font": "bold"
+    }
+   ],
+   "clip": "c456.mp4"
+  },
+  {
+   "say": "¿Manejarías por ahí sabiendo esto? Contalo en los comentarios.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿MANEJARÍAS POR AHÍ?",
+     "y": 480,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "contalo en los comentarios",
+     "y": 640,
+     "size": 58,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

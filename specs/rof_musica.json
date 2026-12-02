@@ -1,0 +1,138 @@
+{
+ "slug": "pixel_curioso_rof_musica",
+ "bg_tags": [
+  "noche",
+  "skyline",
+  "deportivo"
+ ],
+ "scenes": [
+  {
+   "say": "¿Real o falso? GTA 6 saca un disco aparte con su música, y sale el once de diciembre.",
+   "cd": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 440,
+     "size": 116,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 saca un disco",
+     "y": 600,
+     "size": 72,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "con su música",
+     "y": 690,
+     "size": 72,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "el 11 de diciembre",
+     "y": 810,
+     "size": 80,
+     "color": "teal",
+     "at": 2.4,
+     "font": "black"
+    }
+   ],
+   "clip": "c354.mp4"
+  },
+  {
+   "say": "Real. Lo anunció Rockstar: treinta temas, compuestos por el dúo francés Justice.",
+   "els": [
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 440,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "30 TEMAS",
+     "y": 640,
+     "size": 120,
+     "color": "orange",
+     "at": 1.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de Justice, dúo francés",
+     "y": 780,
+     "size": 62,
+     "color": "white",
+     "at": 2.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Sale en plataformas digitales, en disco compacto y en vinilo.",
+   "els": [
+    {
+     "type": "text",
+     "t": "STREAMING",
+     "y": 460,
+     "size": 90,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "CD",
+     "y": 590,
+     "size": 90,
+     "color": "white",
+     "at": 1.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "VINILO",
+     "y": 720,
+     "size": 90,
+     "color": "orange",
+     "at": 2.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "¿Lo escucharías fuera del juego? Comentá sí o no.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿LO ESCUCHARÍAS?",
+     "y": 480,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentá sí o no",
+     "y": 640,
+     "size": 64,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

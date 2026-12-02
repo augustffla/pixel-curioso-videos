@@ -1,0 +1,2497 @@
+{
+ "slug": "pixel_curioso_cuanto_sabes_saga",
+ "bg_tags": [
+  "ciudad",
+  "noche",
+  "calle",
+  "skyline",
+  "manejo",
+  "barrio",
+  "industrial",
+  "techo"
+ ],
+ "scenes": [
+  {
+   "say": "¿Cuánto sabés de la saga GTA? Veinte preguntas, de fácil a imposible. Y la última casi nadie la acierta.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTO SABÉS DE GTA?",
+     "y": 250,
+     "size": 130,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "20 preguntas · de fácil a imposible",
+     "y": 420,
+     "size": 80,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "LA ÚLTIMA CASI NADIE LA ACIERTA",
+     "y": 640,
+     "at": 3.6,
+     "size": 60
+    }
+   ],
+   "min": 5.0,
+   "chapter": "Intro"
+  },
+  {
+   "say": "Cada pregunta tiene tres opciones y tres segundos. Anotá tus aciertos: al final te digo qué nivel tenés.",
+   "els": [
+    {
+     "type": "text",
+     "t": "3 OPCIONES · 3 SEGUNDOS",
+     "y": 300,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "anotá tus aciertos",
+     "y": 460,
+     "size": 80,
+     "color": "teal",
+     "at": 2.4,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0
+  },
+  {
+   "say": "Nivel fácil.",
+   "els": [
+    {
+     "type": "text",
+     "t": "NIVEL FÁCIL",
+     "y": 360,
+     "size": 160,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ],
+   "min": 2.2,
+   "chapter": "Nivel fácil"
+  },
+  {
+   "say": "Liberty City, la ciudad de GTA 4, ¿en qué ciudad real está basada? ¿Chicago, Nueva York o Boston?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 1 DE 20 · NIVEL FÁCIL",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Liberty City está basada en…",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Chicago",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Nueva York",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Boston",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Nueva York. Liberty City es la versión de Rockstar de la Gran Manzana.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 1 DE 20 · NIVEL FÁCIL",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: NUEVA YORK",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  Chicago",
+     "y": 400,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Nueva York",
+     "y": 515,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Boston",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "la Gran Manzana, versión Rockstar",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "En San Andreas, Los Santos está inspirada en… ¿Los Ángeles, San Diego o Houston?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 2 DE 20 · NIVEL FÁCIL",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Los Santos está inspirada en…",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Los Ángeles",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  San Diego",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Houston",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Los Ángeles. Y sigue siendo la ciudad de GTA 5.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 2 DE 20 · NIVEL FÁCIL",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: LOS ÁNGELES",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  Los Ángeles",
+     "y": 400,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  San Diego",
+     "y": 515,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Houston",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "también es la ciudad de GTA 5",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "¿Cuántos protagonistas jugables tenía GTA 5? ¿Uno, dos o tres?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 3 DE 20 · NIVEL FÁCIL",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Protagonistas jugables de GTA 5",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Uno",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Dos",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Tres",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Tres. Y podías saltar de uno a otro cuando no estabas en una misión.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 3 DE 20 · NIVEL FÁCIL",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "C: TRES",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  Uno",
+     "y": 400,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Dos",
+     "y": 515,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Tres",
+     "y": 630,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "Michael · Trevor · Franklin",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Y Las Venturas, la ciudad de los casinos de San Andreas, ¿en cuál se inspira? ¿Las Vegas, Reno o Atlantic City?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 4 DE 20 · NIVEL FÁCIL",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Las Venturas se inspira en…",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Las Vegas",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Reno",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Atlantic City",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Las Vegas. Casinos, luces y desierto.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 4 DE 20 · NIVEL FÁCIL",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: LAS VEGAS",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  Las Vegas",
+     "y": 400,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Reno",
+     "y": 515,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Atlantic City",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "casinos, luces y desierto",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "El primer GTA, ¿cómo se veía? ¿En primera persona, desde arriba, o de costado?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 5 DE 20 · NIVEL FÁCIL",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿Cómo se veía el primer GTA?",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  En primera persona",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Desde arriba",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  De costado",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Desde arriba. Veías la ciudad como un mapa, con los autos desde el techo.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 5 DE 20 · NIVEL FÁCIL",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: DESDE ARRIBA",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  En primera persona",
+     "y": 400,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Desde arriba",
+     "y": 515,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  De costado",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "vista desde arriba, como un mapa",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "¿Cuál fue el primer GTA en tres dimensiones? ¿GTA 2, GTA 3 o Váis Síti?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 6 DE 20 · NIVEL FÁCIL",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "El primer GTA en 3D fue…",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 2",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 3",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Vice City",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "GTA 3, en el año dos mil uno. Ahí la saga cambió para siempre.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 6 DE 20 · NIVEL FÁCIL",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: GTA 3",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 2",
+     "y": 400,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 3",
+     "y": 515,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Vice City",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "GTA III · 2001",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Nivel medio.",
+   "els": [
+    {
+     "type": "text",
+     "t": "NIVEL MEDIO",
+     "y": 360,
+     "size": 160,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ],
+   "min": 2.2,
+   "chapter": "Nivel medio"
+  },
+  {
+   "say": "¿En qué año salió el primer GTA? ¿Mil novecientos noventa y uno, noventa y siete, o dos mil uno?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 7 DE 20 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "El primer GTA salió en…",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  1991",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  1997",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  2001",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Mil novecientos noventa y siete. En noviembre, para computadora.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 7 DE 20 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: 1997",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  1991",
+     "y": 400,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  1997",
+     "y": 515,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  2001",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "noviembre de 1997, en PC",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "La historia de Váis Síti, el juego del dos mil dos, ¿en qué año transcurre? ¿Mil novecientos setenta y ocho, ochenta y seis, o noventa y cuatro?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 8 DE 20 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿En qué año transcurre Vice City?",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  1978",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  1986",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  1994",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Mil novecientos ochenta y seis. Pura estética de los años ochenta.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 8 DE 20 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: 1986",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  1978",
+     "y": 400,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  1986",
+     "y": 515,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  1994",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "pura estética ochentosa",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "¿Y San Andreas? ¿En qué año transcurre su historia? ¿Mil novecientos ochenta y ocho, noventa y dos, o noventa y nueve?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 9 DE 20 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿En qué año transcurre San Andreas?",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  1988",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  1992",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  1999",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Mil novecientos noventa y dos. Doce años antes de que saliera el juego.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 9 DE 20 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: 1992",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  1988",
+     "y": 400,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  1992",
+     "y": 515,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  1999",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "el juego salió en 2004",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "GTA 4 salió en abril de… ¿dos mil seis, dos mil ocho, o dos mil diez?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 10 DE 20 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA IV salió en abril de…",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  2006",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  2008",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  2010",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Dos mil ocho. Cinco años antes que GTA 5.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 10 DE 20 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: 2008",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  2006",
+     "y": 400,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  2008",
+     "y": 515,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  2010",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "abril de 2008",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Vamos por la mitad. ¿Cuántas llevás? Lo que viene es mucho más difícil.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MITAD DEL CAMINO",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántas llevás?",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    }
+   ],
+   "min": 3.5
+  },
+  {
+   "say": "¿En qué año empezó GTA Online? ¿Dos mil trece, dos mil quince, o dos mil diecisiete?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 11 DE 20 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA Online empezó en…",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  2013",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  2015",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  2017",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Dos mil trece. El primero de octubre, dos semanas después de GTA 5.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 11 DE 20 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: 2013",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  2013",
+     "y": 400,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  2015",
+     "y": 515,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  2017",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "1 de octubre de 2013",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "¿En cuántas generaciones de consolas salió GTA 5? ¿Una, dos o tres?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 12 DE 20 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Generaciones de consolas con GTA 5",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Una",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Dos",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Tres",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Tres. Pléistéishon tres, cuatro y cinco. Y también en tres generaciones de Équis Box.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 12 DE 20 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "C: TRES",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  Una",
+     "y": 400,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Dos",
+     "y": 515,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Tres",
+     "y": 630,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "PS3 · PS4 · PS5",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "¿Cuál es el juego más vendido de la historia de la Pléistéishon dos? ¿San Andreas, Gran Turismo tres, o un juego de fútbol?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 13 DE 20 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "El más vendido de la PlayStation 2",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  San Andreas",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Gran Turismo 3",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Un juego de fútbol",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "San Andreas. Más de diecisiete millones de copias, solo en esa consola.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 13 DE 20 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: SAN ANDREAS",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  San Andreas",
+     "y": 400,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Gran Turismo 3",
+     "y": 515,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Un juego de fútbol",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "+17 millones solo en PS2",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Nivel experto.",
+   "els": [
+    {
+     "type": "text",
+     "t": "NIVEL EXPERTO",
+     "y": 360,
+     "size": 160,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ],
+   "min": 2.2,
+   "chapter": "Nivel experto"
+  },
+  {
+   "say": "¿En qué país nació la saga GTA? ¿Estados Unidos, Canadá o Escocia?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 14 DE 20 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "La saga GTA nació en…",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Estados Unidos",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Canadá",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Escocia",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Escocia. Lo creó un estudio de la ciudad de Dundee. Hoy Rockstar North está en Edimburgo.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 14 DE 20 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "C: ESCOCIA",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  Estados Unidos",
+     "y": 400,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Canadá",
+     "y": 515,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Escocia",
+     "y": 630,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "Dundee, Escocia",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Al principio, en el primer GTA, ibas a jugar como… ¿un ladrón, un policía, o un taxista?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 15 DE 20 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Al principio, ibas a jugar como…",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Un ladrón",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Un policía",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Un taxista",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Un policía. Perseguías criminales. Les pareció aburrido, y lo dieron vuelta: ahora el criminal sos vos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 15 DE 20 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: UN POLICÍA",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  Un ladrón",
+     "y": 400,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Un policía",
+     "y": 515,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Un taxista",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "les pareció aburrido",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Por eso, antes de llamarse GTA, el juego tenía otro nombre. ¿Cuál? ¿Carrera y persecución, Ciudad sin ley, o Ruedas de fuego?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 16 DE 20 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Antes de llamarse GTA se llamaba…",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Carrera y persecución",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Ciudad sin ley",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Ruedas de fuego",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Carrera y persecución. Bueno, en inglés. Por suerte lo cambiaron.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 16 DE 20 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: CARRERA Y PERSECUCIÓN",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  Carrera y persecución",
+     "y": 400,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Ciudad sin ley",
+     "y": 515,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Ruedas de fuego",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "nombre original, en inglés",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Hubo un GTA que no pasaba en Estados Unidos. ¿En qué ciudad? ¿Londres, Tokio o París?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 17 DE 20 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Un GTA fuera de Estados Unidos",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Londres",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Tokio",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  París",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Londres. Una expansión del año mil novecientos noventa y nueve, ambientada en los años sesenta.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 17 DE 20 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: LONDRES",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  Londres",
+     "y": 400,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Tokio",
+     "y": 515,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  París",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "London 1969 · año 1999",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "GTA Chinatown Wars, del dos mil nueve, salió primero para una consola portátil. ¿Cuál? ¿Nintendo DS, Game Boy, o Pléistéishon Vita?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 18 DE 20 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Chinatown Wars salió primero en…",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Nintendo DS",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Game Boy",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  PS Vita",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Nintendo DS. Un GTA con lápiz táctil.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 18 DE 20 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: NINTENDO DS",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  Nintendo DS",
+     "y": 400,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Game Boy",
+     "y": 515,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  PS Vita",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "un GTA con lápiz táctil",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "GTA 5 llegó a los mil millones de dólares en ventas en… ¿tres días, tres semanas, o tres meses?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 19 DE 20 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA 5 llegó a US$ 1.000 millones en…",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  3 días",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  3 semanas",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  3 meses",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Tres días. Fue lo más rápido de todo el entretenimiento en lograrlo, películas incluidas.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 19 DE 20 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: 3 DÍAS",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  3 días",
+     "y": 400,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  3 semanas",
+     "y": 515,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  3 meses",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "récord en todo el entretenimiento",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Última, la más difícil. ¿Cuántos récords Guinness rompió GTA 5 en una sola tanda? ¿Tres, siete, o doce?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 20 DE 20 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Récords Guinness de GTA 5 de una vez",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  3",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  7",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  12",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Siete récords Guinness. De una sola vez.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PREGUNTA 20 DE 20 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: 7",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  3",
+     "y": 400,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  7",
+     "y": 515,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  12",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "7 récords Guinness",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Terminamos. Si acertaste menos de ocho, te falta jugar. De ocho a catorce, sabés bastante. Y de quince a veinte, sos un experto en GTA.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTAS ACERTASTE?",
+     "y": 180,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "0 a 7 · te falta jugar",
+     "y": 360,
+     "size": 74,
+     "color": "dim",
+     "at": 2.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "8 a 14 · sabés bastante",
+     "y": 480,
+     "size": 74,
+     "color": "teal",
+     "at": 4.8,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "15 a 20 · EXPERTO",
+     "y": 610,
+     "size": 100,
+     "color": "orange",
+     "at": 7.0,
+     "font": "black"
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Resultado"
+  },
+  {
+   "say": "Dejá tu puntaje en los comentarios. Y suscribite a Píxel Curioso: todos los días hay datos nuevos de GTA.",
+   "els": [
+    {
+     "type": "text",
+     "t": "DEJÁ TU PUNTAJE",
+     "y": 260,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "EN LOS COMENTARIOS",
+     "y": 460,
+     "at": 1.5,
+     "size": 70
+    },
+    {
+     "type": "text",
+     "t": "PIXEL CURIOSO · suscribite",
+     "y": 650,
+     "size": 68,
+     "color": "white",
+     "at": 4.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0
+  }
+ ]
+}

@@ -83,6 +83,7 @@ def fmtnum(v, dec=0):
     return s
 
 def draw_el(d, e, t):
+    if t > e.get("until", 1e9): return
     lt = lambda dur=0.35: clamp((t - e.get("at", 0)) / dur)
     typ = e["type"]; col = C.get(e.get("color", "white"), C["white"])
     if typ == "text":
@@ -231,6 +232,11 @@ def main(spec_path, outdir):
     lines = [s["say"] for s in spec["scenes"]]
     assign_clips(spec)
     durs_v = tts(lines, outdir)
+    for s_, dv in zip(spec["scenes"], durs_v):
+        if s_.get("cd"):  # cuenta regresiva 3-2-1 después de la voz (igual que engine_wide)
+            for k, n_ in enumerate("321"):
+                s_["els"].append({"type": "text", "t": n_, "y": s_.get("cd_y", 1060), "size": 200, "color": "orange", "at": dv + 0.35 + k, "until": dv + 1.3 + k})
+            s_["min"] = dv + 3.5
     durs = [max(s.get("min", 4.0), dv + 0.75) for s, dv in zip(spec["scenes"], durs_v)]
     starts = [sum(durs[:i]) for i in range(len(durs))]; total = sum(durs)
     jobs = [(s, d, st, f"{outdir}/scene_{i}.mp4") for i, (s, d, st) in enumerate(zip(spec["scenes"], durs, starts))]
