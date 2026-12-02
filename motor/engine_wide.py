@@ -142,6 +142,11 @@ def sentences(l):
 
 def tts(lines, outdir):
     import soundfile as sf
+    import gemini_tts
+    gem = gemini_tts.synth(lines, outdir, norm)
+    if not gem:
+        for i in range(len(lines)):
+            if os.path.exists(f"{outdir}/v_{i}.gemini"): os.remove(f"{outdir}/v_{i}.gemini"); os.remove(f"{outdir}/v_{i}.txt")
     k = None; durs = []
     for i, l in enumerate(lines):
         wav, key = f"{outdir}/v_{i}.wav", f"{outdir}/v_{i}.txt"
@@ -169,6 +174,7 @@ def norm(s):
     s = "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
     for a, b in [("playstation", "pleisteishon"), ("xbox", "equis box"), ("vice city", "vais siti"),
                  ("gta vi", "gta seis"), ("gta v", "gta cinco"), ("gtavi", "gta seis"), ("gtav", "gta cinco"),
+                 ("jason", "yeison"), ("mrbeast", "mister bist"), ("mr beast", "mister bist"),
                  ("%", " por ciento")]:
         s = s.replace(a, b)
     return re.sub(r"[^a-zñ ]", " ", s).split()

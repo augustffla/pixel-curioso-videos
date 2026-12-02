@@ -160,8 +160,12 @@ def render_scene(args):
     return out
 
 def tts(lines, outdir):
-    from kokoro_onnx import Kokoro
     import soundfile as sf
+    import gemini_tts
+    from engine_wide import norm
+    if gemini_tts.synth(lines, outdir, norm):
+        return [len(sf.read(f"{outdir}/v_{i}.wav")[0]) / 24000 for i in range(len(lines))]
+    from kokoro_onnx import Kokoro
     k = Kokoro(f"{TTS_DIR}/kokoro-v1.0.onnx", f"{TTS_DIR}/voices-v1.0.bin")
     st = k.get_voice_style("am_adam") * .5 + k.get_voice_style("em_alex") * .5
     durs = []
