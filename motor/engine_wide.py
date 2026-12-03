@@ -168,7 +168,8 @@ def tts(lines, outdir):
 def norm(s):
     from num2words import num2words
     s = s.lower()
-    s = re.sub(r"(\d+)\.(\d{3})", r"\1\2", s)
+    s = re.sub(r"(\d+)[\.\s](\d{3})\b", r"\1\2", s)
+    s = s.replace("²", " cuadrados")
     s = re.sub(r"(\d+),(\d+)", lambda m: m.group(1) + " coma " + m.group(2), s)
     s = re.sub(r"\d+", lambda m: num2words(int(m.group()), lang="es"), s)
     s = "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
@@ -177,7 +178,15 @@ def norm(s):
                  ("jason", "yeison"), ("mrbeast", "mister bist"), ("mr beast", "mister bist"),
                  ("%", " por ciento")]:
         s = s.replace(a, b)
-    return re.sub(r"[^a-zñ ]", " ", s).split()
+    toks = re.sub(r"[^a-zñ ]", " ", s).split()
+    fix = {"vice": "vais", "city": "siti", "cocodrillos": "cocodrilos", "cocodrillo": "cocodrilo", "callos": "cayos",
+           "km": "kilometros", "kmdos": "kilometros cuadrados", "ardeco": "art deco"}
+    out = []
+    for t in toks:
+        t = fix.get(t, t)
+        if out and out[-1] == "gta" and t in ("vi", "v"): t = "seis" if t == "vi" else "cinco"
+        out.append(t)
+    return " ".join(out).split()
 
 def verify(lines, outdir, thr=0.9):
     from faster_whisper import WhisperModel

@@ -31,10 +31,18 @@ def _request(text):
 def _split(audio, lines, norm, model):
     a16 = np.interp(np.arange(0, len(audio), SR / 16000), np.arange(len(audio)), audio).astype(np.float32)
     segs, _ = model.transcribe(a16, language="es", beam_size=5, word_timestamps=True)
-    heard = []  # (token, start, end)
+    import re
+    words = []  # une "170" + ".000" que Whisper separa en dos palabras
     for s in segs:
         for w in s.words:
-            for t in norm(w.word): heard.append((t, w.start, w.end))
+            if words and re.match(r"^[\.,]?\d{3}\b", w.word.strip()) and re.search(r"\d$", words[-1][0].strip()):
+                p_ = words[-1]; words[-1] = (p_[0].strip() + w.word.strip().lstrip(".,"), p_[1], w.end)
+            else: words.append((w.word, w.start, w.end))
+    heard = []  # (token, start, end)
+    for i_, (ww, st, en) in enumerate(words):
+        prev = words[i_ - 1][0].strip().lower() if i_ else ""
+        toks = norm(("gta " if prev == "gta" else "") + ww)[1 if prev == "gta" else 0:]
+        for t in toks: heard.append((t, st, en))
     script = [(t, i) for i, l in enumerate(lines) for t in norm(l)]
     sm = difflib.SequenceMatcher(None, [t for t, _ in script], [t for t, _, _ in heard], autojunk=False)
     m = {}
@@ -72,10 +80,15 @@ def synth(lines, outdir, norm):
     from faster_whisper import WhisperModel
     model = WhisperModel("small", device="cpu", compute_type="int8")
     text = STYLE + "\n".join(speakable(l) for l in lines)
+    import hashlib
+    raw = f"{outdir}/gemini_raw_{hashlib.md5(text.encode()).hexdigest()[:10]}.wav"
     why = ""
     for intento in range(2):
         try:
-            audio = _request(text)
+            if os.path.exists(raw):  # audio ya pedido antes con el mismo guion: no gastar cuota
+                audio = sf.read(raw, dtype="float32")[0]
+            else:
+                audio = _request(text); sf.write(raw, audio, SR)
         except urllib.error.HTTPError as e:
             why = f"HTTP {e.code}: {e.read()[:200]!r}"
             if e.code == 429 and intento == 0: time.sleep(65); continue
@@ -83,6 +96,8 @@ def synth(lines, outdir, norm):
         except Exception as e:
             why = f"error de conexión: {e}"; break
         parts, why = _split(audio, lines, norm, model)
+        if not parts and intento == 0 and os.path.exists(raw):
+            os.replace(raw, raw.replace(".wav", f"_falla{int(time.time())}.wav"))  # el 2º intento pide audio nuevo
         if parts:
             for i, (l, p) in enumerate(zip(lines, parts)):
                 sf.write(f"{outdir}/v_{i}.wav", p, SR); open(f"{outdir}/v_{i}.txt", "w").write(l)

@@ -158,5 +158,33 @@
   "fecha_publicacion": "2026-12-03 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=8135995516060254447",
   "nota": "Original Score de Justice, 11/12/2026, 30 temas, streaming/CD/vinilo (anunciado por Rockstar 29/10). 22,8 s, cuenta 3-2-1"
+ },
+ {
+  "slug": "pixel_curioso_una_hora_por_dia",
+  "spec": "specs/una_hora.json",
+  "gancho": "Si jugás GTA 6 una hora por día, ¿cuándo terminás la historia?",
+  "formato": "si naciste / vos (personal)",
+  "fecha_publicacion": "2026-12-04 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-6319493212130164454",
+  "voz": "Gemini Orus"
+ },
+ {
+  "slug": "pixel_curioso_leonida_vs_florida",
+  "spec": "specs/long5.json",
+  "gancho": "Te muestro once lugares de GTA 6 y vos adivinás en qué lugar real se inspiran. Y la última pregunta tiene que ver con Uruguay.",
+  "formato": "video largo quiz real vs juego",
+  "fecha_publicacion": "2026-12-04 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-5110093208531875082",
+  "voz": "Gemini Orus",
+  "drive": "https://drive.google.com/file/d/18bkzFMlFQy5QKSxFYqwYBicChkEHr4iO/view"
+ },
+ {
+  "slug": "pixel_curioso_rof_caja_sin_disco",
+  "spec": "specs/rof_caja.json",
+  "gancho": "¿Real o falso? La caja de GTA 6 no trae disco.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-04 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-8272454791270154095",
+  "voz": "Gemini Orus"
  }
 ]

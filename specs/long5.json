@@ -1,0 +1,1673 @@
+{
+ "slug": "pixel_curioso_leonida_vs_florida",
+ "bg_tags": [
+  "playa",
+  "agua",
+  "puente",
+  "naturaleza",
+  "atardecer",
+  "skyline",
+  "autopista",
+  "muelle"
+ ],
+ "scenes": [
+  {
+   "say": "Te muestro once lugares de GTA 6 y vos adivinás en qué lugar real se inspiran. Y la última pregunta tiene que ver con Uruguay.",
+   "els": [
+    {
+     "type": "text",
+     "t": "LEONIDA vs FLORIDA REAL",
+     "y": 250,
+     "size": 120,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "11 lugares de GTA 6 · ¿cuál es el real?",
+     "y": 420,
+     "size": 72,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "LA ÚLTIMA: URUGUAY",
+     "y": 640,
+     "at": 4.2,
+     "size": 64
+    }
+   ],
+   "min": 5.0,
+   "chapter": "Intro"
+  },
+  {
+   "say": "Cada pregunta tiene tres opciones y tres segundos. Anotá tus aciertos y al final te digo qué tan bien conocés Leonida.",
+   "els": [
+    {
+     "type": "text",
+     "t": "3 OPCIONES · 3 SEGUNDOS",
+     "y": 300,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "anotá tus aciertos",
+     "y": 460,
+     "size": 80,
+     "color": "teal",
+     "at": 2.4,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0
+  },
+  {
+   "say": "Primero, la más fácil. Váis Síti, la gran ciudad de GTA 6, ¿en qué ciudad real se inspira? ¿Miami, Orlando o Tampa?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 1 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Vice City se inspira en…",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Miami",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Orlando",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Tampa",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "chapter": "Vice City"
+  },
+  {
+   "say": "Miami. Igual que en el Váis Síti del año dos mil dos: playas, edificios de colores y neón.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 1 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: MIAMI",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  Miami",
+     "y": 400,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Orlando",
+     "y": 515,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Tampa",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "playas, colores y neón",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "En la vida real, la ciudad de Miami tiene unos cuatrocientos noventa mil habitantes. Y un dato que casi nadie sabe: ya no es la ciudad más grande de Florida. Es Jacksonville.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "EN LA VIDA REAL",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MIAMI · HABITANTES",
+     "y": 230,
+     "size": 70,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 489812,
+     "y": 420,
+     "at": 0.8,
+     "suffix": "",
+     "prefix": "",
+     "dec": 0,
+     "size": 150,
+     "color": "orange",
+     "dur": 1.8
+    },
+    {
+     "type": "pop",
+     "t": "LA MÁS GRANDE: JACKSONVILLE",
+     "y": 650,
+     "at": 5.5,
+     "size": 58
+    }
+   ],
+   "min": 6.0
+  },
+  {
+   "say": "La playa de Váis Síti, con hoteles bajitos de colores pastel, ¿qué playa real copia? ¿South Beach, Daytona o Palm Beach?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 2 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "La playa de Vice City copia…",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  South Beach",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Daytona Beach",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Palm Beach",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "South Beach, en Miami Beach. Esos hoteles son puro estilo art déco.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 2 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: SOUTH BEACH",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  South Beach",
+     "y": 400,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Daytona Beach",
+     "y": 515,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Palm Beach",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "estilo art déco",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "En la vida real, el distrito art déco de Miami Beach tiene unos ochocientos edificios históricos protegidos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "EN LA VIDA REAL",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "DISTRITO ART DÉCO",
+     "y": 230,
+     "size": 80,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 800,
+     "y": 430,
+     "at": 0.8,
+     "suffix": "",
+     "prefix": "≈ ",
+     "dec": 0,
+     "size": 150,
+     "color": "orange",
+     "dur": 1.8
+    },
+    {
+     "type": "text",
+     "t": "edificios históricos",
+     "y": 600,
+     "size": 64,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5
+  },
+  {
+   "say": "En Váis Síti hay un barrio llamado Little Cuba. ¿En qué barrio real se inspira? ¿Doral, Coral Gables o la Pequeña Habana?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 3 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Little Cuba se inspira en…",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Doral",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Coral Gables",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  La Pequeña Habana",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "La Pequeña Habana. Y su calle más famosa, en la vida real, se llama Calle Ocho.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 3 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "C: LA PEQUEÑA HABANA",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  Doral",
+     "y": 400,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Coral Gables",
+     "y": 515,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  La Pequeña Habana",
+     "y": 630,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "calle más famosa: Calle Ocho",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Ahora salimos de la ciudad. Los Cayos de Leonida, ¿qué lugar real son? ¿Las Bahamas, los Cayos de Florida, o Puerto Rico?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 4 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Los Leonida Keys son…",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Las Bahamas",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Los Cayos de Florida",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Puerto Rico",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "chapter": "Los Cayos"
+  },
+  {
+   "say": "Los Cayos de Florida. Una cadena de islas unidas por una ruta sobre el mar.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 4 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: LOS CAYOS DE FLORIDA",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  Las Bahamas",
+     "y": 400,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Los Cayos de Florida",
+     "y": 515,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Puerto Rico",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "islas unidas por una ruta sobre el mar",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "En la vida real, los Cayos son unas mil setecientas islas. Y la carretera que los une mide unos ciento ochenta kilómetros, con cuarenta y dos puentes.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "EN LA VIDA REAL",
+     "at": 0.1
+    },
+    {
+     "type": "count",
+     "to": 1700,
+     "y": 250,
+     "at": 0.6,
+     "suffix": " ISLAS",
+     "prefix": "≈ ",
+     "dec": 0,
+     "size": 120,
+     "color": "orange",
+     "dur": 1.8
+    },
+    {
+     "type": "count",
+     "to": 180,
+     "y": 450,
+     "at": 3.0,
+     "suffix": " KM DE RUTA",
+     "prefix": "≈ ",
+     "dec": 0,
+     "size": 110,
+     "color": "teal",
+     "dur": 1.8
+    },
+    {
+     "type": "text",
+     "t": "42 puentes",
+     "y": 620,
+     "size": 80,
+     "color": "white",
+     "at": 5.6,
+     "font": "black"
+    }
+   ],
+   "min": 6.0
+  },
+  {
+   "say": "El puente más famoso de los Cayos se llama Puente de las Siete Millas. ¿Cuánto mide de verdad? ¿Siete millas exactas, menos de siete, o más de siete?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 5 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "El Puente de las Siete Millas mide…",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  7 millas exactas",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Menos de 7",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Más de 7",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Menos de siete. Mide unas seis coma ocho millas. Unos once kilómetros. El nombre redondea para arriba.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 5 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: MENOS DE 7",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  7 millas exactas",
+     "y": 400,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Menos de 7",
+     "y": 515,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Más de 7",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "≈ 6,8 millas · ≈ 11 km",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Grassrivers, el pantano gigante de Leonida, ¿en qué lugar real se inspira? ¿Los Everglades, el delta del Misisipi, o un pantano de Georgia?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 6 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Grassrivers se inspira en…",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Los Everglades",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Delta del Misisipi",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Pantano de Georgia",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "chapter": "El interior"
+  },
+  {
+   "say": "Los Everglades. A los que en la vida real les dicen el río de pasto. Grass rivers: ríos de pasto.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 6 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: LOS EVERGLADES",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  Los Everglades",
+     "y": 400,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Delta del Misisipi",
+     "y": 515,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Pantano de Georgia",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "\"río de pasto\"",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "En la vida real, el parque nacional de los Everglades ocupa unos seis mil cien kilómetros cuadrados. Es la zona salvaje subtropical más grande de Estados Unidos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "EN LA VIDA REAL",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "PARQUE NACIONAL EVERGLADES",
+     "y": 230,
+     "size": 72,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 6100,
+     "y": 420,
+     "at": 1.0,
+     "suffix": " KM²",
+     "prefix": "≈ ",
+     "dec": 0,
+     "size": 150,
+     "color": "orange",
+     "dur": 1.8
+    },
+    {
+     "type": "text",
+     "t": "la zona salvaje subtropical más grande de EE. UU.",
+     "y": 600,
+     "size": 52,
+     "color": "white",
+     "at": 3.5,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0
+  },
+  {
+   "say": "Vamos por la mitad. ¿Cuántas llevás? Ahora nos metemos en el interior de Leonida, y se pone más difícil.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MITAD DEL CAMINO",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántas llevás?",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    }
+   ],
+   "min": 3.5
+  },
+  {
+   "say": "En el sur de Florida pasa algo que no pasa en ningún otro lugar del planeta. ¿Qué? ¿Conviven caimanes y cocodrilos, hay manatíes, o hay flamencos?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 7 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Solo pasa en el sur de Florida…",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Caimanes y cocodrilos juntos",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Manatíes",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Flamencos",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Caimanes y cocodrilos juntos. El caimán americano y el cocodrilo americano solo conviven ahí.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 7 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: CAIMANES Y COCODRILOS JUNTOS",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  Caimanes y cocodrilos juntos",
+     "y": 400,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Manatíes",
+     "y": 515,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Flamencos",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "caimán y cocodrilo americano",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Ambrosia, el pueblo rural de Leonida, rodeado de plantaciones y una fábrica, ¿en qué pueblo real se inspira? ¿Clewiston, Orlando o Tallahassee?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 8 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Ambrosia se inspira en…",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Clewiston",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Orlando",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Tallahassee",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Clewiston. Un pueblo que vive del azúcar y que se presenta como el pueblo más dulce de Estados Unidos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 8 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: CLEWISTON",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  Clewiston",
+     "y": 400,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Orlando",
+     "y": 515,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Tallahassee",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "\"el pueblo más dulce de EE. UU.\"",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Está al lado del lago Okichobi: unos mil novecientos kilómetros cuadrados. El lago más grande de Florida.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "EN LA VIDA REAL",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "LAGO OKEECHOBEE",
+     "y": 230,
+     "size": 90,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 1900,
+     "y": 420,
+     "at": 1.0,
+     "suffix": " KM²",
+     "prefix": "≈ ",
+     "dec": 0,
+     "size": 150,
+     "color": "orange",
+     "dur": 1.8
+    },
+    {
+     "type": "text",
+     "t": "el más grande de Florida",
+     "y": 600,
+     "size": 64,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5
+  },
+  {
+   "say": "Rockstar describe a Port Gellhorn como la costa olvidada de Leonida. ¿Existe una costa olvidada en la Florida real? ¿Sí, no, o solo en el juego?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 9 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿Existe una \"costa olvidada\" real?",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Sí",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  No",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Solo en el juego",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Sí. Así le dicen de verdad a un tramo de la costa del golfo, cerca de Apalachicola.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 9 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: SÍ",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  Sí",
+     "y": 400,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  No",
+     "y": 515,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Solo en el juego",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "Forgotten Coast · golfo de México",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Las dos más difíciles. Leonida tiene un parque nacional con un monte. ¿Cuánto mide el punto más alto de la Florida real? ¿Ciento cinco metros, quinientos cuarenta, o mil doscientos?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 10 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Punto más alto de la Florida real",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  105 metros",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  540 metros",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  1.200 metros",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "chapter": "Las más difíciles"
+  },
+  {
+   "say": "Ciento cinco metros. Es el punto más alto más bajo de los cincuenta estados. El monte de Leonida, en la vida real, no existe en Florida.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 10 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: 105 METROS",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  105 metros",
+     "y": 400,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  540 metros",
+     "y": 515,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  1.200 metros",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "el más bajo de los 50 estados",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Y la última, la que casi nadie acierta. ¿Qué es más grande: la Florida real o Uruguay? ¿Florida, Uruguay, o son exactamente iguales?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 11 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿Qué es más grande?",
+     "y": 240,
+     "size": 84,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Florida",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Uruguay",
+     "y": 515,
+     "size": 72,
+     "color": "white",
+     "at": 0.85,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Exactamente iguales",
+     "y": 630,
+     "size": 72,
+     "color": "white",
+     "at": 1.2,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Uruguay, por muy poco. Florida tiene unos ciento setenta mil kilómetros cuadrados. Uruguay, unos ciento setenta y seis mil.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LUGAR 11 DE 11",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: URUGUAY",
+     "y": 240,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  Florida",
+     "y": 400,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Uruguay",
+     "y": 515,
+     "size": 72,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "C  Exactamente iguales",
+     "y": 630,
+     "size": 72,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 560,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "casi del mismo tamaño",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Pero en Florida vive casi siete veces más gente: unos veintitrés millones y medio, contra tres millones y medio de uruguayos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "EN LA VIDA REAL",
+     "at": 0.1
+    },
+    {
+     "type": "bar",
+     "label": "Florida",
+     "val": 23.5,
+     "max": 24,
+     "y": 300,
+     "color": "pink",
+     "at": 0.8,
+     "dec": 1,
+     "suffix": " M"
+    },
+    {
+     "type": "bar",
+     "label": "Uruguay",
+     "val": 3.4,
+     "max": 24,
+     "y": 440,
+     "color": "teal",
+     "at": 3.0,
+     "dec": 1,
+     "suffix": " M"
+    },
+    {
+     "type": "pop",
+     "t": "CASI 7 VECES MÁS GENTE",
+     "y": 620,
+     "at": 5.0,
+     "size": 60
+    }
+   ],
+   "min": 7.0
+  },
+  {
+   "say": "Terminamos. Si acertaste menos de cuatro, te falta recorrer Leonida. De cuatro a ocho, la conocés bien. Y de nueve a once, sos un guía turístico de Váis Síti.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTAS ACERTASTE?",
+     "y": 180,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "0 a 3 · te falta recorrer Leonida",
+     "y": 360,
+     "size": 70,
+     "color": "dim",
+     "at": 2.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "4 a 8 · la conocés bien",
+     "y": 480,
+     "size": 74,
+     "color": "teal",
+     "at": 4.8,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "9 a 11 · GUÍA DE VICE CITY",
+     "y": 610,
+     "size": 96,
+     "color": "orange",
+     "at": 7.0,
+     "font": "black"
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Resultado"
+  },
+  {
+   "say": "Dejá tu puntaje en los comentarios, y decime qué lugar de Leonida querés que comparemos con la vida real. Suscribite a Píxel Curioso: todos los días hay datos nuevos de GTA.",
+   "els": [
+    {
+     "type": "text",
+     "t": "DEJÁ TU PUNTAJE",
+     "y": 260,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "EN LOS COMENTARIOS",
+     "y": 460,
+     "at": 1.5,
+     "size": 70
+    },
+    {
+     "type": "text",
+     "t": "PIXEL CURIOSO · suscribite",
+     "y": 650,
+     "size": 68,
+     "color": "white",
+     "at": 6.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0
+  }
+ ]
+}

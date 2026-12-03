@@ -1,0 +1,169 @@
+{
+ "slug": "pixel_curioso_una_hora_por_dia",
+ "bg_tags": [
+  "techo",
+  "interior",
+  "noche"
+ ],
+ "scenes": [
+  {
+   "say": "Si jugás GTA 6 una hora por día, ¿cuándo terminás la historia?",
+   "els": [
+    {
+     "type": "text",
+     "t": "1 HORA POR DÍA",
+     "y": 450,
+     "size": 112,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuándo terminás",
+     "y": 600,
+     "size": 74,
+     "color": "white",
+     "at": 0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "la historia de GTA 6?",
+     "y": 690,
+     "size": 74,
+     "color": "white",
+     "at": 0,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "La historia principal dura unas sesenta horas, según las reseñas.",
+   "els": [
+    {
+     "type": "text",
+     "t": "HISTORIA PRINCIPAL",
+     "y": 440,
+     "size": 80,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 60,
+     "suffix": " HORAS",
+     "y": 620,
+     "size": 130,
+     "color": "orange",
+     "at": 0.6,
+     "dur": 1.4
+    },
+    {
+     "type": "text",
+     "t": "aprox. · según reseñas",
+     "y": 770,
+     "size": 54,
+     "color": "dim",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "O sea, unos dos meses. Si empezaste el día que salió, terminás a mediados de enero.",
+   "els": [
+    {
+     "type": "text",
+     "t": "≈ 2 MESES",
+     "y": 460,
+     "size": 130,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "empezaste el 19/11",
+     "y": 640,
+     "size": 66,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "TERMINÁS EN ENERO",
+     "y": 800,
+     "at": 2.8,
+     "size": 70
+    }
+   ]
+  },
+  {
+   "say": "¿Y al cien por ciento? Más de ciento cincuenta horas. Unos cinco meses.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿AL 100 %?",
+     "y": 440,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "+150 HORAS",
+     "y": 620,
+     "size": 120,
+     "color": "orange",
+     "at": 1.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "≈ 5 meses, a 1 hora por día",
+     "y": 770,
+     "size": 56,
+     "color": "white",
+     "at": 2.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "¿Cuántas horas por día le das vos? Comentá.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y VOS?",
+     "y": 460,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántas horas por día?",
+     "y": 630,
+     "size": 70,
+     "color": "white",
+     "at": 0.6,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "comentá",
+     "y": 740,
+     "size": 64,
+     "color": "dim",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}
