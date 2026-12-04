@@ -174,13 +174,13 @@ def norm(s):
     s = re.sub(r"\d+", lambda m: num2words(int(m.group()), lang="es"), s)
     s = "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
     for a, b in [("playstation", "pleisteishon"), ("xbox", "equis box"), ("vice city", "vais siti"),
-                 ("gta vi", "gta seis"), ("gta v", "gta cinco"), ("gtavi", "gta seis"), ("gtav", "gta cinco"),
+                 ("gta iv", "gta cuatro"), ("gta iii", "gta tres"), ("chat gpt", "chatgpt"), ("yo tube", "youtube"), ("you tube", "youtube"), ("gta vi", "gta seis"), ("gta v", "gta cinco"), ("gtavi", "gta seis"), ("gtav", "gta cinco"),
                  ("jason", "yeison"), ("mrbeast", "mister bist"), ("mr beast", "mister bist"),
                  ("%", " por ciento")]:
         s = s.replace(a, b)
     toks = re.sub(r"[^a-zñ ]", " ", s).split()
     fix = {"vice": "vais", "city": "siti", "cocodrillos": "cocodrilos", "cocodrillo": "cocodrilo", "callos": "cayos",
-           "km": "kilometros", "kmdos": "kilometros cuadrados", "ardeco": "art deco"}
+           "km": "kilometros", "kmdos": "kilometros cuadrados", "ardeco": "art deco", "gt": "gta", "mediomundo": "medio mundo", "aseis": "seis", "acinco": "cinco"}
     out = []
     for t in toks:
         t = fix.get(t, t)

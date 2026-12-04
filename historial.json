@@ -186,5 +186,32 @@
   "fecha_publicacion": "2026-12-04 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-8272454791270154095",
   "voz": "Gemini Orus"
+ },
+ {
+  "slug": "pixel_curioso_primer_finde_record",
+  "spec": "specs/primer_finde.json",
+  "gancho": "Si jugaste GTA 6 el primer fin de semana, sos parte de un récord.",
+  "formato": "si naciste / vos (personal)",
+  "fecha_publicacion": "2026-12-05 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=2808257435673448104",
+  "voz": "Gemini Orus"
+ },
+ {
+  "slug": "pixel_curioso_que_salio_primero",
+  "spec": "specs/long6.json",
+  "gancho": "¿Qué salió primero? ¿GTA, o Pokémon? Te hago catorce preguntas así. Y la última se define por diez días, y tiene que ver con Messi.",
+  "formato": "video largo quiz qué salió primero",
+  "fecha_publicacion": "2026-12-05 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-3224006939748055880",
+  "voz": "Gemini Orus"
+ },
+ {
+  "slug": "pixel_curioso_rof_cartas_panini",
+  "spec": "specs/rof_panini.json",
+  "gancho": "¿Real o falso? GTA 6 tiene sus propias cartas Panini.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-05 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=7771296589231378350",
+  "voz": "Gemini Orus"
  }
 ]

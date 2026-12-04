@@ -1,0 +1,1914 @@
+{
+ "slug": "pixel_curioso_que_salio_primero",
+ "bg_tags": [
+  "ciudad",
+  "noche",
+  "calle",
+  "manejo",
+  "barrio",
+  "techo",
+  "deportivo",
+  "moto"
+ ],
+ "scenes": [
+  {
+   "say": "¿Qué salió primero? ¿GTA, o Pokémon? Te hago catorce preguntas así. Y la última se define por diez días, y tiene que ver con Messi.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿QUÉ SALIÓ PRIMERO?",
+     "y": 250,
+     "size": 130,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "GTA vs la historia · 14 rondas",
+     "y": 420,
+     "size": 72,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "LA ÚLTIMA: MESSI",
+     "y": 640,
+     "at": 6.0,
+     "size": 64
+    }
+   ],
+   "min": 5.0,
+   "chapter": "Intro",
+   "clip": "h039.mp4"
+  },
+  {
+   "say": "Cada ronda tiene dos opciones y tres segundos. Anotá tus aciertos, y al final te digo qué tan bien sabés la historia de GTA.",
+   "els": [
+    {
+     "type": "text",
+     "t": "2 OPCIONES · 3 SEGUNDOS",
+     "y": 300,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "anotá tus aciertos",
+     "y": 460,
+     "size": 80,
+     "color": "teal",
+     "at": 2.4,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "clip": "h606.mp4"
+  },
+  {
+   "say": "Arrancamos fácil. ¿Qué salió primero? ¿El primer GTA, o Pokémon Rojo y Verde?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 1 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ SALIÓ PRIMERO?",
+     "y": 240,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  El primer GTA",
+     "y": 420,
+     "size": 80,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Pokémon Rojo y Verde",
+     "y": 560,
+     "size": 80,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "chapter": "Fácil",
+   "clip": "h090.mp4"
+  },
+  {
+   "say": "Pokémon. Salió en Japón en febrero de mil novecientos noventa y seis. El primer GTA llegó casi dos años después, a fines de mil novecientos noventa y siete.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 1 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: POKÉMON ROJO Y VERDE",
+     "y": 240,
+     "at": 0.1,
+     "size": 76
+    },
+    {
+     "type": "text",
+     "t": "A  El primer GTA",
+     "y": 420,
+     "size": 80,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Pokémon Rojo y Verde",
+     "y": 560,
+     "size": 80,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "Pokémon 1996 · GTA 1997",
+     "y": 790,
+     "size": 66,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h172.mp4"
+  },
+  {
+   "say": "Y ese primer GTA no se parecía en nada a GTA 6. Se veía desde arriba, como un mapa, con autitos chiquitos. Casi treinta años después, mirá dónde estamos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA 1 · 1997",
+     "y": 260,
+     "size": 110,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "se jugaba visto desde arriba",
+     "y": 430,
+     "size": 72,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "CASI 30 AÑOS DESPUÉS: GTA 6",
+     "y": 640,
+     "at": 6.0,
+     "size": 60
+    }
+   ],
+   "min": 6.0,
+   "clip": "h607.mp4"
+  },
+  {
+   "say": "¿Qué existió primero? ¿El primer GTA, o Google?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 2 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ SALIÓ PRIMERO?",
+     "y": 240,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  El primer GTA",
+     "y": 420,
+     "size": 80,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Google",
+     "y": 560,
+     "size": 80,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h043.mp4"
+  },
+  {
+   "say": "El primer GTA. Google se fundó en septiembre de mil novecientos noventa y ocho, casi un año después.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 2 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: EL PRIMER GTA",
+     "y": 240,
+     "at": 0.1,
+     "size": 76
+    },
+    {
+     "type": "text",
+     "t": "A  El primer GTA",
+     "y": 420,
+     "size": 80,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Google",
+     "y": 560,
+     "size": 80,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "GTA 1997 · Google 1998",
+     "y": 790,
+     "size": 66,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h093.mp4"
+  },
+  {
+   "say": "¿Qué salió primero? ¿GTA dos, o la Pléistéishon dos?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 3 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ SALIÓ PRIMERO?",
+     "y": 240,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 2",
+     "y": 420,
+     "size": 80,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  PlayStation 2",
+     "y": 560,
+     "size": 80,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h173.mp4"
+  },
+  {
+   "say": "GTA dos. Salió en octubre de mil novecientos noventa y nueve, y para la Pléistéishon uno. La dos llegó a Japón en marzo del dos mil.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 3 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: GTA 2",
+     "y": 240,
+     "at": 0.1,
+     "size": 76
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 2",
+     "y": 420,
+     "size": 80,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  PlayStation 2",
+     "y": 560,
+     "size": 80,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "GTA 2 1999 · PS2 2000",
+     "y": 790,
+     "size": 66,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h610.mp4"
+  },
+  {
+   "say": "¿Qué llegó primero? ¿La red social Facebook, o el juego Váis Síti?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 4 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ SALIÓ PRIMERO?",
+     "y": 240,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Facebook",
+     "y": 420,
+     "size": 80,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA Vice City",
+     "y": 560,
+     "size": 80,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h044.mp4"
+  },
+  {
+   "say": "Váis Síti, en octubre del dos mil dos. Facebook abrió recién en febrero del dos mil cuatro.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 4 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: GTA VICE CITY",
+     "y": 240,
+     "at": 0.1,
+     "size": 76
+    },
+    {
+     "type": "text",
+     "t": "A  Facebook",
+     "y": 420,
+     "size": 80,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA Vice City",
+     "y": 560,
+     "size": 80,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "Vice City 2002 · Facebook 2004",
+     "y": 790,
+     "size": 66,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h096.mp4"
+  },
+  {
+   "say": "¿Qué salió primero? ¿GTA cuatro, o el primer iPhone?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 5 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ SALIÓ PRIMERO?",
+     "y": 240,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  GTA IV",
+     "y": 420,
+     "size": 80,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  El primer iPhone",
+     "y": 560,
+     "size": 80,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h174.mp4"
+  },
+  {
+   "say": "El iPhone. Salió en junio del dos mil siete. GTA cuatro llegó en abril del dos mil ocho, casi un año después.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 5 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: EL PRIMER IPHONE",
+     "y": 240,
+     "at": 0.1,
+     "size": 76
+    },
+    {
+     "type": "text",
+     "t": "A  GTA IV",
+     "y": 420,
+     "size": 80,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  El primer iPhone",
+     "y": 560,
+     "size": 80,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "iPhone 2007 · GTA IV 2008",
+     "y": 790,
+     "size": 66,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h634.mp4"
+  },
+  {
+   "say": "Y ojo: ese primer iPhone ni siquiera tenía tienda de aplicaciones. La App Store llegó en julio del dos mil ocho, después de GTA cuatro.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "PRIMER iPHONE",
+     "y": 260,
+     "size": 100,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "sin tienda de aplicaciones",
+     "y": 430,
+     "size": 72,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "APP STORE: JULIO 2008",
+     "y": 640,
+     "at": 5.0,
+     "size": 64
+    }
+   ],
+   "min": 6.0,
+   "clip": "h048.mp4"
+  },
+  {
+   "say": "Ahora se pone más difícil. ¿Qué salió primero? ¿GTA tres, o la primera Équis Box?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 6 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ SALIÓ PRIMERO?",
+     "y": 240,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  GTA III",
+     "y": 420,
+     "size": 80,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  La primera Xbox",
+     "y": 560,
+     "size": 80,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "chapter": "Medio",
+   "clip": "h101.mp4"
+  },
+  {
+   "say": "GTA tres, por menos de un mes. Salió el veintidós de octubre del dos mil uno, y la Équis Box el quince de noviembre.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 6 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: GTA III",
+     "y": 240,
+     "at": 0.1,
+     "size": 76
+    },
+    {
+     "type": "text",
+     "t": "A  GTA III",
+     "y": 420,
+     "size": 80,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  La primera Xbox",
+     "y": 560,
+     "size": 80,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "por menos de un mes",
+     "y": 790,
+     "size": 66,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h175.mp4"
+  },
+  {
+   "say": "¿Qué fue primero? ¿San Andreas, o el primer video de YouTube?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 7 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ SALIÓ PRIMERO?",
+     "y": 240,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  GTA San Andreas",
+     "y": 420,
+     "size": 80,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  El primer video de YouTube",
+     "y": 560,
+     "size": 80,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h635.mp4"
+  },
+  {
+   "say": "San Andreas, en octubre del dos mil cuatro. El primer video de YouTube se subió en abril del dos mil cinco.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 7 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: GTA SAN ANDREAS",
+     "y": 240,
+     "at": 0.1,
+     "size": 76
+    },
+    {
+     "type": "text",
+     "t": "A  GTA San Andreas",
+     "y": 420,
+     "size": 80,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  El primer video de YouTube",
+     "y": 560,
+     "size": 80,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "San Andreas 2004 · YouTube 2005",
+     "y": 790,
+     "size": 66,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h049.mp4"
+  },
+  {
+   "say": "Ese primer video dura diecinueve segundos y se llama Yo en el zoológico. Para entonces, San Andreas ya llevaba seis meses a la venta.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "PRIMER VIDEO DE YOUTUBE",
+     "y": 260,
+     "size": 84,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "\"Me at the zoo\" · abril 2005",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "SAN ANDREAS YA TENÍA 6 MESES",
+     "y": 640,
+     "at": 4.5,
+     "size": 60
+    }
+   ],
+   "min": 6.0,
+   "clip": "h102.mp4"
+  },
+  {
+   "say": "Vamos por la mitad. ¿Cuántas llevás? Lo que viene es más moderno, pero no más fácil.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MITAD DEL CAMINO",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántas llevás?",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    }
+   ],
+   "min": 3.5,
+   "clip": "h177.mp4"
+  },
+  {
+   "say": "¿Qué pasó primero? ¿Uruguay campeón de la Copa América dos mil once, o Minecraft versión final?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 8 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ SALIÓ PRIMERO?",
+     "y": 240,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Uruguay campeón de América",
+     "y": 420,
+     "size": 80,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Minecraft 1.0",
+     "y": 560,
+     "size": 80,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h639.mp4"
+  },
+  {
+   "say": "Uruguay. Le ganó tres a cero a Paraguay en la final, en julio del dos mil once. Minecraft salió de la beta en noviembre de ese año.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 8 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: URUGUAY CAMPEÓN DE AMÉRICA",
+     "y": 240,
+     "at": 0.1,
+     "size": 76
+    },
+    {
+     "type": "text",
+     "t": "A  Uruguay campeón de América",
+     "y": 420,
+     "size": 80,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Minecraft 1.0",
+     "y": 560,
+     "size": 80,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "Uruguay jul 2011 · Minecraft nov 2011",
+     "y": 790,
+     "size": 66,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h054.mp4"
+  },
+  {
+   "say": "Con esa copa, Uruguay llegó a quince títulos de América. En ese momento, era el máximo ganador de la historia del torneo.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "URUGUAY 2011",
+     "y": 260,
+     "size": 110,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 15,
+     "y": 450,
+     "at": 1.5,
+     "suffix": " COPAS AMÉRICA",
+     "prefix": "",
+     "dec": 0,
+     "size": 150,
+     "color": "orange",
+     "dur": 1.8
+    },
+    {
+     "type": "text",
+     "t": "récord del torneo en ese momento",
+     "y": 620,
+     "size": 64,
+     "color": "white",
+     "at": 4.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h107.mp4"
+  },
+  {
+   "say": "¿Qué salió primero? ¿GTA cinco, o la Pléistéishon cuatro?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 9 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ SALIÓ PRIMERO?",
+     "y": 240,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  GTA V",
+     "y": 420,
+     "size": 80,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  PlayStation 4",
+     "y": 560,
+     "size": 80,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h178.mp4"
+  },
+  {
+   "say": "GTA cinco. Salió en septiembre del dos mil trece para la Pléistéishon tres. La cuatro llegó dos meses después.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 9 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: GTA V",
+     "y": 240,
+     "at": 0.1,
+     "size": 76
+    },
+    {
+     "type": "text",
+     "t": "A  GTA V",
+     "y": 420,
+     "size": 80,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  PlayStation 4",
+     "y": 560,
+     "size": 80,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "GTA V sep 2013 · PS4 nov 2013",
+     "y": 790,
+     "size": 66,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h640.mp4"
+  },
+  {
+   "say": "Y GTA cinco terminó saliendo en tres generaciones de Pléistéishon: la tres, la cuatro y la cinco. Pocos juegos duraron tanto.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA V EN 3 GENERACIONES",
+     "y": 260,
+     "size": 90,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "PS3 · PS4 · PS5",
+     "y": 450,
+     "size": 110,
+     "color": "orange",
+     "at": 1.8,
+     "font": "black"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h055.mp4"
+  },
+  {
+   "say": "¿Qué pasó primero? ¿Que Rockstar confirmara que estaba haciendo GTA 6, o Argentina campeona del mundo en Catar?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 10 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ SALIÓ PRIMERO?",
+     "y": 240,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Rockstar confirma GTA 6",
+     "y": 420,
+     "size": 80,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Argentina campeona",
+     "y": 560,
+     "size": 80,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h109.mp4"
+  },
+  {
+   "say": "Rockstar. Lo confirmó en febrero del dos mil veintidós. La final contra Francia fue en diciembre de ese año: tres a tres, y Argentina ganó por penales.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 10 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: ROCKSTAR CONFIRMA GTA 6",
+     "y": 240,
+     "at": 0.1,
+     "size": 76
+    },
+    {
+     "type": "text",
+     "t": "A  Rockstar confirma GTA 6",
+     "y": 420,
+     "size": 80,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Argentina campeona",
+     "y": 560,
+     "size": 80,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "feb 2022 · dic 2022",
+     "y": 790,
+     "size": 66,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h179.mp4"
+  },
+  {
+   "say": "¿Qué salió primero? ¿ChatGPT, o el primer tráiler de GTA 6?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 11 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ SALIÓ PRIMERO?",
+     "y": 240,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  ChatGPT",
+     "y": 420,
+     "size": 80,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Tráiler 1 de GTA 6",
+     "y": 560,
+     "size": 80,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h641.mp4"
+  },
+  {
+   "say": "ChatGPT, a fines de noviembre del dos mil veintidós. El tráiler llegó un año después, en diciembre del dos mil veintitrés.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 11 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: CHATGPT",
+     "y": 240,
+     "at": 0.1,
+     "size": 76
+    },
+    {
+     "type": "text",
+     "t": "A  ChatGPT",
+     "y": 420,
+     "size": 80,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Tráiler 1 de GTA 6",
+     "y": 560,
+     "size": 80,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "ChatGPT 2022 · tráiler 2023",
+     "y": 790,
+     "size": 66,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h056.mp4"
+  },
+  {
+   "say": "Y ese tráiler hizo historia. Tuvo más de noventa y tres millones de vistas en veinticuatro horas. Un récord en YouTube para un video que no es de música. Y este mes cumple tres años.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "TRÁILER 1 · EN 24 HORAS",
+     "y": 250,
+     "size": 80,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 93,
+     "y": 440,
+     "at": 1.5,
+     "suffix": " MILLONES",
+     "prefix": "+",
+     "dec": 0,
+     "size": 150,
+     "color": "orange",
+     "dur": 1.8
+    },
+    {
+     "type": "text",
+     "t": "récord para un video que no es de música",
+     "y": 620,
+     "size": 58,
+     "color": "white",
+     "at": 5.0,
+     "font": "bold"
+    }
+   ],
+   "min": 7.0,
+   "clip": "h110.mp4"
+  },
+  {
+   "say": "Las tres más difíciles. ¿Qué salió primero? ¿El segundo tráiler de GTA 6, o la Nintendo Switch dos?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 12 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ SALIÓ PRIMERO?",
+     "y": 240,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Tráiler 2 de GTA 6",
+     "y": 420,
+     "size": 80,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Nintendo Switch 2",
+     "y": 560,
+     "size": 80,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "chapter": "Difícil",
+   "clip": "h184.mp4"
+  },
+  {
+   "say": "El tráiler dos, el seis de mayo del dos mil veinticinco. La Switch dos salió justo un mes después, el cinco de junio.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 12 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: TRÁILER 2 DE GTA 6",
+     "y": 240,
+     "at": 0.1,
+     "size": 76
+    },
+    {
+     "type": "text",
+     "t": "A  Tráiler 2 de GTA 6",
+     "y": 420,
+     "size": 80,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Nintendo Switch 2",
+     "y": 560,
+     "size": 80,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "por un mes",
+     "y": 790,
+     "size": 66,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h642.mp4"
+  },
+  {
+   "say": "Y la Switch dos salió a unos cuatrocientos cincuenta dólares en Estados Unidos. GTA 6, por ahora, no está en ninguna consola de Nintendo.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "SWITCH 2 · EE. UU.",
+     "y": 260,
+     "size": 90,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 450,
+     "y": 450,
+     "at": 1.2,
+     "suffix": "",
+     "prefix": "≈ US$ ",
+     "dec": 0,
+     "size": 150,
+     "color": "orange",
+     "dur": 1.8
+    },
+    {
+     "type": "text",
+     "t": "GTA 6: no está en Nintendo",
+     "y": 620,
+     "size": 64,
+     "color": "white",
+     "at": 5.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h061.mp4"
+  },
+  {
+   "say": "Esta es durísima. ¿Qué salió primero? ¿El primer tráiler de GTA cinco, o Minecraft versión final?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 13 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ SALIÓ PRIMERO?",
+     "y": 240,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Tráiler 1 de GTA V",
+     "y": 420,
+     "size": 80,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Minecraft 1.0",
+     "y": 560,
+     "size": 80,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h111.mp4"
+  },
+  {
+   "say": "El tráiler de GTA cinco, el dos de noviembre del dos mil once. Minecraft salió de la beta el dieciocho de noviembre. Dieciséis días después.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 13 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: TRÁILER 1 DE GTA V",
+     "y": 240,
+     "at": 0.1,
+     "size": 76
+    },
+    {
+     "type": "text",
+     "t": "A  Tráiler 1 de GTA V",
+     "y": 420,
+     "size": 80,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  Minecraft 1.0",
+     "y": 560,
+     "size": 80,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "por 16 días",
+     "y": 790,
+     "size": 66,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h189.mp4"
+  },
+  {
+   "say": "Rockstar había anunciado GTA cinco el veinticinco de octubre, y una semana después soltó el tráiler. Para cuando Minecraft salió de la beta, el tráiler ya estaba en todos lados.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "25/10/2011 · ANUNCIO",
+     "y": 260,
+     "size": 90,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "2/11/2011 · TRÁILER 1",
+     "y": 420,
+     "size": 90,
+     "color": "orange",
+     "at": 3.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "18/11/2011 · MINECRAFT 1.0",
+     "y": 580,
+     "size": 80,
+     "color": "white",
+     "at": 5.5,
+     "font": "black"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h643.mp4"
+  },
+  {
+   "say": "Y la última, la que se define por diez días. ¿Qué pasó primero? ¿El debut oficial de Messi en el Barcelona, o la salida de San Andreas?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 14 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ SALIÓ PRIMERO?",
+     "y": 240,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  Debut de Messi en el Barça",
+     "y": 420,
+     "size": 80,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA San Andreas",
+     "y": 560,
+     "size": 80,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h062.mp4"
+  },
+  {
+   "say": "Messi. Debutó el dieciséis de octubre del dos mil cuatro, contra el Espanyol. San Andreas salió diez días después, el veintiséis de octubre.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 14 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: DEBUT DE MESSI EN EL BARÇA",
+     "y": 240,
+     "at": 0.1,
+     "size": 76
+    },
+    {
+     "type": "text",
+     "t": "A  Debut de Messi en el Barça",
+     "y": 420,
+     "size": 80,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA San Andreas",
+     "y": 560,
+     "size": 80,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 520,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "por 10 días",
+     "y": 790,
+     "size": 66,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h112.mp4"
+  },
+  {
+   "say": "Messi entró en el minuto ochenta y dos, reemplazando a Deco. Y diez días después, medio mundo estaba jugando San Andreas.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "16/10/2004 · DEBUT DE MESSI",
+     "y": 260,
+     "size": 80,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "entró en el minuto 82 por Deco",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "26/10/2004 · SAN ANDREAS",
+     "y": 640,
+     "at": 5.0,
+     "size": 64
+    }
+   ],
+   "min": 6.0,
+   "clip": "h190.mp4"
+  },
+  {
+   "say": "Terminamos. Si acertaste menos de cinco, te toca repasar. De cinco a diez, sabés bastante. Y de once a catorce, sos una enciclopedia de GTA.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTAS ACERTASTE?",
+     "y": 180,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "0 a 4 · a repasar",
+     "y": 360,
+     "size": 74,
+     "color": "dim",
+     "at": 2.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "5 a 10 · sabés bastante",
+     "y": 480,
+     "size": 74,
+     "color": "teal",
+     "at": 4.6,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "11 a 14 · ENCICLOPEDIA GTA",
+     "y": 610,
+     "size": 96,
+     "color": "orange",
+     "at": 6.8,
+     "font": "black"
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Resultado",
+   "clip": "h648.mp4"
+  },
+  {
+   "say": "Y una de regalo: GTA 6 salió el diecinueve de noviembre. Justo veinte años antes, ese mismo día, salía la Wii en Estados Unidos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DE REGALO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "19 DE NOVIEMBRE",
+     "y": 280,
+     "size": 110,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "2006 · sale la Wii en EE. UU.",
+     "y": 450,
+     "size": 72,
+     "color": "white",
+     "at": 3.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "2026 · sale GTA 6",
+     "y": 560,
+     "size": 80,
+     "color": "teal",
+     "at": 5.5,
+     "font": "black"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h063.mp4"
+  },
+  {
+   "say": "Y otra más. Google arrancó en un garaje de California, en septiembre de mil novecientos noventa y ocho. Para ese momento, el primer GTA ya llevaba casi un año a la venta. Uno empezó en un garaje, y el otro en un estudio chico de Escocia.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DE REGALO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GOOGLE · 1998",
+     "y": 280,
+     "size": 110,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "empezó en un garaje de California",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "GTA ya llevaba casi 1 año a la venta",
+     "y": 590,
+     "size": 70,
+     "color": "orange",
+     "at": 6.5,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h115.mp4"
+  },
+  {
+   "say": "Dejá tu puntaje en los comentarios, y decime qué otra comparación querés que hagamos. Suscribite a Píxel Curioso: todos los días hay datos nuevos de GTA.",
+   "els": [
+    {
+     "type": "text",
+     "t": "DEJÁ TU PUNTAJE",
+     "y": 260,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "EN LOS COMENTARIOS",
+     "y": 460,
+     "at": 1.5,
+     "size": 70
+    },
+    {
+     "type": "text",
+     "t": "PIXEL CURIOSO · suscribite",
+     "y": 650,
+     "size": 68,
+     "color": "white",
+     "at": 6.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h192.mp4"
+  }
+ ]
+}
