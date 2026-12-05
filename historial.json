@@ -213,5 +213,32 @@
   "fecha_publicacion": "2026-12-05 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=7771296589231378350",
   "voz": "Gemini Orus"
+ },
+ {
+  "slug": "pixel_curioso_33mil_personajes",
+  "spec": "specs/personajes33mil.json",
+  "gancho": "Si saludaras a un personaje distinto de GTA 6 por día, tardarías más de noventa años en conocerlos a todos.",
+  "formato": "si naciste / vos (personal)",
+  "fecha_publicacion": "2026-12-06 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=5649601931631152602",
+  "voz": "Gemini Orus"
+ },
+ {
+  "slug": "pixel_curioso_noticias_real_o_falso",
+  "spec": "specs/long7.json",
+  "gancho": "Te traigo catorce noticias de GTA 6. Algunas son reales, y otras me las inventé. ¿Las detectás? Y la última es un récord que ningún videojuego había logrado en la historia.",
+  "formato": "video largo real o falso noticias",
+  "fecha_publicacion": "2026-12-06 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-5244268965280920617",
+  "voz": "Gemini Orus"
+ },
+ {
+  "slug": "pixel_curioso_rof_fuente_juventud",
+  "spec": "specs/rof_fuente.json",
+  "gancho": "¿Real o falso? En GTA 6 hay una Fuente de la Juventud.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-06 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=7118346530295858482",
+  "voz": "Gemini Orus"
  }
 ]

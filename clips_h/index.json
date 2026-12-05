@@ -2722,7 +2722,8 @@
 "tags": [
 "avion",
 "agua",
-"atardecer"
+"atardecer",
+"interfaz"
 ],
 "fuente": "GTA 6 clip (11).mp4",
 "inicio": 80
@@ -3565,7 +3566,8 @@
 "tags": [
 "manejo",
 "puente",
-"agua"
+"agua",
+"sensible"
 ],
 "fuente": "GTA 6 clip (12).mp4",
 "inicio": 250
@@ -5823,7 +5825,8 @@
 "file": "h605.mp4",
 "tags": [
 "manejo",
-"calle"
+"calle",
+"interfaz"
 ],
 "fuente": "GTA 6 clip (24).mp4",
 "inicio": 370
@@ -6331,7 +6334,8 @@
 "tags": [
 "manejo",
 "deportivo",
-"calle"
+"calle",
+"sensible"
 ],
 "fuente": "GTA 6 clip (18).mp4",
 "inicio": 60
@@ -7873,7 +7877,8 @@
 "autopista",
 "puente",
 "agua",
-"calle"
+"calle",
+"sensible"
 ],
 "fuente": "GTA 6 clip (22).mp4",
 "inicio": 170
