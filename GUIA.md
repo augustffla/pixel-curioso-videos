@@ -105,4 +105,12 @@ Antes de escribir cada Short, escribir **5 ganchos distintos** y elegir el mejor
 3. ¿Crea una pregunta que solo se responde mirando hasta el final?
 4. ¿Se entiende sin sonido? (el texto en pantalla del primer cuadro dice lo mismo que la voz, máx. 5 palabras)
 5. ¿Es verdadero y está verificado? Un gancho exagerado o falso está prohibido.
-Ejemplos de ganchos que funcionaron: "Si naciste cuando salió GTA 5, hoy tenés 13 años"; "En Argentina hay que trabajar 8 días para pagar GTA 6". Los que fallaron: "¿Sabés esto de GTA 6?", "¿Por qué la PS5 está más cara?" (vagos, sin dato).
+Referencias EXTERNAS (Shorts de GTA 6 que sí explotaron, nov–dic 2026; nuestros videos NO son referencia porque ninguno fue viral). Tomar el MECANISMO, nunca copiar el texto:
+- Situación con la que el que mira se identifica (POV / "cuando…"): "POV: dando a luz el día que sale GTA 6" (28 M, el Short más visto del lanzamiento); "Cuando GTA 6 está al 99 %" (1,3 M). → Mecanismo: la vida del jugador, no datos del juego. Versión nuestra: "Cuando le explicás a tu vieja por qué gastaste 80 dólares en GTA 6".
+- Afirmación sobre algo TUYO: "Por esto GTA 6 no va a derretir tu PS5" (2,5 M). → "tu consola", "tu sueldo", "tu país".
+- "El primero del mundo" / logro: "El primer avión robado del mundo en GTA 6" (3,6 M).
+- Frase sin terminar o polémica: "El mayor problema de GTA 6…" (1,8 M).
+- Medición concreta: "¿Cuánto tardás en cruzar el mapa de GTA 6 volando?".
+- Mito vs verdad: "5 clips virales de GTA 6 que engañaron a millones".
+Fórmulas que repiten los estudios de retención: afirmación específica (no genérica) en el primer segundo; conjunto numerado corto ("3 cosas de GTA 6 que parecen mentira pero son reales", máximo 5); el resultado primero y la explicación después; pregunta abierta que se responde al final. Medir: más de 70 % de "se quedaron viendo" = buen gancho; menos de 50 % = reescribir.
+Ganchos que fallaron en nuestro canal (no repetir): "¿Sabés esto de GTA 6?", "¿Por qué la PS5 está más cara?" (vagos, sin dato).
