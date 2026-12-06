@@ -74,9 +74,9 @@ def text(d, s, y, size, fill, t, bold=False, glow=True, x=None, anchor="mm"):
     if a <= 0: return
     size = fit(s, size, bold) if anchor == "mm" else size
     dy = (1 - ease(t)) * 60; f = F(size, bold); xx = W // 2 if x is None else x
-    if glow:
-        for o in (8, 5): d.text((xx + o, y + dy + o), s, font=f, fill=C["pink"] + (int(a * .55),), anchor=anchor)
-    d.text((xx, y + dy), s, font=f, fill=fill + (a,), anchor=anchor)
+    if glow:  # sombra dura + contorno negro grueso: se lee sobre fondo brillante
+        d.text((xx + 6, y + dy + 8), s, font=f, fill=(0, 0, 0, int(a * .6)), anchor=anchor, stroke_width=max(4, size // 11), stroke_fill=(0, 0, 0, int(a * .6)))
+    d.text((xx, y + dy), s, font=f, fill=fill + (a,), anchor=anchor, stroke_width=max(4, size // 11), stroke_fill=(0, 0, 0, a))
 
 def fmtnum(v, dec=0):
     s = f"{v:,.{dec}f}".replace(",", "X").replace(".", ",").replace("X", ".")
@@ -125,8 +125,10 @@ def draw_el(d, e, t):
 def vid_bg(raw):
     a = np.frombuffer(raw, np.uint8).reshape(H, W, 3).astype(np.float32)
     y = np.linspace(0, 1, H)[:, None, None]
-    shade = 0.42 - 0.12 * np.abs(y - 0.45)          # oscurece, un poco más arriba y abajo
-    a = a * shade + np.array([48, 12, 70]) * 0.30     # tinte violeta de la marca
+    # 06/12: fondo brillante y saturado (antes 0.42 + violeta: se veía apagado y la gente deslizaba)
+    g = a.mean(axis=2, keepdims=True); a = g + (a - g) * 1.35          # más saturación
+    shade = 0.92 - 0.30 * np.clip(np.abs(y - 0.40) - 0.15, 0, 1)     # apenas oscurece bordes
+    a = a * shade * 1.06
     return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
 
 def frame(scene, t, gt, dur, bg=None):
@@ -153,6 +155,9 @@ def render_scene(args):
                                "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     for i in range(n):
         t = i / FPS; bg = vid_bg(rd.stdout.read(W * H * 3)) if rd else None
+        if bg is not None and start == 0 and t < 0.6:  # golpe de zoom en el primer segundo
+            z = 1 + 0.14 * (1 - ease(t / 0.6)); cw, ch = int(W / z), int(H / z)
+            bg = bg.crop(((W - cw) // 2, (H - ch) // 2, (W + cw) // 2, (H + ch) // 2)).resize((W, H))
         p.stdin.write(frame(scene, t, start + t, dur, bg).tobytes())
     if rd: rd.kill()
     p.stdin.close()

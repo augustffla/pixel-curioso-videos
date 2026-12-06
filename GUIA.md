@@ -78,3 +78,16 @@ El contenido va entre y≈380 y y≈1180 (abajo está el sol). El texto del ganc
 - Respaldo automático: si falta `GEMINI_API_KEY`, Google está bloqueado, se agotó la cuota o la verificación falla, el motor usa la voz de antes (Kokoro). El motivo queda en `out/<video>/voz.txt`: **ponerlo siempre en el resumen** (qué voz salió en cada video).
 - La clave NUNCA va al repo (es público): se lee de la variable de entorno.
 - El audio crudo de cada pedido queda en `out/<video>/gemini_raw_<hash>.wav`; si el corte/verificación falla, se puede volver a correr y reusa ese audio sin gastar cuota. Para el largo, correr la voz en segundo plano (puede tardar más de 5 min).
+
+## Diagnóstico 06/12 (YouTube Studio, 28 días) y reglas nuevas
+- Shorts: 20,5 K vistas pero **62 % de la gente desliza sin mirar** (solo 37,8 % "se quedó viendo"). Cada Short se frena en ~800–1.000 vistas porque YouTube lo prueba con un grupo chico y, al deslizarlo la mayoría, deja de mostrarlo. Para que despegue hace falta pasar de ~37 % a 60–70 %+. Esto es LO MÁS IMPORTANTE.
+- Largos: 9,7 K impresiones con **0,5 % de clics** (lo sano es 4–10 %) y 49 s de duración media → el problema es miniatura + título, no el contenido. Sin miniatura propia casi nadie hace clic.
+- Audiencia: 99 % nueva, 24 suscriptores. Hombres 25–34.
+- Motor vertical (06/12): fondo brillante y saturado (se sacó el oscurecido violeta), texto con contorno negro grueso y golpe de zoom en el primer segundo. NO volver a oscurecer los fondos.
+- Reglas para el primer segundo de cada Short:
+  1. El primer cuadro ya muestra el número o la frase gancho, ENORME (tamaño 130+), máximo 4–5 palabras. Nada de frases largas en el gancho.
+  2. Elegir para la escena 1 el clip más llamativo (avión, playa, moto de agua, auto deportivo de frente, ciudad de noche con neones). Nunca un auto de espaldas en la ruta para el gancho.
+  3. La primera frase de la voz dice el dato fuerte en las primeras 5–6 palabras ("GTA 6 vendió más que…"), sin introducción.
+  4. Duración 15–25 s. Cortar todo lo que no sea gancho → dato → giro → pregunta.
+  5. El final conecta con el principio (loop): la última frase deja la pregunta que hace volver a ver el gancho.
+- Medir cada día "se quedaron viendo / deslizaron" por Short en Studio (no solo vistas) y anotarlo en aprendizajes.md.
