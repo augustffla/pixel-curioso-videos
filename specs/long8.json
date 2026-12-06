@@ -1,0 +1,1747 @@
+{
+ "slug": "pixel_curioso_gta5_vs_gta6",
+ "bg_tags": [
+  "ciudad",
+  "skyline",
+  "playa",
+  "autopista"
+ ],
+ "scenes": [
+  {
+   "say": "GTA cinco contra GTA 6. Te hago doce preguntas, y en cada una tenés que adivinar cuál gana. Y la última todavía no está decidida: se define este jueves.",
+   "els": [
+    {
+     "type": "text",
+     "t": "GTA 5 vs GTA 6",
+     "y": 250,
+     "size": 140,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "12 rondas · ¿cuál gana?",
+     "y": 420,
+     "size": 80,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "LA ÚLTIMA SE DEFINE EL JUEVES",
+     "y": 640,
+     "at": 6.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "chapter": "Intro",
+   "clip": "h851.mp4"
+  },
+  {
+   "say": "Tenés tres segundos en cada ronda. Anotá tus aciertos, y al final te digo qué tan bien conocés la saga.",
+   "els": [
+    {
+     "type": "text",
+     "t": "3 SEGUNDOS POR RONDA",
+     "y": 300,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "anotá tus aciertos",
+     "y": 460,
+     "size": 80,
+     "color": "teal",
+     "at": 2.4,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "clip": "h283.mp4"
+  },
+  {
+   "say": "Arrancamos fácil. ¿Cuál de los dos tiene una protagonista mujer? ¿GTA cinco, o GTA 6?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 1 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿Cuál tiene una protagonista mujer?",
+     "y": 260,
+     "size": 76,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "chapter": "Fácil",
+   "clip": "h483.mp4"
+  },
+  {
+   "say": "GTA 6. Lucía es una de las dos protagonistas, junto a Yéison. En GTA cinco, los tres protagonistas eran hombres.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 1 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: GTA 6",
+     "y": 250,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "Lucía · GTA 5: tres hombres",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h663.mp4"
+  },
+  {
+   "say": "¿Cuál se inspira en la ciudad real con más habitantes? Los Santos, de GTA cinco, sale de Los Ángeles. Váis Síti, de GTA 6, sale de Miami.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 2 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿Cuál ciudad real tiene más gente?",
+     "y": 260,
+     "size": 76,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h661.mp4"
+  },
+  {
+   "say": "GTA cinco, y por paliza. Los Ángeles tiene casi tres millones novecientos mil habitantes. La ciudad de Miami, unos cuatrocientos cuarenta mil.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 2 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: GTA 5",
+     "y": 250,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "Los Ángeles ≈ 3,9 M · Miami ≈ 440 mil",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h701.mp4"
+  },
+  {
+   "say": "O sea: en Los Ángeles vive casi nueve veces más gente que en Miami. Eso sí: Váis Síti es solo una parte del mapa de GTA 6, que es todo un estado.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "CASI 9 VECES MÁS",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Los Ángeles vs Miami",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "VICE CITY ES SOLO UNA PARTE DE LEONIDA",
+     "y": 640,
+     "at": 4.5,
+     "size": 62
+    }
+   ],
+   "min": 6.0,
+   "clip": "h474.mp4"
+  },
+  {
+   "say": "¿Cuál se inspira en la ciudad real más calurosa? ¿Los Ángeles, de GTA cinco, o Miami, de GTA 6?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 3 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿Cuál ciudad real es más calurosa?",
+     "y": 260,
+     "size": 76,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h519.mp4"
+  },
+  {
+   "say": "GTA 6. En Miami, la temperatura promedio del año está cerca de los veinticinco grados. En Los Ángeles, ronda los diecinueve.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 3 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: GTA 6",
+     "y": 250,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "Miami ≈ 25 °C · Los Ángeles ≈ 19 °C",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h278.mp4"
+  },
+  {
+   "say": "Por eso en GTA 6 casi todo pasa en la playa, en el agua o bajo el sol. Miami tiene clima tropical, y en verano llueve casi todas las tardes.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "CLIMA TROPICAL",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "sol, playa y lluvia de tarde",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "COMO EN LEONIDA",
+     "y": 640,
+     "at": 4.5,
+     "size": 62
+    }
+   ],
+   "min": 6.0,
+   "clip": "h341.mp4"
+  },
+  {
+   "say": "¿Cuál vendió más copias hasta hoy? ¿GTA cinco, o GTA 6?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 4 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿Cuál vendió más copias hasta hoy?",
+     "y": 260,
+     "size": 76,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h233.mp4"
+  },
+  {
+   "say": "GTA cinco. Ya vendió casi doscientos treinta y cinco millones de copias. Lleva trece años a la venta, y GTA 6 recién arranca.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 4 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: GTA 5",
+     "y": 250,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "GTA 5 ≈ 235 millones",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h388.mp4"
+  },
+  {
+   "say": "Y sumando todos los GTA, la saga ya está cerca de los cuatrocientos ochenta millones de copias. Casi la mitad es de GTA cinco.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "TODA LA SAGA GTA",
+     "y": 250,
+     "size": 90,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 480,
+     "y": 440,
+     "at": 1.5,
+     "suffix": " MILLONES",
+     "prefix": "≈ ",
+     "dec": 0,
+     "size": 150,
+     "color": "orange",
+     "dur": 1.8
+    },
+    {
+     "type": "text",
+     "t": "casi la mitad es GTA 5",
+     "y": 620,
+     "size": 64,
+     "color": "white",
+     "at": 5.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h484.mp4"
+  },
+  {
+   "say": "Ahora se pone más difícil. ¿Cuál se retrasó más veces antes de salir?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 5 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿Cuál se retrasó más veces?",
+     "y": 260,
+     "size": 76,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "chapter": "Medio",
+   "clip": "h214.mp4"
+  },
+  {
+   "say": "GTA 6. Primero iba a salir en otoño del dos mil veinticinco. Lo pasaron a mayo del dos mil veintiséis, y después a noviembre. Dos retrasos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 5 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: GTA 6",
+     "y": 250,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "GTA 6: dos retrasos",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h513.mp4"
+  },
+  {
+   "say": "GTA cinco se retrasó una sola vez. Iba a salir en la primavera del dos mil trece, y terminó saliendo en septiembre.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA 5: UN SOLO RETRASO",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de primavera a septiembre de 2013",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h175.mp4"
+  },
+  {
+   "say": "Y en el segundo retraso de GTA 6, Rockstar hasta pidió disculpas. Dijo que necesitaba esos meses extra para pulir el juego.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "ROCKSTAR PIDIÓ PERDÓN",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "meses extra para pulir el juego",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h606.mp4"
+  },
+  {
+   "say": "¿Cuál llegó más rápido a los mil millones de dólares en ventas?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 6 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿Cuál llegó antes a US$ 1.000 millones?",
+     "y": 260,
+     "size": 76,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h090.mp4"
+  },
+  {
+   "say": "GTA 6. Lo pasó en su primer día. GTA cinco tardó tres días, y en ese momento ya fue un récord en todo el entretenimiento.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 6 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: GTA 6",
+     "y": 250,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "GTA 6: 1 día · GTA 5: 3 días",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h172.mp4"
+  },
+  {
+   "say": "Esta tiene trampa. ¿Cuál salió para computadora el mismo día que en consolas?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 7 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿Cuál salió en PC el primer día?",
+     "y": 260,
+     "size": 76,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h607.mp4"
+  },
+  {
+   "say": "Ninguno de los dos. GTA cinco llegó a computadora en abril del dos mil quince, un año y medio después que en consolas.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 7 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "¡NINGUNO!",
+     "y": 250,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "ninguno",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h043.mp4"
+  },
+  {
+   "say": "Y GTA 6 todavía no tiene versión para computadora. Rockstar no anunció ni fecha, ni requisitos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿GTA 6 EN PC?",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "sin fecha y sin requisitos",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "NADA ANUNCIADO",
+     "y": 640,
+     "at": 4.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h093.mp4"
+  },
+  {
+   "say": "Vamos por la mitad. ¿Cuántas llevás? Y por ahora, ¿quién va ganando: el cinco, o el 6?",
+   "els": [
+    {
+     "type": "text",
+     "t": "MITAD DEL CAMINO",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántas llevás?",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    }
+   ],
+   "min": 3.5,
+   "clip": "h173.mp4"
+  },
+  {
+   "say": "¿Cuál hizo esperar más años desde el juego anterior?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 8 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿Cuál tardó más desde el GTA anterior?",
+     "y": 260,
+     "size": 76,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h610.mp4"
+  },
+  {
+   "say": "GTA 6, y por mucho. Entre GTA cuatro y GTA cinco pasaron cinco años. Entre GTA cinco y GTA 6, trece.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 8 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: GTA 6",
+     "y": 250,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "5 años vs 13 años",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h463.mp4"
+  },
+  {
+   "say": "Y es el salto más largo de toda la saga. Entre GTA tres y GTA cuatro, por ejemplo, pasaron unos seis años y medio. Ni la mitad.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "EL SALTO MÁS LARGO",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "GTA 3 → GTA 4: unos 6 años y medio",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "GTA 5 → GTA 6: 13 AÑOS",
+     "y": 640,
+     "at": 4.5,
+     "size": 62
+    }
+   ],
+   "min": 6.0,
+   "clip": "h742.mp4"
+  },
+  {
+   "say": "Las cuatro más difíciles. ¿Cuál tenía la edición de coleccionista más cara?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 9 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿Cuál edición de coleccionista era más cara?",
+     "y": 260,
+     "size": 76,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "chapter": "Difícil",
+   "clip": "h806.mp4"
+  },
+  {
+   "say": "GTA 6. Cuesta cuatrocientos dólares. Y atención: no trae el juego. La de GTA cinco costaba unos ciento cincuenta, y con el juego adentro.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 9 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: GTA 6",
+     "y": 250,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "GTA 6: US$ 400 · sin el juego",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h275.mp4"
+  },
+  {
+   "say": "¿Y qué trae? Un caimán de juguete, anteojos de sol, una gorra, un bolso, pines, calcomanías y un póster con el mapa. Pero para jugar, tenés que comprar el juego aparte.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ TRAE?",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "un caimán, anteojos, gorra, bolso, pines…",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "EL JUEGO, APARTE",
+     "y": 640,
+     "at": 7.0,
+     "size": 62
+    }
+   ],
+   "min": 7.0,
+   "clip": "h521.mp4"
+  },
+  {
+   "say": "¿De cuál de los dos va a guardar sus archivos de creación la Biblioteca Nacional de Francia?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 10 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿Cuál va a la Biblioteca Nacional de Francia?",
+     "y": 260,
+     "size": 76,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h502.mp4"
+  },
+  {
+   "say": "GTA 6. Rockstar le entregó bocetos y versiones de trabajo del juego que nunca se mostraron. Y desde principios del dos mil veintisiete, los investigadores van a poder verlos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 10 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: GTA 6",
+     "y": 250,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "bocetos nunca vistos",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h555.mp4"
+  },
+  {
+   "say": "Esa biblioteca guarda unos cuarenta millones de objetos, y junta videojuegos desde mil novecientos noventa y dos. Ya tiene unos veinticinco mil.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "BIBLIOTECA NACIONAL DE FRANCIA",
+     "y": 250,
+     "size": 72,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 25000,
+     "y": 440,
+     "at": 1.5,
+     "suffix": " VIDEOJUEGOS",
+     "prefix": "≈ ",
+     "dec": 0,
+     "size": 120,
+     "color": "orange",
+     "dur": 1.8
+    },
+    {
+     "type": "text",
+     "t": "y unos 40 millones de objetos",
+     "y": 620,
+     "size": 64,
+     "color": "white",
+     "at": 5.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h096.mp4"
+  },
+  {
+   "say": "¿Cuál tardó más en salir desde su primer tráiler?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 11 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿Cuál tardó más desde su primer tráiler?",
+     "y": 260,
+     "size": 76,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h396.mp4"
+  },
+  {
+   "say": "GTA 6. Su primer tráiler salió en diciembre del dos mil veintitrés, y el juego casi tres años después. GTA cinco tardó menos de dos años.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 11 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "B: GTA 6",
+     "y": 250,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "casi 3 años vs menos de 2",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h237.mp4"
+  },
+  {
+   "say": "Y ese primer tráiler de GTA 6 salió un día antes de lo planeado. Se filtró en internet, y Rockstar decidió publicarlo igual esa misma noche.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "SALIÓ UN DÍA ANTES",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "se filtró y lo publicaron igual",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "DICIEMBRE DE 2023",
+     "y": 640,
+     "at": 4.5,
+     "size": 62
+    }
+   ],
+   "min": 6.0,
+   "clip": "h146.mp4"
+  },
+  {
+   "say": "Y la última, la que todavía no está decidida. ¿Cuál ganó el premio al juego del año?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 12 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿Cuál ganó el premio al juego del año?",
+     "y": 260,
+     "size": 76,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "white",
+     "at": 0.5,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "white",
+     "at": 0.9,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h378.mp4"
+  },
+  {
+   "say": "GTA cinco. Lo ganó en diciembre del dos mil trece, en la entrega de premios de la tele de Estados Unidos que después se convirtió en la más grande de los videojuegos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 12 DE 12",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "A: GTA 5",
+     "y": 250,
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "A  GTA 5",
+     "y": 450,
+     "size": 96,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "B  GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black",
+     "x": 640,
+     "anchor": "lm"
+    },
+    {
+     "type": "text",
+     "t": "GTA 5: juego del año 2013",
+     "y": 790,
+     "size": 64,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h791.mp4"
+  },
+  {
+   "say": "¿Y GTA 6? Está nominado a juego del año, y se define este jueves diez de diciembre. Si gana, empatan. ¿Vos qué decís: gana o no gana?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "SE DEFINE EL JUEVES",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 · NOMINADO",
+     "y": 260,
+     "size": 100,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "jueves 10 de diciembre",
+     "y": 430,
+     "size": 74,
+     "color": "white",
+     "at": 2.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "¿GANA O NO GANA?",
+     "y": 640,
+     "at": 6.5,
+     "size": 66
+    }
+   ],
+   "min": 6.0,
+   "clip": "h174.mp4"
+  },
+  {
+   "say": "Resultado final: GTA 6 gana ocho rondas, GTA cinco gana tres, y en una no ganó ninguno. Aunque la última todavía puede cambiar el jueves.",
+   "els": [
+    {
+     "type": "text",
+     "t": "RESULTADO FINAL",
+     "y": 200,
+     "size": 110,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 · 8 rondas",
+     "y": 380,
+     "size": 96,
+     "color": "teal",
+     "at": 2.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "GTA 5 · 3 rondas",
+     "y": 510,
+     "size": 96,
+     "color": "white",
+     "at": 3.5,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "1 ronda sin ganador",
+     "y": 640,
+     "size": 70,
+     "color": "dim",
+     "at": 5.5,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Resultado",
+   "clip": "h273.mp4"
+  },
+  {
+   "say": "¿Y vos? Si acertaste menos de cuatro, te toca repasar. De cuatro a ocho, conocés bien la saga. Y de nueve a doce, sos un experto en GTA.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTAS ACERTASTE?",
+     "y": 180,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "0 a 3 · a repasar",
+     "y": 360,
+     "size": 74,
+     "color": "dim",
+     "at": 2.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "4 a 8 · conocés la saga",
+     "y": 480,
+     "size": 74,
+     "color": "teal",
+     "at": 4.6,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "9 a 12 · EXPERTO EN GTA",
+     "y": 610,
+     "size": 96,
+     "color": "orange",
+     "at": 6.8,
+     "font": "black"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h751.mp4"
+  },
+  {
+   "say": "Dejá tu puntaje en los comentarios, y decime cuál te gusta más: GTA cinco, o GTA 6. Suscribite a Píxel Curioso: todos los días hay datos nuevos de GTA.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁL TE GUSTA MÁS?",
+     "y": 260,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "GTA 5 o GTA 6 · comentá",
+     "y": 460,
+     "at": 1.5,
+     "size": 70
+    },
+    {
+     "type": "text",
+     "t": "PIXEL CURIOSO · suscribite",
+     "y": 650,
+     "size": 68,
+     "color": "white",
+     "at": 6.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h206.mp4"
+  }
+ ]
+}

@@ -240,5 +240,29 @@
   "fecha_publicacion": "2026-12-06 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=7118346530295858482",
   "voz": "Gemini Orus"
+ },
+ {
+  "slug": "pixel_curioso_brian_15mil_frases",
+  "spec": "specs/brian15mil.json",
+  "gancho": "Si escucharas una frase por minuto de un solo personaje de GTA 6, sin dormir, tardarías más de diez días.",
+  "formato": "si naciste / vos (personal)",
+  "fecha_publicacion": "2026-12-07 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=36989813671151289"
+ },
+ {
+  "slug": "pixel_curioso_gta5_vs_gta6",
+  "spec": "specs/long8.json",
+  "gancho": "GTA cinco contra GTA 6. Te hago doce preguntas, y en cada una tenés que adivinar cuál gana. Y la última todavía no está decidida: se define este jueves.",
+  "formato": "video largo comparación GTA 5 vs GTA 6",
+  "fecha_publicacion": "2026-12-07 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-758963817462543011"
+ },
+ {
+  "slug": "pixel_curioso_rof_tenis",
+  "spec": "specs/rof_tenis.json",
+  "gancho": "¿Real o falso? En GTA 6 podés jugar al tenis.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-07 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=5062510014738415946"
  }
 ]

@@ -168,6 +168,7 @@ def tts(lines, outdir):
 def norm(s):
     from num2words import num2words
     s = s.lower()
+    s = re.sub(r"([a-z])(\d)", r"\1 \2", s)  # "gta6" (Whisper junta) -> "gta 6"
     s = re.sub(r"(\d+)[\.\s](\d{3})\b", r"\1\2", s)
     s = s.replace("²", " cuadrados")
     s = re.sub(r"(\d+),(\d+)", lambda m: m.group(1) + " coma " + m.group(2), s)

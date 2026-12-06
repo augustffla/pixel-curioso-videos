@@ -1,0 +1,173 @@
+{
+ "slug": "pixel_curioso_rof_tenis",
+ "bg_tags": [
+  "deportivo",
+  "ciudad",
+  "skyline",
+  "techo"
+ ],
+ "scenes": [
+  {
+   "say": "¿Real o falso? En GTA 6 podés jugar al tenis.",
+   "cd": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 440,
+     "size": 116,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "En GTA 6 podés jugar al",
+     "y": 600,
+     "size": 72,
+     "color": "white",
+     "at": 0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "TENIS",
+     "y": 730,
+     "size": 140,
+     "color": "teal",
+     "at": 0,
+     "font": "black"
+    }
+   ],
+   "clip": "c742.mp4"
+  },
+  {
+   "say": "Falso. Rockstar lo planeó, pero lo sacó porque no estaba a la altura de lo que querían.",
+   "els": [
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 440,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "lo planearon",
+     "y": 610,
+     "size": 72,
+     "color": "white",
+     "at": 0.9,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "Y LO SACARON",
+     "y": 730,
+     "size": 96,
+     "color": "orange",
+     "at": 2.2,
+     "font": "black"
+    }
+   ],
+   "clip": "c680.mp4"
+  },
+  {
+   "say": "Y no fue lo único. También sacaron ir al cine y al teatro, decorar tu casa, fabricar objetos, y arrastrarte por el piso.",
+   "els": [
+    {
+     "type": "text",
+     "t": "TAMBIÉN SE CORTÓ:",
+     "y": 430,
+     "size": 84,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "CINE Y TEATRO",
+     "y": 560,
+     "size": 80,
+     "color": "orange",
+     "at": 1.8,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DECORAR TU CASA",
+     "y": 660,
+     "size": 80,
+     "color": "orange",
+     "at": 3.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "FABRICAR OBJETOS",
+     "y": 760,
+     "size": 80,
+     "color": "orange",
+     "at": 4.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ARRASTRARTE",
+     "y": 860,
+     "size": 80,
+     "color": "orange",
+     "at": 5.8,
+     "font": "black"
+    }
+   ],
+   "clip": "c732.mp4"
+  },
+  {
+   "say": "Lo que sí quedó en el juego es el minigolf.",
+   "els": [
+    {
+     "type": "text",
+     "t": "LO QUE SÍ QUEDÓ",
+     "y": 450,
+     "size": 100,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "MINIGOLF",
+     "y": 630,
+     "at": 1.2,
+     "size": 110
+    }
+   ],
+   "clip": "c169.mp4"
+  },
+  {
+   "say": "¿Cuál te hubiera gustado que dejaran? Comentá.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁL QUERÍAS?",
+     "y": 470,
+     "size": 110,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentá",
+     "y": 630,
+     "size": 66,
+     "color": "white",
+     "at": 0.6,
+     "font": "bold"
+    }
+   ],
+   "clip": "c133.mp4"
+  }
+ ]
+}

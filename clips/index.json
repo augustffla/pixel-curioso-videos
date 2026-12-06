@@ -296,7 +296,8 @@
 "tags": [
 "barrio",
 "caminar",
-"autos"
+"autos",
+"interfaz"
 ],
 "fuente": "GTA 6 clip.mp4",
 "inicio": 260
@@ -1814,7 +1815,8 @@
 "ciudad",
 "caminar",
 "tanque-de-agua",
-"barrio"
+"barrio",
+"sensible"
 ],
 "fuente": "GTA 6 clip 4.mp4",
 "inicio": 415
@@ -8825,7 +8827,8 @@
 "tags": [
 "manejo",
 "barrio",
-"calle"
+"calle",
+"sensible"
 ],
 "fuente": "GTA 6 clip (22).mp4",
 "inicio": 410
