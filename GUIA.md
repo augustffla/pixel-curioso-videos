@@ -8,7 +8,7 @@ así que los controles de calidad de esta guía son obligatorios.
 - Metricool: marca **Pixel Curioso**, blogId **8415052** (YouTube UCb2n6lPk3HKN2nSppzsIuqQ + TikTok). Zona horaria America/Montevideo.
   NUNCA publicar en otra marca (Somos.rein = 7321384 y August = 8415042 son de otros proyectos).
 - Repositorio: augustffla/pixel-curioso-videos. Rama `main` = motor, specs, historial. Rama `media` = archivos temporales para Metricool.
-- Por día: **1 video largo (17:00) + 2 Shorts (12:00 y 20:00)**, Montevideo, siempre para el día siguiente. Los Shorts tratan temas que NO tienen nada que ver con el largo del día.
+- Calendario (desde 07/12): **video largo solo lunes, miércoles y viernes a las 17:00**; esos días, 2 Shorts (12:00 y 20:00). **Martes, jueves, sábado y domingo: 3 Shorts** (12:00, 17:00 y 20:00), sin largo. Siempre se programa el día siguiente. Los Shorts no repiten el tema del largo.
 - Drive de entregas a Augusto: carpeta "Pixel Curioso - videos" id `1im_GOsirYlgx4itv1HG_9IIx2_a9mLl9`.
 - `aprendizajes.md`: lo que se aprendió de las estadísticas. Leerlo al empezar y actualizarlo al terminar. Cada día tiene que salir mejor que el anterior.
 
@@ -61,11 +61,11 @@ El contenido va entre y≈380 y y≈1180 (abajo está el sol). El texto del ganc
 - Formatos con movimiento y participación: "¿Real o falso?" con cuenta 3-2-1 (`cd`), rankings, comparaciones por país, "¿cuánto sabés?". Cambiar de escena cada 4–8 s; gancho en los primeros 5 s que promete un pago al final.
 - Capítulos: poner `"chapter": "Nombre"` en la escena que abre cada bloque; el motor escribe `capitulos.txt` (va al final de la descripción, el primero es 00:00).
 - Re-encodear a < 100 MB: `ffmpeg -i X.mp4 -c:v libx264 -crf 24 -maxrate 2200k -bufsize 4400k -preset veryfast -c:a aac -b:a 128k out.mp4`.
-- **Miniaturas: NO se generan imágenes.** Augusto las hace él en Gemini. Escribir **3 prompts para Gemini** (conceptos distintos: A pregunta/tema, B el número más fuerte, C desafío/curiosidad), con esta base:
+- **Miniaturas (desde 07/12): el sistema hace las 3 con `motor/miniaturas.py` (fondo brillante, texto con contorno) y programa el largo CON la miniatura A** (`videoThumbnailUrl` = raw URL de miniatura_A.jpg en la rama media, con el SHA del commit). Motivo: los largos sin miniatura propia tuvieron 0,5 % de clics. Mirar las 3 imágenes antes de programar. Además, escribir 3 prompts de Gemini por si Augusto quiere hacer versiones mejores Escribir **3 prompts para Gemini** (conceptos distintos: A pregunta/tema, B el número más fuerte, C desafío/curiosidad), con esta base:
   "Generá una imagen horizontal 16:9 para miniatura de YouTube. Estilo ilustración de póster de videojuego, muy saturada y con alto contraste, ambientada en una ciudad tropical tipo Miami al atardecer con neones rosas y violetas y palmeras. [personaje: un/a joven latino/a original (no existente) con emoción fuerte: sorpresa, shock o desafío, haciendo algo del tema]. [objeto/escena que cuente el tema]. A la izquierda, texto enorme en [color] con contorno negro grueso que diga exactamente: [máx. 4 palabras] y debajo, más chico en [color]: [texto 2]. Que el texto se lea perfecto en un celular. Sin logos ni marcas registradas."
   Los prompts 2 y 3 empiezan con "Ahora otra miniatura distinta, mismo formato 16:9 y mismo estilo…" para que Augusto los pegue en la misma conversación.
 - **3 títulos** distintos (< 70 caracteres, gancho al principio, sin #shorts). **El título NUNCA repite el texto de la miniatura**: la miniatura y el título se complementan (ej. miniatura "¿MÁS O MENOS?" → título "Creí que sabía todo de GTA 6… hasta que vi estos números"). Nada de estadísticas inventadas en el título ("1 de cada 10…").
-- Programar en Metricool: youtubeData type "video", title = título A, SIN `videoThumbnailUrl` (Augusto pone la de Gemini), madeForKids false, category "GAMING". text = descripción (2–3 oraciones + pregunta + capítulos + #gta6 #gtavi).
+- Programar en Metricool: youtubeData type "video", title = título A, CON `videoThumbnailUrl` (miniatura A), madeForKids false, category "GAMING". text = descripción (2–3 oraciones + pregunta + capítulos + #gta6 #gtavi).
 - **Entrega a Augusto**: crear en la carpeta de Drive un archivo "AAAA-MM-DD <tema>.txt" (create_file) con los 3 títulos, los 3 prompts de Gemini y la descripción. Poner también los 3 títulos y los 3 prompts completos en el resumen final (va a la notificación). Él genera las miniaturas en Gemini, cambia la miniatura y arma la prueba A/B.
 
 ## Si algo falla

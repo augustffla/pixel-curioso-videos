@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import engine_wide as E
 CL = E.CLIPS
-cfg_dark = 0.62
+cfg_dark = 1.0
 
 def bg(tag, k):
     idx = json.load(open(os.path.join(CL, "index.json")))
@@ -20,8 +20,14 @@ def bg(tag, k):
     f = pool[k % len(pool)]["file"]
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "3", "-i", os.path.join(CL, f), "-frames:v", "1",
                     "-vf", "crop=iw*0.84:ih*0.84:iw*0.08:0,scale=1920:1080", "/tmp/_bgf.png"], check=True)
-    a = np.array(Image.open("/tmp/_bgf.png").convert("RGB")).astype(np.float32) * cfg_dark + np.array([48, 12, 70]) * 0.22
+    a = np.array(Image.open("/tmp/_bgf.png").convert("RGB")).astype(np.float32); g = a.mean(axis=2, keepdims=True); a = (g + (a - g) * 1.4) * 1.05
     return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert("RGBA")
+
+def big(d, t, y, size, col):
+    while size > 40 and E.F(size).getlength(t) > 1780: size -= 4
+    f = E.F(size); sw = max(6, size // 9)
+    d.text((960 + 10, y + 12), t, font=f, fill=(0, 0, 0, 170), anchor="mm", stroke_width=sw, stroke_fill=(0, 0, 0, 170))
+    d.text((960, y), t, font=f, fill=tuple(col) + (255,), anchor="mm", stroke_width=sw, stroke_fill=(0, 0, 0, 255))
 
 def pill(d, txt, cx, cy, col, size=130):
     f = E.F(size); w = f.getlength(txt) + 90
@@ -32,14 +38,14 @@ def make(cfg, tag, k, out):
     im = bg(tag, k); ov = Image.new("RGBA", im.size, (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     y = 190
     for t, size, col in cfg.get("lines", []):
-        E.text(d, t, y, size, E.C[col], 1); y += int(size * 1.15)
+        big(d, t, y, size, E.C[col]); y += int(size * 1.15)
     pills = cfg.get("pills", [])
     if pills:
         py = max(y + 110, 520); n = len(pills)
         for i, (t, col) in enumerate(pills): pill(d, t, int(1920 * (i + 1) / (n + 1)), py, col)
         y = py + 150
     if cfg.get("bottom"):
-        t, size, col = cfg["bottom"]; E.text(d, t, max(y + 40, 820), size, E.C[col], 1)
+        t, size, col = cfg["bottom"]; big(d, t, max(y + 40, 820), size, E.C[col])
     im.alpha_composite(ov); im.convert("RGB").resize((1280, 720)).save(out, quality=92)
 
 if __name__ == "__main__":
