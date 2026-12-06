@@ -8,8 +8,9 @@ import numpy as np
 VOICE = os.environ.get("PC_VOICE", "Orus")
 MODEL = os.environ.get("GEMINI_TTS_MODEL", "gemini-2.5-flash-preview-tts")
 SR = 24000
-STYLE = ("Leé este guion en español latino neutro, como narrador de un canal de curiosidades de YouTube: "
-         "con energía, ritmo ágil y entusiasmo natural, y una pausa corta entre cada línea.\n\n")
+STYLE = ("Leé este guion en español rioplatense suave (como un uruguayo que habla claro para toda Latinoamérica), "
+         "con tono de amigo que te cuenta algo increíble: energía, ritmo ágil, entusiasmo natural, "
+         "la primera frase con mucha fuerza, y una pausa corta entre cada línea.\n\n")
 REAL = [("Pléistéishon", "PlayStation"), ("Équis Box", "Xbox"), ("Váis Síti", "Vice City"),
         ("Míster Bist", "MrBeast"), ("Yéison", "Jason")]
 

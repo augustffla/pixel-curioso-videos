@@ -91,3 +91,18 @@ El contenido va entre y≈380 y y≈1180 (abajo está el sol). El texto del ganc
   4. Duración 15–25 s. Cortar todo lo que no sea gancho → dato → giro → pregunta.
   5. El final conecta con el principio (loop): la última frase deja la pregunta que hace volver a ver el gancho.
 - Medir cada día "se quedaron viendo / deslizaron" por Short en Studio (no solo vistas) y anotarlo en aprendizajes.md.
+
+## Identidad del canal (desde 06/12): toque rioplatense
+- Audiencia real: México 23 %, Argentina 14 %, Chile 7 %, España 6 %, Perú 6 %. Por eso el tono es **rioplatense suave, entendible para todos**: voseo siempre ("mirá", "fijate", "¿vos sabías?"), y como mucho UNA expresión local por video ("ojo", "che", "posta", "re", "una locura"). Nada de modismos cerrados que un mexicano no entienda ("bo", "ta", "de pique", "gurí").
+- El narrador es "un uruguayo que te cuenta": cuando haya precios, sueldos o comparaciones, **Uruguay es la referencia fija** y se compara con México, Argentina, Chile y España ("en Uruguay esto sale X; en México, Y").
+- **Formato países todos los días**: al menos 1 Short por día compara países (precios, sueldos, horas de trabajo, población vs ventas). Es el que más hace volver a la gente según YouTube.
+- **Cierre**: terminar con una pregunta que se conteste con el país o con un número ("¿Y en tu país cuánto sale? Decime de dónde sos").
+
+## El gancho (lo más importante del canal)
+Antes de escribir cada Short, escribir **5 ganchos distintos** y elegir el mejor con este filtro (anotar en aprendizajes.md los 5 y cuál ganó):
+1. ¿Tiene un número o una afirmación concreta y sorprendente en las primeras 5 palabras? (no "¿sabés esto?", no introducciones)
+2. ¿Habla de VOS o de TU país? ("Si jugás…", "En tu país…", "Vos pagaste…")
+3. ¿Crea una pregunta que solo se responde mirando hasta el final?
+4. ¿Se entiende sin sonido? (el texto en pantalla del primer cuadro dice lo mismo que la voz, máx. 5 palabras)
+5. ¿Es verdadero y está verificado? Un gancho exagerado o falso está prohibido.
+Ejemplos de ganchos que funcionaron: "Si naciste cuando salió GTA 5, hoy tenés 13 años"; "En Argentina hay que trabajar 8 días para pagar GTA 6". Los que fallaron: "¿Sabés esto de GTA 6?", "¿Por qué la PS5 está más cara?" (vagos, sin dato).
