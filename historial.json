@@ -264,5 +264,41 @@
   "formato": "real o falso de 1 dato",
   "fecha_publicacion": "2026-12-07 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=5062510014738415946"
+ },
+ {
+  "slug": "pixel_curioso_pc_574_dias",
+  "spec": "specs/pc574.json",
+  "gancho": "Si jugás en PC, GTA cinco te hizo esperar quinientos setenta y cuatro días.",
+  "formato": "si naciste / vos (personal)",
+  "fecha_publicacion": "2026-12-08 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=4813878631356909436",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ]
+ },
+ {
+  "slug": "pixel_curioso_tga_hora_pais",
+  "spec": "specs/tga_hora.json",
+  "gancho": "La música de GTA 6 va a sonar en vivo este jueves.",
+  "formato": "comparación países",
+  "fecha_publicacion": "2026-12-08 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-6689569569472361549",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ]
+ },
+ {
+  "slug": "pixel_curioso_rof_mapa",
+  "spec": "specs/rof_mapa.json",
+  "gancho": "¿Real o falso? El mapa de papel de GTA 6 se vende aparte.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-08 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=2829419276013880778",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ]
  }
 ]

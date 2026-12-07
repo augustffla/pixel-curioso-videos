@@ -1,0 +1,175 @@
+{
+ "slug": "pixel_curioso_tga_hora_pais",
+ "bg_tags": [
+  "noche",
+  "avion",
+  "atardecer"
+ ],
+ "scenes": [
+  {
+   "say": "La música de GTA 6 va a sonar en vivo este jueves.",
+   "els": [
+    {
+     "type": "text",
+     "t": "GTA 6 EN VIVO",
+     "y": 440,
+     "size": 130,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ESTE JUEVES",
+     "y": 620,
+     "size": 110,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    }
+   ],
+   "clip": "c345.mp4"
+  },
+  {
+   "say": "Los premios arrancan a las nueve y media de la noche en Uruguay, Argentina y Chile.",
+   "els": [
+    {
+     "type": "text",
+     "t": "URUGUAY · ARGENTINA",
+     "y": 440,
+     "size": 72,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "· CHILE ·",
+     "y": 530,
+     "size": 72,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "21:30",
+     "y": 690,
+     "size": 170,
+     "color": "orange",
+     "at": 0.8,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "The Game Awards",
+     "y": 860,
+     "size": 66,
+     "color": "dim",
+     "at": 0.1,
+     "font": "bold"
+    }
+   ],
+   "clip": "c297.mp4"
+  },
+  {
+   "say": "En Perú y Colombia, a las siete y media. Y en México, a las seis y media.",
+   "els": [
+    {
+     "type": "text",
+     "t": "PERÚ · COLOMBIA",
+     "y": 440,
+     "size": 80,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "19:30",
+     "y": 580,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MÉXICO",
+     "y": 760,
+     "size": 80,
+     "color": "white",
+     "at": 2.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "18:30",
+     "y": 900,
+     "size": 130,
+     "color": "teal",
+     "at": 2.6,
+     "font": "black"
+    }
+   ],
+   "clip": "c342.mp4"
+  },
+  {
+   "say": "Y en España... a la una y media de la madrugada del viernes.",
+   "els": [
+    {
+     "type": "text",
+     "t": "ESPAÑA",
+     "y": 450,
+     "size": 110,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "01:30",
+     "y": 640,
+     "size": 170,
+     "color": "orange",
+     "at": 1.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de la madrugada",
+     "y": 800,
+     "size": 70,
+     "color": "dim",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "clip": "c303.mp4"
+  },
+  {
+   "say": "¿A qué hora lo mirás vos? Decime de dónde sos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 470,
+     "size": 112,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 630,
+     "size": 66,
+     "color": "white",
+     "at": 0.6,
+     "font": "bold"
+    }
+   ],
+   "clip": "c861.mp4"
+  }
+ ]
+}
