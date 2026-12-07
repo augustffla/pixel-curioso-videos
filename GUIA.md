@@ -114,3 +114,8 @@ Referencias EXTERNAS (Shorts de GTA 6 que sí explotaron, nov–dic 2026; nuestr
 - Mito vs verdad: "5 clips virales de GTA 6 que engañaron a millones".
 Fórmulas que repiten los estudios de retención: afirmación específica (no genérica) en el primer segundo; conjunto numerado corto ("3 cosas de GTA 6 que parecen mentira pero son reales", máximo 5); el resultado primero y la explicación después; pregunta abierta que se responde al final. Medir: más de 70 % de "se quedaron viendo" = buen gancho; menos de 50 % = reescribir.
 Ganchos que fallaron en nuestro canal (no repetir): "¿Sabés esto de GTA 6?", "¿Por qué la PS5 está más cara?" (vagos, sin dato).
+
+## TikTok (reactivado 07/12)
+- Cada Short se programa en **YouTube y TikTok** en el mismo post de Metricool (providers youtube + tiktok), a la misma hora. Los videos largos van **solo a YouTube**.
+- tiktokData: title = título del Short sin "#shorts" (máx. ~90 caracteres, con 1–2 emojis), privacyOption "PUBLIC_TO_EVERYONE", autoAddMusic false, isAigc false. En el texto del post, hashtags al principio (#gta6 #gtavi #gaming) y terminar con la pregunta del video.
+- Antes de la pausa TikTok daba 0 vistas en todo. Medir cada día las vistas de TikTok por video y anotarlo en aprendizajes.md. Si después de 5 días siguen en 0, avisar en el resumen (posible problema de la cuenta, no del contenido).
