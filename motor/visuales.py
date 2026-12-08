@@ -1,82 +1,87 @@
-"""Apoyos visuales automáticos: cuando la voz nombra algo, aparece un ícono (emoji tipo sticker) o un sello.
-Se agregan solos a cada escena según las palabras del guion. En el spec se puede:
-  - poner "noauto": true en una escena para que no agregue nada,
-  - agregar a mano {"type": "emoji", "e": "🐊", "at": 1.2} o {"type": "badge", "t": "GTA VI", "at": 0.5}.
-NO se usan logos oficiales (marcas registradas): para GTA VI se muestra un sello propio del canal."""
-import os, re
-from PIL import Image, ImageDraw, ImageFont
-HERE = os.path.dirname(os.path.abspath(__file__))
-_FONT = next(p for p in [f"{HERE}/fonts/NotoColorEmoji.ttf", "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"] if os.path.exists(p))
+"""Referencias visuales con imágenes reales, sin recargar:
+- Bandera real del país cuando la voz lo nombra (img/flags, de flag-icons, licencia MIT).
+- Lugares y vehículos: NO van tarjetas automáticas (imagen del juego sobre imagen del juego queda pobre); en su lugar,
+  el fondo de esa escena tiene que mostrar lo que se nombra (elegir el clip por etiqueta o con "clip").
+- La tarjeta manual {"type": "card"} queda disponible solo para casos puntuales.
+Máximo 1 referencia por escena; hasta 2 banderas juntas.
+NO usar logos oficiales (GTA, Rockstar, PlayStation, Xbox): son marcas registradas.
+En el spec: "noauto": true en una escena para que no ponga nada; o a mano
+{"type": "flag", "codes": ["uy", "ar"], "at": 1.0} / {"type": "card", "tag": "avion", "cap": "Aeropuerto", "at": 1.0}."""
+import os, re, json, hashlib, subprocess
+from PIL import Image, ImageDraw
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 _cache = {}
-
-FLAGS = {"uruguay": "🇺🇾", "argentin": "🇦🇷", "méxico": "🇲🇽", "mexic": "🇲🇽", "chile": "🇨🇱", "españa": "🇪🇸", "perú": "🇵🇪",
-         "colombia": "🇨🇴", "brasil": "🇧🇷", "estados unidos": "🇺🇸", "japón": "🇯🇵", "venezuela": "🇻🇪", "paraguay": "🇵🇾",
-         "bolivia": "🇧🇴", "ecuador": "🇪🇨", "francia": "🇫🇷", "inglaterra": "🇬🇧", "reino unido": "🇬🇧", "alemania": "🇩🇪"}
-WORDS = [  # (raíz de palabra, emoji) — el primero que aparece gana
-    ("dólar", "💵"), ("dolar", "💵"), ("plata", "💸"), ("pesos", "💸"), ("sueldo", "💰"), ("salario", "💰"), ("millones", "💰"),
-    ("precio", "🏷️"), ("cuesta", "🏷️"), ("vale", "🏷️"), ("récord", "🏆"), ("record", "🏆"), ("guinness", "🏆"), ("premio", "🏆"),
-    ("año", "📅"), ("días", "📅"), ("horas", "⏰"), ("minuto", "⏱️"), ("segundo", "⏱️"),
-    ("consola", "🎮"), ("playstation", "🎮"), ("pléistéishon", "🎮"), ("ps5", "🎮"), ("xbox", "🎮"), ("équis box", "🎮"), ("jug", "🎮"),
-    ("tráiler", "🎬"), ("trailer", "🎬"), ("película", "🎬"), ("cine", "🎬"), ("vistas", "👀"), ("youtube", "▶️"),
-    ("caimán", "🐊"), ("caiman", "🐊"), ("cocodrilo", "🐊"), ("tiburón", "🦈"), ("animal", "🐾"), ("perro", "🐶"),
-    ("avión", "✈️"), ("aviones", "✈️"), ("auto", "🚗"), ("autos", "🚗"), ("moto", "🏍️"), ("barco", "🚤"), ("lancha", "🚤"),
-    ("playa", "🏖️"), ("mapa", "🗺️"), ("ciudad", "🏙️"), ("florida", "🌴"), ("miami", "🌴"), ("vice", "🌴"),
-    ("policía", "🚓"), ("policia", "🚓"), ("música", "🎵"), ("canción", "🎵"), ("radio", "📻"), ("celular", "📱"), ("teléfono", "📱"),
-    ("internet", "🌐"), ("mundo", "🌎"), ("planeta", "🌎"), ("personas", "👥"), ("gente", "👥"), ("habitantes", "👥"), ("jugadores", "👥"),
-    ("falso", "❌"), ("mentira", "❌"), ("real", "✅"), ("verdad", "✅"), ("secreto", "🤫"), ("increíble", "🤯"), ("locura", "🤯"),
-    ("comida", "🍔"), ("fútbol", "⚽"), ("futbol", "⚽"), ("messi", "⚽"), ("tenis", "🎾"), ("golf", "⛳"),
-]
+FLAGS = [("uruguay", "uy"), ("argentin", "ar"), ("méxico", "mx"), ("mexic", "mx"), ("chile", "cl"), ("españa", "es"), ("perú", "pe"),
+         ("colombia", "co"), ("brasil", "br"), ("estados unidos", "us"), ("japón", "jp"), ("venezuela", "ve"), ("paraguay", "py"),
+         ("bolivia", "bo"), ("ecuador", "ec"), ("francia", "fr"), ("reino unido", "gb"), ("inglaterra", "gb"), ("alemania", "de"),
+         ("italia", "it"), ("canadá", "ca"), ("costa rica", "cr"), ("guatemala", "gt"), ("panamá", "pa"), ("puerto rico", "pr")]
+CARDS = [("avión", "avion", "Avión"), ("aviones", "avion", "Aviones"), ("aeropuerto", "avion", "Aeropuerto"),
+         ("playa", "playa", "Playa"), ("moto", "moto", "Moto"), ("lancha", "agua", "Lancha"), ("barco", "agua", "Barco"),
+         ("pantano", "naturaleza", "Pantanos"), ("caimán", "naturaleza", "Pantanos de Leonida"), ("cocodrilo", "naturaleza", "Pantanos de Leonida"),
+         ("vice city", "skyline", "Vice City"), ("váis síti", "skyline", "Vice City"), ("miami", "skyline", "Vice City"),
+         ("mapa", "skyline", "Leonida"), ("leonida", "skyline", "Leonida"), ("noche", "noche", "De noche"),
+         ("auto deportivo", "deportivo", "Autos"), ("autos", "deportivo", "Autos"), ("camión", "camion", "Camión")]
 GTA = re.compile(r"\bgta\s*(6|vi|seis)\b", re.I)
 
-def emoji_img(ch, px):
-    key = (ch, px)
-    if key not in _cache:
-        f = ImageFont.truetype(_FONT, 109)
-        im = Image.new("RGBA", (160, 160), (0, 0, 0, 0))
-        ImageDraw.Draw(im).text((80, 80), ch, font=f, embedded_color=True, anchor="mm")
-        bb = im.getbbox() or (0, 0, 160, 160)
-        _cache[key] = im.crop(bb).resize((px, px), Image.LANCZOS)
-    return _cache[key]
+def _round(im, r):
+    m = Image.new("L", im.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, im.size[0] - 1, im.size[1] - 1], r, fill=255)
+    im = im.convert("RGBA"); im.putalpha(m); return im
 
-def sticker(ov, ch, cx, cy, size, k):
-    """Emoji sobre un círculo blanco con sombra, con rebote k (0..1+)."""
-    if k <= 0.02: return
-    r = int(size * 0.62 * k); d = ImageDraw.Draw(ov)
-    d.ellipse([cx - r + 8, cy - r + 12, cx + r + 8, cy + r + 12], fill=(0, 0, 0, 110))
-    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(255, 255, 255, 245))
-    px = max(8, int(size * 0.82 * k)); im = emoji_img(ch, px)
-    ov.alpha_composite(im, (int(cx - px / 2), int(cy - px / 2)))
+def flag_img(code, w):
+    k = ("f", code, w)
+    if k not in _cache:
+        im = Image.open(f"{HERE}/img/flags/{code}.png").convert("RGB"); h = int(w * 3 / 4)
+        _cache[k] = _round(im.resize((w, h), Image.LANCZOS), int(w * .06))
+    return _cache[k]
 
-def badge(ov, txt, cx, cy, size, k, font_fn, colors):
+def frame_img(tag, w, h):
+    k = ("c", tag, w, h)
+    if k not in _cache:
+        idx = json.load(open(f"{ROOT}/clips_h/index.json"))
+        pool = [e for e in idx if tag in e["tags"] and "sensible" not in e["tags"] and "interfaz" not in e["tags"]] or \
+               [e for e in idx if "skyline" in e["tags"] and "sensible" not in e["tags"] and "interfaz" not in e["tags"]]
+        e = pool[int(hashlib.md5(tag.encode()).hexdigest(), 16) % len(pool)]
+        out = f"/tmp/_card_{tag}.png"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "3", "-i", f"{ROOT}/clips_h/{e['file']}", "-frames:v", "1",
+                        "-vf", f"crop=iw*0.84:ih*0.80:iw*0.08:0,scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}", out], check=True)
+        im = Image.open(out).convert("RGB")
+        _cache[k] = _round(im, int(w * .05))
+    return _cache[k]
+
+def _place(ov, im, cx, cy, k):
     if k <= 0.02: return
-    d = ImageDraw.Draw(ov); f = font_fn(max(10, int(size * k)))
-    w = f.getlength(txt) + 70 * k; h = size * 1.25 * k
-    d.rounded_rectangle([cx - w / 2 + 8, cy - h / 2 + 12, cx + w / 2 + 8, cy + h / 2 + 12], int(h * .3), fill=(0, 0, 0, 120))
-    d.rounded_rectangle([cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2], int(h * .3), fill=colors["pink"] + (255,),
-                        outline=(255, 255, 255, 255), width=max(2, int(6 * k)))
-    d.text((cx, cy + 2), txt, font=f, fill=(255, 255, 255, 255), anchor="mm")
+    w, h = max(4, int(im.size[0] * k)), max(4, int(im.size[1] * k)); im2 = im.resize((w, h))
+    d = ImageDraw.Draw(ov); x, y = int(cx - w / 2), int(cy - h / 2); b = max(3, int(8 * k))
+    d.rounded_rectangle([x - b + 10, y - b + 14, x + w + b + 10, y + h + b + 14], int(w * .06), fill=(0, 0, 0, 120))
+    d.rounded_rectangle([x - b, y - b, x + w + b, y + h + b], int(w * .06), fill=(255, 255, 255, 255))
+    ov.alpha_composite(im2, (x, y)); return (x, y, w, h)
+
+def draw_flag(ov, codes, cx, cy, w, k, font_fn):
+    gap = int(w * 1.15); n = len(codes)
+    for i, c in enumerate(codes):
+        _place(ov, flag_img(c, w), cx + (i - (n - 1) / 2) * gap, cy, k)
+
+def draw_card(ov, tag, cap, cx, cy, w, k, font_fn, colors):
+    h = int(w * 9 / 16); r = _place(ov, frame_img(tag, w, h), cx, cy, k)
+    if r and cap and k > 0.5:
+        x, y, ww, hh = r; f = font_fn(int(w * 0.075)); tw = f.getlength(cap) + 50
+        d = ImageDraw.Draw(ov); yy = y + hh + int(w * 0.02)
+        d.rounded_rectangle([cx - tw / 2, yy, cx + tw / 2, yy + int(w * 0.11)], int(w * .05), fill=colors["pink"] + (255,))
+        d.text((cx, yy + int(w * 0.055)), cap, font=f, fill=(255, 255, 255, 255), anchor="mm")
 
 def auto(scenes, durs_voice, W, H, vertical=True):
-    """Agrega elementos 'emoji'/'badge' a cada escena según el texto hablado."""
-    slots = [(0.22, 0.70), (0.78, 0.70), (0.22, 0.80), (0.78, 0.80)] if vertical else [(0.12, 0.55), (0.88, 0.55), (0.12, 0.30), (0.88, 0.30)]
+    cx, cy = (W // 2, int(H * 0.72)) if vertical else (int(W * 0.80), int(H * 0.40))
+    prev = False; gta_done = False
     for sc, dv in zip(scenes, durs_voice):
-        if sc.get("noauto"): continue
-        say = sc["say"]; low = say.lower(); n = max(1, len(say)); found = []
-        for m in GTA.finditer(say): found.append((m.start(), "badge", "GTA VI"))
-        for k, fl in FLAGS.items():
+        if sc.get("noauto") or any(e["type"] in ("flag", "card") for e in sc["els"]): prev = True; continue
+        say = sc["say"]; low = say.lower(); n = max(1, len(say))
+        flags = []
+        for k, c in FLAGS:
             i = low.find(k)
-            if i >= 0: found.append((i, "emoji", fl))
-        for k, em in WORDS:
-            m = re.search(r"\b" + re.escape(k), low)
-            if m: found.append((m.start(), "emoji", em))
-        found.sort(); used, last, out = set(), -9, []
-        for pos, typ, val in found:
-            t = 0.25 + dv * pos / n
-            if val in used or t - last < 1.1: continue
-            used.add(val); last = t; out.append((t, typ, val))
-            if len(out) >= 3: break
-        for j, (t, typ, val) in enumerate(out):
-            fx, fy = slots[j % len(slots)]
-            el = {"type": typ, "at": round(t, 2), "until": round(t + 1.8, 2), "x": int(W * fx), "y": int(H * fy)}
-            el["e" if typ == "emoji" else "t"] = val
-            sc["els"].append(el)
+            if i >= 0 and c not in [x[1] for x in flags]: flags.append((i, c))
+        flags.sort()
+        if flags:
+            t = 0.25 + dv * flags[0][0] / n
+            sc["els"].append({"type": "flag", "codes": [c for _, c in flags[:2]], "at": round(t, 2), "until": round(min(t + 2.6, dv + 0.6), 2), "x": cx, "y": cy})
+            prev = True; continue
+        prev = False

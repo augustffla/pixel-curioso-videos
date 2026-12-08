@@ -120,8 +120,9 @@ Ganchos que fallaron en nuestro canal (no repetir): "¿Sabés esto de GTA 6?", "
 - tiktokData: title = título del Short sin "#shorts" (máx. ~90 caracteres, con 1–2 emojis), privacyOption "PUBLIC_TO_EVERYONE", autoAddMusic false, isAigc false. En el texto del post, hashtags al principio (#gta6 #gtavi #gaming) y terminar con la pregunta del video.
 - Antes de la pausa TikTok daba 0 vistas en todo. Medir cada día las vistas de TikTok por video y anotarlo en aprendizajes.md. Si después de 5 días siguen en 0, avisar en el resumen (posible problema de la cuenta, no del contenido).
 
-## Apoyos visuales (desde 08/12)
-- `motor/visuales.py` agrega SOLO, en los dos motores, un ícono tipo sticker cuando la voz nombra algo (banderas de países, plata, récord, consola, caimán, avión, etc.) y un sello "GTA VI" propio del canal cuando se dice "GTA 6". Máximo 3 por escena, separados por más de 1 segundo, en los costados de abajo para no tapar el texto.
-- NO usar logos oficiales (GTA, Rockstar, PlayStation, Xbox): son marcas registradas y pueden traer reclamos. El sello es diseño propio.
-- Se puede desactivar en una escena con "noauto": true, o agregar a mano {"type": "emoji", "e": "🐊", "at": 1.2, "x": 300, "y": 1350} / {"type": "badge", "t": "GTA VI", "at": 0.5, "x": 540, "y": 1350}.
-- Si se agrega una palabra nueva frecuente al guion, sumarla a WORDS en visuales.py.
+## Referencias visuales (desde 08/12, versión 2)
+- Augusto NO quiere emojis: quedan mal. Se usan imágenes reales y sin recargar (no en cada frase).
+- Banderas reales (motor/img/flags, flag-icons, licencia MIT): `visuales.py` las pone solas cuando la voz nombra un país (hasta 2 juntas). Si falta un país, sumarlo a FLAGS y generar el PNG desde el paquete npm flag-icons.
+- Lugares, vehículos y animales: que el FONDO de esa escena muestre lo que se nombra (avión, playa, moto, pantano, Vice City de noche…). Elegir el clip por etiqueta (bg_tags de la escena) o fijarlo con "clip". Esto es lo que da la sensación de "referencia visual".
+- NO logos oficiales (GTA VI, Rockstar, PlayStation, Xbox): son marcas registradas y arte con derechos; además arriesgan reclamos. Cuando se dice "GTA 6", el texto en pantalla puede decir "GTA VI" con la tipografía del canal.
+- Manual: {"type": "flag", "codes": ["uy","mx"], "at": 1.0, "x": 540, "y": 1380}; "noauto": true apaga lo automático en una escena.

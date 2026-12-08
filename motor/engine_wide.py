@@ -64,12 +64,12 @@ def text(d, s, y, size, fill, t, bold=False, glow=True, x=None, anchor="mm"):
 
 def draw_el(d, e, t):
     if t > e.get("until", 1e9): return
-    if e["type"] in ("emoji", "badge"):
+    if e["type"] in ("flag", "card"):
         import visuales
         if t < e.get("at", 0): return
         k = back(clamp((t - e["at"]) / 0.35)) * clamp((e.get("until", 1e9) - t) / 0.25)
-        if e["type"] == "emoji": visuales.sticker(d._image, e["e"], e["x"], e["y"], e.get("size", 170), k)
-        else: visuales.badge(d._image, e["t"], e["x"], e["y"], e.get("size", 95), k, F, C)
+        if e["type"] == "flag": visuales.draw_flag(d._image, e["codes"], e["x"], e["y"], e.get("w", 300), k, F)
+        else: visuales.draw_card(d._image, e["tag"], e.get("cap", ""), e["x"], e["y"], e.get("w", 520), k, F, C)
         return
     lt = lambda dur=0.35: clamp((t - e.get("at", 0)) / dur)
     typ = e["type"]; col = C.get(e.get("color", "white"), C["white"])
