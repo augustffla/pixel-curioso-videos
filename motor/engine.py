@@ -240,8 +240,14 @@ def assign_clips(spec):
     if "sensible" not in want: idx = [e for e in idx if "sensible" not in e["tags"] and "interfaz" not in e["tags"]]
     pool = [e for e in idx if want & set(e["tags"])] or idx
     rnd.shuffle(pool); rest = [e for e in idx if e not in pool]; rnd.shuffle(rest); pool += rest
+    used = set()
     for i, sc in enumerate(spec["scenes"]):
-        sc["_bg"] = os.path.join(CLIPS, sc.get("clip") or pool[i % len(pool)]["file"])
+        f = sc.get("clip")
+        if not f and sc.get("bg_tags"):  # fondo que muestra lo que dice la escena
+            st = set(sc["bg_tags"]); cand = [e for e in idx if st & set(e["tags"]) and e["file"] not in used]
+            rnd.shuffle(cand); f = cand[0]["file"] if cand else None
+        if not f: f = next((e["file"] for e in pool if e["file"] not in used), pool[i % len(pool)]["file"])
+        used.add(f); sc["_bg"] = os.path.join(CLIPS, f)
 
 def main(spec_path, outdir):
     spec = json.load(open(spec_path)); outdir = os.path.abspath(outdir); os.makedirs(outdir, exist_ok=True)
