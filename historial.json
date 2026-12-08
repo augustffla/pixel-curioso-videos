@@ -300,5 +300,29 @@
    "youtube",
    "tiktok"
   ]
+ },
+ {
+  "slug": "pixel_curioso_rof_vaciar_lago",
+  "spec": "specs/rof_lago.json",
+  "gancho": "¿Real o falso? En GTA 6 podés vaciar un lago entero.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-09 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-3992962064689643355"
+ },
+ {
+  "slug": "pixel_curioso_10_cosas_raras",
+  "spec": "specs/long9.json",
+  "gancho": "Las diez cosas más raras que encontraron los jugadores en GTA 6, en su primer mes. Y la número uno necesita un truco de hace veinticuatro años.",
+  "formato": "video largo ranking",
+  "fecha_publicacion": "2026-12-09 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-4921174190528314716"
+ },
+ {
+  "slug": "pixel_curioso_descarga_pais",
+  "spec": "specs/descarga_pais.json",
+  "gancho": "GTA 6 pesa doscientos doce gigas. ¿Cuánto tarda en bajar en tu país?",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-09 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-9102208484696439836"
  }
 ]

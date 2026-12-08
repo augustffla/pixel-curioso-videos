@@ -1,0 +1,184 @@
+{
+ "slug": "pixel_curioso_descarga_pais",
+ "bg_tags": [
+  "noche",
+  "avion",
+  "deportivo"
+ ],
+ "scenes": [
+  {
+   "say": "GTA 6 pesa doscientos doce gigas. ¿Cuánto tarda en bajar en tu país?",
+   "els": [
+    {
+     "type": "text",
+     "t": "212 GB",
+     "y": 470,
+     "size": 200,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿CUÁNTO TARDA",
+     "y": 660,
+     "size": 100,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN TU PAÍS?",
+     "y": 790,
+     "size": 100,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    }
+   ],
+   "clip": "c346.mp4"
+  },
+  {
+   "say": "En Uruguay, con el internet típico del país, unas dos horas y media.",
+   "els": [
+    {
+     "type": "text",
+     "t": "URUGUAY",
+     "y": 450,
+     "size": 120,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "≈ 2 h 36 min",
+     "y": 630,
+     "size": 140,
+     "color": "orange",
+     "at": 1.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "estimación",
+     "y": 780,
+     "size": 62,
+     "color": "dim",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "clip": "c354.mp4"
+  },
+  {
+   "say": "En Chile, el más rápido, una hora y veinticuatro. Y en España, una hora cuarenta y dos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "CHILE",
+     "y": 430,
+     "size": 96,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "1 h 24 min",
+     "y": 560,
+     "size": 120,
+     "color": "teal",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ESPAÑA",
+     "y": 740,
+     "size": 96,
+     "color": "white",
+     "at": 3.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "1 h 42 min",
+     "y": 870,
+     "size": 120,
+     "color": "teal",
+     "at": 3.2,
+     "font": "black"
+    }
+   ],
+   "clip": "c740.mp4"
+  },
+  {
+   "say": "Pero en Argentina, más de cuatro horas. Y en México, cuatro horas y media.",
+   "els": [
+    {
+     "type": "text",
+     "t": "ARGENTINA",
+     "y": 430,
+     "size": 96,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "4 h 13 min",
+     "y": 560,
+     "size": 120,
+     "color": "orange",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MÉXICO",
+     "y": 740,
+     "size": 96,
+     "color": "white",
+     "at": 2.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "4 h 31 min",
+     "y": 870,
+     "size": 120,
+     "color": "orange",
+     "at": 2.6,
+     "font": "black"
+    }
+   ],
+   "clip": "c677.mp4"
+  },
+  {
+   "say": "¿Y a vos cuánto te tardó? Decime de dónde sos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y A VOS?",
+     "y": 470,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 630,
+     "size": 66,
+     "color": "white",
+     "at": 0.6,
+     "font": "bold"
+    }
+   ],
+   "clip": "c345.mp4"
+  }
+ ]
+}
