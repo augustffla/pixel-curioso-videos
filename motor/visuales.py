@@ -73,7 +73,7 @@ def auto(scenes, durs_voice, W, H, vertical=True):
     cx, cy = (W // 2, int(H * 0.72)) if vertical else (int(W * 0.80), int(H * 0.40))
     prev = False; gta_done = False
     for sc, dv in zip(scenes, durs_voice):
-        if sc.get("noauto") or any(e["type"] in ("flag", "card") for e in sc["els"]): prev = True; continue
+        if sc.get("noauto") or sc.get("bg") == "dark" or any(e["type"] in ("flag", "card") for e in sc["els"]): prev = True; continue
         say = sc["say"]; low = say.lower(); n = max(1, len(say))
         flags = []
         for k, c in FLAGS:

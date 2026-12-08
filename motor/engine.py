@@ -69,10 +69,10 @@ def fit(s, size, bold, maxw=960):
     while size > 20 and F(size, bold).getlength(s) > maxw: size -= 2
     return size
 
-def text(d, s, y, size, fill, t, bold=False, glow=True, x=None, anchor="mm"):
+def text(d, s, y, size, fill, t, bold=False, glow=True, x=None, anchor="mm", maxw=960):
     a = int(255 * clamp(t))
     if a <= 0: return
-    size = fit(s, size, bold) if anchor == "mm" else size
+    size = fit(s, size, bold, maxw if x is None else 420) if anchor == "mm" else size
     dy = (1 - ease(t)) * 60; f = F(size, bold); xx = W // 2 if x is None else x
     if glow:  # sombra dura + contorno negro grueso: se lee sobre fondo brillante
         d.text((xx + 6, y + dy + 8), s, font=f, fill=(0, 0, 0, int(a * .6)), anchor=anchor, stroke_width=max(4, size // 11), stroke_fill=(0, 0, 0, int(a * .6)))
@@ -84,6 +84,9 @@ def fmtnum(v, dec=0):
 
 def draw_el(d, e, t):
     if t > e.get("until", 1e9): return
+    import anim
+    if e["type"] in anim.TYPES:
+        anim.draw(d._image, e, t, W, H, F, C, lambda dd, s, y, size, fill, tt, bold=False, x=None: text(dd, s, y, size, fill, tt, bold=bold, x=x)); return
     if e["type"] in ("flag", "card"):
         import visuales
         if t < e.get("at", 0): return
@@ -157,11 +160,13 @@ def render_scene(args):
                           "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "18", "-preset", "veryfast",
                           "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
     rd = None
-    if scene.get("_bg"):
+    if scene.get("_bg") and scene.get("bg") != "dark":
         rd = subprocess.Popen(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-i", scene["_bg"], "-vf", f"scale={W}:{H}:flags=bicubic,fps={FPS}",
                                "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     for i in range(n):
         t = i / FPS; bg = vid_bg(rd.stdout.read(W * H * 3)) if rd else None
+        if scene.get("bg") == "dark":
+            import anim; bg = anim.dark_bg(start + t, W, H)
         if bg is not None and start == 0 and t < 0.6:  # golpe de zoom en el primer segundo
             z = 1 + 0.14 * (1 - ease(t / 0.6)); cw, ch = int(W / z), int(H / z)
             bg = bg.crop(((W - cw) // 2, (H - ch) // 2, (W + cw) // 2, (H + ch) // 2)).resize((W, H))

@@ -126,3 +126,10 @@ Ganchos que fallaron en nuestro canal (no repetir): "¿Sabés esto de GTA 6?", "
 - Lugares, vehículos y animales: que el FONDO de esa escena muestre lo que se nombra (avión, playa, moto, pantano, Vice City de noche…). Elegir el clip por etiqueta (bg_tags de la escena) o fijarlo con "clip". Esto es lo que da la sensación de "referencia visual".
 - NO logos oficiales (GTA VI, Rockstar, PlayStation, Xbox): son marcas registradas y arte con derechos; además arriesgan reclamos. Cuando se dice "GTA 6", el texto en pantalla puede decir "GTA VI" con la tipografía del canal.
 - Manual: {"type": "flag", "codes": ["uy","mx"], "at": 1.0, "x": 540, "y": 1380}; "noauto": true apaga lo automático en una escena.
+
+## Escenas animadas (desde 08/12) — usar en TODOS los videos
+- Augusto quiere videos dinámicos: cuando llega el DATO fuerte, cortar el gameplay y pasar a una escena con fondo oscuro de marca ("bg": "dark") y una animación propia de `motor/anim.py`:
+  people_vs (personas vs copias, íconos que se llenan), money (fajos que se apilan + contador que sube), versus (dos paneles + VS), flagfill (bandera que se llena hasta un %), timeline (línea de tiempo).
+- Ritmo típico de un Short de 20–30 s: gancho sobre gameplay → 1 o 2 escenas animadas con el dato → gameplay con el giro → cierre con pregunta. Ejemplo completo: specs/ejemplo_anim.json.
+- En los largos, una animación cada 3–4 escenas (people_vs/versus/timeline encajan en los quiz).
+- Nada de logos oficiales ni personajes (Jason, Lucía) dibujados o pegados: marcas y arte con derechos.
