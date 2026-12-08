@@ -119,3 +119,9 @@ Ganchos que fallaron en nuestro canal (no repetir): "¿Sabés esto de GTA 6?", "
 - Cada Short se programa en **YouTube y TikTok** en el mismo post de Metricool (providers youtube + tiktok), a la misma hora. Los videos largos van **solo a YouTube**.
 - tiktokData: title = título del Short sin "#shorts" (máx. ~90 caracteres, con 1–2 emojis), privacyOption "PUBLIC_TO_EVERYONE", autoAddMusic false, isAigc false. En el texto del post, hashtags al principio (#gta6 #gtavi #gaming) y terminar con la pregunta del video.
 - Antes de la pausa TikTok daba 0 vistas en todo. Medir cada día las vistas de TikTok por video y anotarlo en aprendizajes.md. Si después de 5 días siguen en 0, avisar en el resumen (posible problema de la cuenta, no del contenido).
+
+## Apoyos visuales (desde 08/12)
+- `motor/visuales.py` agrega SOLO, en los dos motores, un ícono tipo sticker cuando la voz nombra algo (banderas de países, plata, récord, consola, caimán, avión, etc.) y un sello "GTA VI" propio del canal cuando se dice "GTA 6". Máximo 3 por escena, separados por más de 1 segundo, en los costados de abajo para no tapar el texto.
+- NO usar logos oficiales (GTA, Rockstar, PlayStation, Xbox): son marcas registradas y pueden traer reclamos. El sello es diseño propio.
+- Se puede desactivar en una escena con "noauto": true, o agregar a mano {"type": "emoji", "e": "🐊", "at": 1.2, "x": 300, "y": 1350} / {"type": "badge", "t": "GTA VI", "at": 0.5, "x": 540, "y": 1350}.
+- Si se agrega una palabra nueva frecuente al guion, sumarla a WORDS en visuales.py.

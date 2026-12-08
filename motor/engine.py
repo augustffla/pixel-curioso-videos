@@ -84,6 +84,13 @@ def fmtnum(v, dec=0):
 
 def draw_el(d, e, t):
     if t > e.get("until", 1e9): return
+    if e["type"] in ("emoji", "badge"):
+        import visuales
+        if t < e.get("at", 0): return
+        k = back(clamp((t - e["at"]) / 0.35)) * clamp((e.get("until", 1e9) - t) / 0.25)
+        if e["type"] == "emoji": visuales.sticker(d._image, e["e"], e["x"], e["y"], e.get("size", 190), k)
+        else: visuales.badge(d._image, e["t"], e["x"], e["y"], e.get("size", 115), k, F, C)
+        return
     lt = lambda dur=0.35: clamp((t - e.get("at", 0)) / dur)
     typ = e["type"]; col = C.get(e.get("color", "white"), C["white"])
     if typ == "text":
@@ -241,6 +248,7 @@ def main(spec_path, outdir):
     lines = [s["say"] for s in spec["scenes"]]
     assign_clips(spec)
     durs_v = tts(lines, outdir)
+    import visuales; visuales.auto(spec["scenes"], durs_v, W, H, vertical=True)
     for s_, dv in zip(spec["scenes"], durs_v):
         if s_.get("cd"):  # cuenta regresiva 3-2-1 después de la voz (igual que engine_wide)
             for k, n_ in enumerate("321"):
