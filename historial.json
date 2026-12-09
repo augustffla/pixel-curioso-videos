@@ -324,5 +324,47 @@
   "formato": "países",
   "fecha_publicacion": "2026-12-09 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-9102208484696439836"
+ },
+ {
+  "slug": "pixel_curioso_rof_zelda_1998",
+  "spec": "specs/rof_zelda.json",
+  "gancho": "¿Real o falso? Esta noche, GTA 6 compite contra un juego de 1998.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-10 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-8828943600648566824",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ],
+  "voz": "Gemini Orus",
+  "duracion_s": 28.4
+ },
+ {
+  "slug": "pixel_curioso_reservas_paises",
+  "spec": "specs/reservas_paises.json",
+  "gancho": "Antes de salir, GTA 6 ya había vendido 32,5 millones de copias.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-10 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-3752107238924399078",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ],
+  "voz": "Gemini Orus",
+  "duracion_s": 24.1
+ },
+ {
+  "slug": "pixel_curioso_actriz_lucia",
+  "spec": "specs/actriz_lucia.json",
+  "gancho": "Rockstar nunca dijo quién hace de Lucía. Pero los premios la delataron.",
+  "formato": "secreto / premios",
+  "fecha_publicacion": "2026-12-10 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=557876443264860301",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ],
+  "voz": "Gemini Orus",
+  "duracion_s": 24.3
  }
 ]

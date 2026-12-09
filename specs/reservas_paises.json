@@ -1,0 +1,152 @@
+{
+ "slug": "pixel_curioso_reservas_paises",
+ "bg_tags": [
+  "avion",
+  "playa",
+  "skyline"
+ ],
+ "scenes": [
+  {
+   "say": "Antes de salir, GTA 6 ya había vendido treinta y dos millones y medio de copias.",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "32,5 M",
+     "y": 480,
+     "size": 210,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ANTES DE SALIR",
+     "y": 680,
+     "size": 110,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    }
+   ],
+   "clip": "c339.mp4"
+  },
+  {
+   "say": "Eso es más que toda la gente de Chile, Uruguay y Paraguay juntos.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "people_vs",
+     "a": {
+      "label": "Chile + Uruguay + Paraguay",
+      "val": 28,
+      "flag": "cl"
+     },
+     "b": {
+      "label": "Reservas de GTA 6",
+      "val": 32.5
+     },
+     "unit": 4,
+     "suf": " M",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "En Uruguay serían nueve copias por persona. En Argentina, siete de cada diez. Y en México, uno de cada cuatro.",
+   "noauto": true,
+   "els": [
+    {
+     "type": "flag",
+     "codes": [
+      "uy"
+     ],
+     "at": 0.1,
+     "until": 2.4,
+     "x": 540,
+     "y": 1330
+    },
+    {
+     "type": "text",
+     "t": "URUGUAY",
+     "y": 430,
+     "size": 96,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "9 POR PERSONA",
+     "y": 560,
+     "size": 110,
+     "color": "orange",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "flag",
+     "codes": [
+      "ar"
+     ],
+     "at": 2.5,
+     "until": 4.6,
+     "x": 540,
+     "y": 1330
+    },
+    {
+     "type": "text",
+     "t": "ARGENTINA: 7 de 10",
+     "y": 730,
+     "size": 84,
+     "color": "teal",
+     "at": 2.5,
+     "font": "black"
+    },
+    {
+     "type": "flag",
+     "codes": [
+      "mx"
+     ],
+     "at": 4.7,
+     "x": 540,
+     "y": 1330
+    },
+    {
+     "type": "text",
+     "t": "MÉXICO: 1 de 4",
+     "y": 860,
+     "size": 84,
+     "color": "teal",
+     "at": 4.7,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "¿Vos lo reservaste o lo compraste después? Decime de dónde sos.",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿LO RESERVASTE?",
+     "y": 480,
+     "size": 116,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 640,
+     "size": 66,
+     "color": "white",
+     "at": 0.6,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

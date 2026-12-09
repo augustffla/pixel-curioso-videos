@@ -1,0 +1,125 @@
+{
+ "slug": "pixel_curioso_actriz_lucia",
+ "bg_tags": [
+  "playa",
+  "atardecer",
+  "ciudad"
+ ],
+ "scenes": [
+  {
+   "say": "Rockstar nunca dijo quién hace de Lucía. Pero los premios la delataron.",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿QUIÉN ES",
+     "y": 470,
+     "size": 150,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LUCÍA?",
+     "y": 640,
+     "size": 190,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ],
+   "clip": "c225.mp4"
+  },
+  {
+   "say": "En la lista de mejor actuación apareció Manni Pérez, por GTA 6. La única del juego en esa categoría.",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "MEJOR ACTUACIÓN",
+     "y": 430,
+     "size": 96,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MANNI L. PEREZ",
+     "y": 590,
+     "size": 110,
+     "color": "orange",
+     "at": 1.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "por GTA VI",
+     "y": 730,
+     "size": 72,
+     "color": "teal",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "clip": "c294.mp4"
+  },
+  {
+   "say": "Los fans sospechaban de ella hace rato. Y ella siempre esquivó las preguntas.",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "LOS FANS",
+     "y": 450,
+     "size": 120,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "YA SOSPECHABAN",
+     "y": 610,
+     "size": 110,
+     "color": "teal",
+     "at": 0.8,
+     "font": "black"
+    }
+   ],
+   "clip": "c354.mp4"
+  },
+  {
+   "say": "Esta noche compite contra otros cuatro actores. ¿Gana Lucía? Comentá.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "Mejor actuación",
+     "a": {
+      "label": "Lucía",
+      "val": "1",
+      "sub": "GTA VI"
+     },
+     "b": {
+      "label": "Rivales",
+      "val": "4",
+      "sub": "otros juegos"
+     },
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "t": "¿GANA LUCÍA?",
+     "y": 1500,
+     "size": 100,
+     "color": "teal",
+     "at": 2.2,
+     "font": "black"
+    }
+   ]
+  }
+ ]
+}
