@@ -1,0 +1,135 @@
+{
+ "slug": "pixel_curioso_rof_huevo_torre",
+ "bg_tags": [
+  "avion",
+  "naturaleza",
+  "techo"
+ ],
+ "scenes": [
+  {
+   "say": "¿Real o falso? En GTA 6, desde la torre más alta, le tirás un huevo a un auto.",
+   "noauto": true,
+   "clip": "c344.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 420,
+     "size": 100,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "UN HUEVO",
+     "y": 590,
+     "size": 170,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DESDE LA TORRE",
+     "y": 770,
+     "size": 120,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Real. Subís unos siete minutos de escaleras, y casi arriba hay un nido con huevos de colores.",
+   "noauto": true,
+   "clip": "c510.mp4",
+   "els": [
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 400,
+     "at": 0.1,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "t": "7 MINUTOS",
+     "y": 600,
+     "size": 120,
+     "color": "orange",
+     "at": 1.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DE ESCALERAS",
+     "y": 740,
+     "size": 90,
+     "color": "white",
+     "at": 1.3,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Agarrás uno, lo tirás por la baranda, y se estrella en el parabrisas de un auto que pasa abajo.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "timeline",
+     "items": [
+      [
+       "1",
+       "subís"
+      ],
+      [
+       "2",
+       "el nido"
+      ],
+      [
+       "3",
+       "¡PLAF!"
+      ]
+     ],
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "¿A quién le tirarías el huevo vos? Comentá.",
+   "noauto": true,
+   "clip": "c334.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿A QUIÉN",
+     "y": 470,
+     "size": 140,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "SE LO TIRÁS?",
+     "y": 640,
+     "size": 120,
+     "color": "orange",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentá",
+     "y": 800,
+     "size": 70,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

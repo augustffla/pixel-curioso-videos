@@ -73,11 +73,12 @@ def _split(audio, lines, norm, model):
 def synth(lines, outdir, norm):
     log = lambda s: open(f"{outdir}/voz.txt", "w").write(s)
     if os.environ.get("PC_VOICE") == "kokoro": return False
-    if not os.environ.get("GEMINI_API_KEY"): log("respaldo: falta GEMINI_API_KEY"); return False
     import soundfile as sf
+    # 11/12: la caché va ANTES que la clave: sin la clave exportada, un re-render pisaba el audio de Gemini con Kokoro
     if all(os.path.exists(f"{outdir}/v_{i}.txt") and open(f"{outdir}/v_{i}.txt").read() == l
            and os.path.exists(f"{outdir}/v_{i}.gemini") for i, l in enumerate(lines)):
         return True
+    if not os.environ.get("GEMINI_API_KEY"): log("respaldo: falta GEMINI_API_KEY"); return False
     from faster_whisper import WhisperModel
     model = WhisperModel("small", device="cpu", compute_type="int8")
     text = STYLE + "\n".join(speakable(l) for l in lines)

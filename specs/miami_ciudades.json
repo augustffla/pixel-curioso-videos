@@ -1,0 +1,163 @@
+{
+ "slug": "pixel_curioso_miami_vs_tu_ciudad",
+ "bg_tags": [
+  "skyline",
+  "noche",
+  "ciudad"
+ ],
+ "scenes": [
+  {
+   "say": "La ciudad real de GTA 6 tiene menos gente que Montevideo.",
+   "noauto": true,
+   "clip": "c350.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "MIAMI",
+     "y": 450,
+     "size": 210,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MENOS GENTE",
+     "y": 640,
+     "size": 130,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "QUE MONTEVIDEO",
+     "y": 800,
+     "size": 130,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "La ciudad de Miami tiene casi quinientas mil personas. Montevideo, casi tres veces más.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "Habitantes",
+     "a": {
+      "label": "Miami",
+      "val": "487 mil",
+      "sub": "Vice City real"
+     },
+     "b": {
+      "label": "Montevideo",
+      "val": "1,3 M",
+      "sub": "casi x3"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Buenos Aires, más de seis veces. Madrid, más de siete. Y la Ciudad de México, casi diecinueve veces.",
+   "noauto": true,
+   "clip": "c354.mp4",
+   "els": [
+    {
+     "type": "flag",
+     "codes": [
+      "ar"
+     ],
+     "at": 0.1,
+     "until": 1.9,
+     "x": 540,
+     "y": 1330
+    },
+    {
+     "type": "text",
+     "t": "BUENOS AIRES x6",
+     "y": 450,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "flag",
+     "codes": [
+      "es"
+     ],
+     "at": 2.0,
+     "until": 3.6,
+     "x": 540,
+     "y": 1330
+    },
+    {
+     "type": "text",
+     "t": "MADRID x7",
+     "y": 610,
+     "size": 110,
+     "color": "teal",
+     "at": 2.0,
+     "font": "black"
+    },
+    {
+     "type": "flag",
+     "codes": [
+      "mx"
+     ],
+     "at": 3.7,
+     "x": 540,
+     "y": 1330
+    },
+    {
+     "type": "text",
+     "t": "CDMX x19",
+     "y": 780,
+     "size": 140,
+     "color": "orange",
+     "at": 3.7,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "¿Tu ciudad le gana a la de GTA 6? Decime de dónde sos.",
+   "noauto": true,
+   "clip": "c341.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿TU CIUDAD",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LE GANA?",
+     "y": 640,
+     "size": 150,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

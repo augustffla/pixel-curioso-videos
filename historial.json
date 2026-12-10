@@ -366,5 +366,48 @@
   ],
   "voz": "Gemini Orus",
   "duracion_s": 24.3
+ },
+ {
+  "slug": "pixel_curioso_miami_vs_tu_ciudad",
+  "spec": "specs/miami_ciudades.json",
+  "gancho": "La ciudad real de GTA 6 tiene menos gente que Montevideo.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-11 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=6856598043702019347",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ],
+  "voz": "Gemini Orus",
+  "duracion_s": 24.4
+ },
+ {
+  "slug": "pixel_curioso_trucos_real_o_falso",
+  "spec": "specs/long10.json",
+  "gancho": "Te traigo catorce cosas sobre los trucos de GTA 6. Algunas son reales, y otras me las inventé. ¿Las detectás? Y la última es el truco más difícil de conseguir de todo el juego.",
+  "formato": "video largo real o falso (trucos)",
+  "fecha_publicacion": "2026-12-11 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=8579642530911505300",
+  "redes": [
+   "youtube"
+  ],
+  "voz": "Gemini Orus",
+  "duracion_s": 356,
+  "titulo": "14 \"trucos\" de GTA 6… y 6 son mentira",
+  "miniatura": "A"
+ },
+ {
+  "slug": "pixel_curioso_rof_huevo_torre",
+  "spec": "specs/rof_huevo.json",
+  "gancho": "¿Real o falso? En GTA 6, desde la torre más alta, le tirás un huevo a un auto.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-11 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-6143709238238032287",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ],
+  "voz": "Gemini Orus",
+  "duracion_s": 22.9
  }
 ]

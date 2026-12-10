@@ -1,0 +1,1728 @@
+{
+ "slug": "pixel_curioso_trucos_real_o_falso",
+ "bg_tags": [
+  "ciudad",
+  "skyline",
+  "playa",
+  "agua"
+ ],
+ "scenes": [
+  {
+   "say": "Te traigo catorce cosas sobre los trucos de GTA 6. Algunas son reales, y otras me las inventé. ¿Las detectás? Y la última es el truco más difícil de conseguir de todo el juego.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 250,
+     "size": 140,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "los trucos de GTA 6",
+     "y": 420,
+     "size": 84,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "LA ÚLTIMA: EL TRUCO MÁS DIFÍCIL",
+     "y": 640,
+     "at": 6.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "chapter": "Intro",
+   "clip": "h483.mp4"
+  },
+  {
+   "say": "Tenés tres segundos para cada una. Anotá cuántas acertás, y al final te digo tu puntaje.",
+   "els": [
+    {
+     "type": "text",
+     "t": "3 SEGUNDOS CADA UNA",
+     "y": 300,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "anotá tus aciertos",
+     "y": 460,
+     "size": 80,
+     "color": "teal",
+     "at": 2.4,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "clip": "h663.mp4"
+  },
+  {
+   "say": "Arrancamos fácil. GTA 6 tiene trucos, como los GTA de siempre. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 1 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 TIENE TRUCOS",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "como los GTA de siempre",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "chapter": "Fácil",
+   "clip": "h661.mp4"
+  },
+  {
+   "say": "Real. Son sesenta y uno en total. Hay trucos de jugador, de armas, de vehículos, de clima, y hasta filtros que cambian cómo se ve todo el juego.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 1 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 TIENE TRUCOS",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "61 trucos en total",
+     "y": 640,
+     "size": 74,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h701.mp4"
+  },
+  {
+   "say": "Diez del jugador, once de combate, veintiún vehículos, tres del ambiente, y dieciséis filtros de pantalla.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "count",
+     "to": 61,
+     "y": 250,
+     "at": 0.3,
+     "suffix": " TRUCOS",
+     "prefix": "",
+     "dec": 0,
+     "size": 130,
+     "color": "orange",
+     "dur": 1.8
+    },
+    {
+     "type": "text",
+     "t": "10 jugador · 11 combate · 21 vehículos",
+     "y": 430,
+     "size": 62,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "3 ambiente · 16 filtros",
+     "y": 540,
+     "size": 62,
+     "color": "teal",
+     "at": 3.5,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h474.mp4"
+  },
+  {
+   "say": "Los trucos se ponen marcando un número en el celular del juego, como en GTA cuatro. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 2 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MARCANDO UN NÚMERO",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en el celular, como en GTA 4",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h519.mp4"
+  },
+  {
+   "say": "Falso. Abrís el celular, mantenés apretado un botón de arriba del control, apretás el otro, y metés una combinación con las flechas.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 2 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "MARCANDO UN NÚMERO",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "celular + 2 botones + flechas",
+     "y": 640,
+     "size": 74,
+     "color": "teal",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h278.mp4"
+  },
+  {
+   "say": "Y como son solo flechas, la combinación es la misma en Pléistéishon y en Équis Box.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "LA MISMA COMBINACIÓN",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en PS5 y en Xbox Series",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    }
+   ],
+   "min": 4.5,
+   "clip": "h341.mp4"
+  },
+  {
+   "say": "Podés usar los trucos desde la primera misión. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 3 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DESDE LA PRIMERA",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "misión del juego",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h233.mp4"
+  },
+  {
+   "say": "Falso. Primero tenés que terminar toda la historia principal. Y después, cada truco se desbloquea con su propio desafío.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 3 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "DESDE LA PRIMERA",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "primero: terminar la historia",
+     "y": 640,
+     "size": 74,
+     "color": "teal",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h388.mp4"
+  },
+  {
+   "say": "Ojo: aunque sepas la combinación, si ese truco no está desbloqueado, no pasa nada.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "SI NO ESTÁ DESBLOQUEADO",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "la combinación no hace nada",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    }
+   ],
+   "min": 4.5,
+   "clip": "h484.mp4"
+  },
+  {
+   "say": "Si usás un truco, se apagan los trofeos y no podés guardar la partida. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 4 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "SIN TROFEOS",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "y sin guardar la partida",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h214.mp4"
+  },
+  {
+   "say": "Real. Hasta que salgas del juego, no ganás trofeos ni podés guardar. Por eso conviene guardar antes de probar cualquier truco.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 4 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "SIN TROFEOS",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "guardá antes de usarlos",
+     "y": 640,
+     "size": 74,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h513.mp4"
+  },
+  {
+   "say": "Pero no es para siempre: si volvés a cargar una partida guardada de antes del truco, los trofeos vuelven.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "NO ES PARA SIEMPRE",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "cargá una partida de antes",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "Y LOS TROFEOS VUELVEN",
+     "y": 640,
+     "at": 4.0,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h096.mp4"
+  },
+  {
+   "say": "Y hay dos trucos para el reloj: uno adelanta la hora y otro la congela. Se desbloquean juntando relojes escondidos por el mapa.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "ADELANTAR O CONGELAR",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "la hora del juego",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "JUNTANDO RELOJES ESCONDIDOS",
+     "y": 640,
+     "at": 4.0,
+     "size": 62
+    }
+   ],
+   "min": 5.5,
+   "clip": "h090.mp4"
+  },
+  {
+   "say": "Ahora se pone más difícil. En GTA 6 hay un truco de dinero infinito. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 5 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DINERO INFINITO",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "con un truco",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "chapter": "Medio",
+   "clip": "h172.mp4"
+  },
+  {
+   "say": "Falso. Hay un solo truco de plata, y te da doscientos cincuenta mil dólares al instante.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 5 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "DINERO INFINITO",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "un solo truco: US$ 250.000",
+     "y": 640,
+     "size": 74,
+     "color": "teal",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h607.mp4"
+  },
+  {
+   "say": "Y es de los pocos que ya están listos apenas terminás la historia, sin ningún desafío extra.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "count",
+     "to": 250000,
+     "y": 260,
+     "at": 0.4,
+     "suffix": "",
+     "prefix": "US$ ",
+     "dec": 0,
+     "size": 130,
+     "color": "orange",
+     "dur": 1.8
+    },
+    {
+     "type": "text",
+     "t": "listo al terminar la historia",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h043.mp4"
+  },
+  {
+   "say": "Hay un truco para ser invencible. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 6 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "UN TRUCO",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "para ser invencible",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h093.mp4"
+  },
+  {
+   "say": "Falso. No hay truco de invencibilidad, ni de vida infinita. Lo más parecido es un chaleco antibalas, y otro para que no te lastimes en las caídas.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 6 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "UN TRUCO",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "sin invencibilidad · sin vida infinita",
+     "y": 640,
+     "size": 74,
+     "color": "teal",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h173.mp4"
+  },
+  {
+   "say": "El chaleco se desbloquea haciendo cien ejercicios. Y el de las caídas, sobreviviendo veinte veces a una caída de más de doce metros.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "CHALECO: 100 EJERCICIOS",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "caídas: 20 de más de 12 metros",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5,
+   "clip": "h610.mp4"
+  },
+  {
+   "say": "Hay un truco para emborracharte, a vos y a tu pareja. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 7 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "UN TRUCO PARA",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "emborracharte (y a tu pareja)",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h463.mp4"
+  },
+  {
+   "say": "Real. Y para desbloquearlo, tenés que gastar dos mil quinientos dólares en alcohol, dentro del juego.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 7 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "UN TRUCO PARA",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "desbloqueo: US$ 2.500 en alcohol",
+     "y": 640,
+     "size": 74,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h742.mp4"
+  },
+  {
+   "say": "Vamos por la mitad. ¿Cuántas llevás? Las que vienen son más difíciles.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MITAD DEL CAMINO",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántas llevás?",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    }
+   ],
+   "min": 3.5,
+   "clip": "h806.mp4"
+  },
+  {
+   "say": "Hay un truco que se desbloquea caminando de la mano con tu pareja durante cuatro horas. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 8 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "4 HORAS DE LA MANO",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "para desbloquear un truco",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h275.mp4"
+  },
+  {
+   "say": "Real. Te da un filtro que pinta todo el juego de dorado, como un atardecer de película.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 8 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "4 HORAS DE LA MANO",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "filtro dorado de atardecer",
+     "y": 640,
+     "size": 74,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h521.mp4"
+  },
+  {
+   "say": "Y hay quince filtros más. Uno lo pone todo pixelado, otro en blanco y negro como una tele vieja, y otro como un video casero.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "16 FILTROS",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "pixelado · tele vieja · video casero",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "CAMBIAN TODO EL JUEGO",
+     "y": 640,
+     "at": 4.0,
+     "size": 62
+    }
+   ],
+   "min": 6.0,
+   "clip": "h502.mp4"
+  },
+  {
+   "say": "Las más difíciles. En GTA 6 hay un truco para volar con una mochila cohete. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 9 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA MOCHILA COHETE",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el famoso jetpack",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "chapter": "Difícil",
+   "clip": "h555.mp4"
+  },
+  {
+   "say": "Falso. No está en la lista de los sesenta y uno. Tampoco hay un truco para tener todas las armas de una vez.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 9 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "LA MOCHILA COHETE",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "no está en los 61",
+     "y": 640,
+     "size": 74,
+     "color": "teal",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h175.mp4"
+  },
+  {
+   "say": "Lo más parecido a volar es un paracaídas. Y para tenerlo con un truco, primero hacé cincuenta saltos en paracaídas.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "LO MÁS PARECIDO",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "un paracaídas",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "DESPUÉS DE 50 SALTOS",
+     "y": 640,
+     "at": 4.0,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h396.mp4"
+  },
+  {
+   "say": "Hay un truco que pone todo el mundo patas para arriba. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 10 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL MUNDO",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "patas para arriba",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h237.mp4"
+  },
+  {
+   "say": "Real. Es un filtro que da vuelta la imagen y la pone oscura. Y para conseguirlo tenés que vender autos por quinientos mil dólares.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 10 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "EL MUNDO",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "desbloqueo: vender US$ 500.000 en autos",
+     "y": 640,
+     "size": 74,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h146.mp4"
+  },
+  {
+   "say": "Y hay filtros todavía más raros. Uno se desbloquea pescando cien peces, y te pone la imagen como si miraras por un ojo de pez.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "100 PECES PESCADOS",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "filtro ojo de pez",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "SÍ, EN SERIO",
+     "y": 640,
+     "at": 4.0,
+     "size": 62
+    }
+   ],
+   "min": 5.5,
+   "clip": "h378.mp4"
+  },
+  {
+   "say": "Podés hacer aparecer un tanque de guerra. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 11 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "UN TANQUE",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de la nada",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h791.mp4"
+  },
+  {
+   "say": "Real. Pero no es fácil: tenés que completar todos los desafíos de supervivencia.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 11 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "UN TANQUE",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "todos los desafíos de supervivencia",
+     "y": 640,
+     "size": 74,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h174.mp4"
+  },
+  {
+   "say": "Y hay más de veinte vehículos que podés hacer aparecer con trucos. Desde un taxi, hasta un flamenco inflable.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "21 VEHÍCULOS",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "taxi · ambulancia · bulldozer",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "Y UN FLAMENCO INFLABLE",
+     "y": 640,
+     "at": 4.0,
+     "size": 62
+    }
+   ],
+   "min": 6.0,
+   "clip": "h273.mp4"
+  },
+  {
+   "say": "Hay un truco que hace explotar las pelotas de deporte. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 12 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "PELOTAS",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "que explotan",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h751.mp4"
+  },
+  {
+   "say": "Real. Las pelotas explotan cuando pegan contra algo. Y hay otro truco que hace explotar las botellas.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 12 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "PELOTAS",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "pelotas y botellas explosivas",
+     "y": 640,
+     "size": 74,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h206.mp4"
+  },
+  {
+   "say": "Y si querés más caos, hay otro truco: cuando chocás con el auto, todo lo que golpeás sale volando.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MÁS CAOS",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "chocás y todo sale volando",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h837.mp4"
+  },
+  {
+   "say": "Los trucos de GTA 6 también funcionan en computadora. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 13 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN COMPUTADORA",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "también funcionan",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h118.mp4"
+  },
+  {
+   "say": "Falso. GTA 6 todavía no salió para computadora. Por ahora, los trucos son solo para Pléistéishon cinco y Équis Box Series.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 13 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "EN COMPUTADORA",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "solo PS5 y Xbox Series",
+     "y": 640,
+     "size": 74,
+     "color": "teal",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h229.mp4"
+  },
+  {
+   "say": "Y la versión para computadora no tiene fecha, ni requisitos. Rockstar no anunció nada.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿Y LA VERSIÓN PARA PC?",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "sin fecha · sin requisitos",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    }
+   ],
+   "min": 4.5,
+   "clip": "h851.mp4"
+  },
+  {
+   "say": "Y la última, el truco más difícil de todo el juego. Te da un avión de combate. Pero para desbloquearlo, tenés que completar todos los desafíos del juego. Todos. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 14 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "UN AVIÓN DE COMBATE",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "si completás TODOS los desafíos",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h283.mp4"
+  },
+  {
+   "say": "Real. Es el premio final para los que hicieron absolutamente todo en Leonida.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "TRUCO 14 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "UN AVIÓN DE COMBATE",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el premio final",
+     "y": 640,
+     "size": 74,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h483.mp4"
+  },
+  {
+   "say": "¿Vos lo vas a intentar? Yo te aviso: son un montón de desafíos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿LO VAS A INTENTAR?",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "todos los desafíos del juego",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    }
+   ],
+   "min": 4.5,
+   "clip": "h663.mp4"
+  },
+  {
+   "say": "Terminamos. Si acertaste menos de cinco, te falta jugar. De cinco a diez, sabés bastante. Y de once a catorce, sos un experto en GTA 6.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTAS ACERTASTE?",
+     "y": 180,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "0 a 4 · te falta jugar",
+     "y": 360,
+     "size": 74,
+     "color": "dim",
+     "at": 2.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "5 a 10 · sabés bastante",
+     "y": 480,
+     "size": 74,
+     "color": "teal",
+     "at": 4.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "11 a 14 · EXPERTO EN GTA 6",
+     "y": 610,
+     "size": 96,
+     "color": "orange",
+     "at": 6.5,
+     "font": "black"
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Resultado",
+   "clip": "h661.mp4"
+  },
+  {
+   "say": "Dejá tu puntaje en los comentarios, y contame qué truco te sorprendió más. Suscribite a Píxel Curioso: todos los días hay datos nuevos de GTA.",
+   "els": [
+    {
+     "type": "text",
+     "t": "DEJÁ TU PUNTAJE",
+     "y": 260,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "EN LOS COMENTARIOS",
+     "y": 460,
+     "at": 1.5,
+     "size": 70
+    },
+    {
+     "type": "text",
+     "t": "PIXEL CURIOSO · suscribite",
+     "y": 650,
+     "size": 68,
+     "color": "white",
+     "at": 6.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h701.mp4"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+{"bg_tags": ["deportivo", "atardecer", "avion"],
+ "A": {"lines": [["¿EXISTE O NO?", 190, "orange"]], "pills": [["TANQUE", "teal"], ["JETPACK", "pink"]], "bottom": ["en GTA 6", 110, "white"]},
+ "B": {"lines": [["61", 330, "orange"], ["CÓDIGOS SECRETOS", 120, "white"]], "pills": [], "bottom": ["¿cuáles son mentira?", 100, "teal"]},
+ "C": {"lines": [["4 HORAS", 220, "pink"], ["DE LA MANO", 140, "white"]], "pills": [], "bottom": ["¿para un truco?", 110, "teal"]}}
