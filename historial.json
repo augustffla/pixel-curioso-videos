@@ -409,5 +409,47 @@
   ],
   "voz": "Gemini Orus",
   "duracion_s": 22.9
+ },
+ {
+  "slug": "pixel_curioso_premios_zelda",
+  "spec": "specs/premios_zelda.json",
+  "gancho": "GTA 6 ganó el juego del año. Pero perdió contra Zelda.",
+  "formato": "frase sin terminar / premios",
+  "fecha_publicacion": "2026-12-12 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=2945810320149663300",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ],
+  "voz": "Gemini Orus",
+  "duracion_s": 20.1
+ },
+ {
+  "slug": "pixel_curioso_calor_diciembre",
+  "spec": "specs/calor_diciembre.json",
+  "gancho": "En diciembre, Buenos Aires tiene más calor que la ciudad de GTA 6.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-12 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-497820245546743383",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ],
+  "voz": "Gemini Orus",
+  "duracion_s": 26.0
+ },
+ {
+  "slug": "pixel_curioso_rof_postal_liberty",
+  "spec": "specs/rof_postal_liberty.json",
+  "gancho": "¿Real o falso? GTA 6 esconde una postal de la ciudad de GTA 4.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-12 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=6444406474195749466",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ],
+  "voz": "Gemini Orus",
+  "duracion_s": 21.5
  }
 ]

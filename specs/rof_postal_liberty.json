@@ -1,0 +1,160 @@
+{
+ "slug": "pixel_curioso_rof_postal_liberty",
+ "bg_tags": [
+  "agua",
+  "muelle",
+  "avion"
+ ],
+ "scenes": [
+  {
+   "say": "¿Real o falso? GTA 6 esconde una postal de la ciudad de GTA 4.",
+   "noauto": true,
+   "clip": "c333.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 420,
+     "size": 100,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "UNA POSTAL",
+     "y": 590,
+     "size": 160,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DE GTA 4",
+     "y": 770,
+     "size": 150,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Real. Está en la recepción de un motel, entre otras postales. Y dice Líberti Síti.",
+   "noauto": true,
+   "bg_tags": [
+    "interior",
+    "barrio"
+   ],
+   "els": [
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 400,
+     "at": 0.1,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "t": "EN UN MOTEL",
+     "y": 600,
+     "size": 110,
+     "color": "white",
+     "at": 1.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LIBERTY CITY",
+     "y": 760,
+     "size": 120,
+     "color": "orange",
+     "at": 3.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Y en un barco de carga aparece el mapa de esa ciudad, con un número escrito encima.",
+   "noauto": true,
+   "bg_tags": [
+    "muelle",
+    "agua"
+   ],
+   "els": [
+    {
+     "type": "text",
+     "t": "UN BARCO",
+     "y": 450,
+     "size": 130,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "CON EL MAPA",
+     "y": 600,
+     "size": 110,
+     "color": "teal",
+     "at": 1.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "290428",
+     "y": 780,
+     "size": 170,
+     "color": "orange",
+     "at": 3.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿qué significa?",
+     "y": 930,
+     "size": 64,
+     "color": "white",
+     "at": 4.0,
+     "font": "bold"
+    }
+   ],
+   "clip": "c817.mp4"
+  },
+  {
+   "say": "¿Vos creés que vuelve Líberti Síti? Comentá.",
+   "noauto": true,
+   "clip": "c338.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿VUELVE",
+     "y": 470,
+     "size": 140,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LIBERTY CITY?",
+     "y": 640,
+     "size": 120,
+     "color": "orange",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentá",
+     "y": 800,
+     "size": 70,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}
