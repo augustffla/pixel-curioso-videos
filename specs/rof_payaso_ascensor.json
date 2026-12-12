@@ -1,0 +1,135 @@
+{
+ "slug": "pixel_curioso_rof_payaso_ascensor",
+ "bg_tags": [
+  "noche",
+  "ciudad",
+  "interior"
+ ],
+ "scenes": [
+  {
+   "say": "¿Real o falso? En GTA 6, en un ascensor, te aparece un payaso.",
+   "noauto": true,
+   "clip": "c354.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 420,
+     "size": 100,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "UN PAYASO",
+     "y": 590,
+     "size": 160,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN EL ASCENSOR",
+     "y": 770,
+     "size": 110,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Real. Está en un edificio de Váis Síti, de noche. Un globo rojo marca un ascensor que no anda.",
+   "noauto": true,
+   "clip": "c398.mp4",
+   "els": [
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 400,
+     "at": 0.1,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "t": "DE NOCHE",
+     "y": 600,
+     "size": 120,
+     "color": "white",
+     "at": 1.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "UN GLOBO ROJO",
+     "y": 770,
+     "size": 110,
+     "color": "orange",
+     "at": 3.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Te subís al de al lado. Se llena de globos, la luz parpadea, y aparece un payaso con un cuchillo enorme.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "timeline",
+     "items": [
+      [
+       "1",
+       "Globos"
+      ],
+      [
+       "2",
+       "Luz"
+      ],
+      [
+       "3",
+       "Payaso"
+      ]
+     ],
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "t": "EL ASCENSOR",
+     "y": 420,
+     "size": 100,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "¿Vos te subirías a ese ascensor? Comentá.",
+   "noauto": true,
+   "clip": "c354.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿TE SUBIRÍAS?",
+     "y": 500,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentá",
+     "y": 680,
+     "size": 70,
+     "color": "white",
+     "at": 0.6,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

@@ -451,5 +451,29 @@
   ],
   "voz": "Gemini Orus",
   "duracion_s": 21.5
+ },
+ {
+  "slug": "pixel_curioso_rof_payaso_ascensor",
+  "spec": "specs/rof_payaso_ascensor.json",
+  "gancho": "¿Real o falso? En GTA 6, en un ascensor, te aparece un payaso.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-13 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-272128618213980954"
+ },
+ {
+  "slug": "pixel_curioso_floridas_por_pais",
+  "spec": "specs/floridas_por_pais.json",
+  "gancho": "Uruguay es más grande que la Florida, el estado que inspira GTA 6.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-13 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-5441934654594792043"
+ },
+ {
+  "slug": "pixel_curioso_nieve_escondida",
+  "spec": "specs/nieve_escondida.json",
+  "gancho": "GTA 6 tiene nieve. Pero vos no la podés ver.",
+  "formato": "frase sin terminar / secreto en archivos",
+  "fecha_publicacion": "2026-12-13 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-4195437236527939012"
  }
 ]

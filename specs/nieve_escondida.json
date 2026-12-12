@@ -1,0 +1,134 @@
+{
+ "slug": "pixel_curioso_nieve_escondida",
+ "bg_tags": [
+  "playa",
+  "atardecer",
+  "autopista"
+ ],
+ "scenes": [
+  {
+   "say": "GTA 6 tiene nieve. Pero vos no la podés ver.",
+   "noauto": true,
+   "clip": "c223.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "GTA 6 TIENE",
+     "y": 450,
+     "size": 120,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "NIEVE",
+     "y": 640,
+     "size": 190,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "PERO...",
+     "y": 820,
+     "size": 130,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Está escondida en los archivos del juego, apagada.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "GTA 6",
+     "a": {
+      "label": "Lo que jugás",
+      "val": "Sol",
+      "sub": "y playa"
+     },
+     "b": {
+      "label": "Los archivos",
+      "val": "Nieve",
+      "sub": "apagada"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Un jugador la activó modificando el juego. Y se ve Váis Síti blanca, con las marcas de las ruedas en la nieve.",
+   "noauto": true,
+   "clip": "c606.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "LA ACTIVARON",
+     "y": 450,
+     "size": 120,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "VICE CITY",
+     "y": 620,
+     "size": 130,
+     "color": "teal",
+     "at": 2.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "BLANCA",
+     "y": 780,
+     "size": 160,
+     "color": "white",
+     "at": 3.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Rockstar todavía no dijo nada. ¿Vos querés nieve en GTA 6? Comentá sí o no.",
+   "noauto": true,
+   "clip": "c676.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿NIEVE",
+     "y": 470,
+     "size": 150,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN GTA 6?",
+     "y": 640,
+     "size": 140,
+     "color": "orange",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "sí o no",
+     "y": 800,
+     "size": 70,
+     "color": "white",
+     "at": 0.9,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}
