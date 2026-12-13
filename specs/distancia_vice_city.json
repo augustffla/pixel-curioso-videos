@@ -1,0 +1,160 @@
+{
+ "slug": "pixel_curioso_distancia_vice_city",
+ "bg_tags": [
+  "avion",
+  "atardecer",
+  "agua"
+ ],
+ "scenes": [
+  {
+   "say": "Madrid y Buenos Aires están a la misma distancia de la ciudad de GTA 6.",
+   "noauto": true,
+   "clip": "c342.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "MADRID",
+     "y": 420,
+     "size": 160,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "BUENOS AIRES",
+     "y": 590,
+     "size": 130,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MISMA DISTANCIA",
+     "y": 760,
+     "size": 100,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Desde Miami: Madrid, a siete mil noventa y uno. Buenos Aires, a siete mil noventa y cinco.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "HASTA MIAMI",
+     "a": {
+      "label": "Madrid",
+      "val": "7.091 km",
+      "sub": "en línea recta"
+     },
+     "b": {
+      "label": "Buenos Aires",
+      "val": "7.095 km",
+      "sub": "en línea recta"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "México, a dos mil. Y Montevideo, la más lejos: siete mil doscientos.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿A CUÁNTO DE MIAMI?",
+     "y": 380,
+     "size": 76,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "bar",
+     "label": "México",
+     "val": 2065,
+     "max": 7300,
+     "y": 500,
+     "color": "teal",
+     "at": 0.3,
+     "suffix": " km",
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Lima",
+     "val": 4218,
+     "max": 7300,
+     "y": 720,
+     "color": "teal",
+     "at": 1.0,
+     "suffix": " km",
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Santiago",
+     "val": 6660,
+     "max": 7300,
+     "y": 940,
+     "color": "orange",
+     "at": 1.7,
+     "suffix": " km",
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Montevideo",
+     "val": 7204,
+     "max": 7300,
+     "y": 1160,
+     "color": "orange",
+     "at": 2.4,
+     "suffix": " km",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "say": "¿Y vos, a cuántos kilómetros de Miami estás? Decime de dónde sos.",
+   "noauto": true,
+   "clip": "c348.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y VOS",
+     "y": 450,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A CUÁNTOS KM?",
+     "y": 620,
+     "size": 120,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 790,
+     "size": 66,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

@@ -475,5 +475,29 @@
   "formato": "frase sin terminar / secreto en archivos",
   "fecha_publicacion": "2026-12-13 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-4195437236527939012"
+ },
+ {
+  "slug": "pixel_curioso_distancia_vice_city",
+  "spec": "specs/distancia_vice_city.json",
+  "gancho": "Madrid y Buenos Aires están a la misma distancia de la ciudad de GTA 6.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-14 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-2259263788140312523"
+ },
+ {
+  "slug": "pixel_curioso_10_cosas_que_nadie_sabe",
+  "spec": "specs/long11.json",
+  "gancho": "Diez cosas que podés hacer en GTA 6, y que casi nadie sabe. Y la número uno te sirve para escaparte de la policía, sin disparar ni una bala.",
+  "formato": "video largo ranking (mecánicas útiles)",
+  "fecha_publicacion": "2026-12-14 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=141553595148749630"
+ },
+ {
+  "slug": "pixel_curioso_rof_kraken",
+  "spec": "specs/rof_kraken.json",
+  "gancho": "¿Real o falso? En el fondo del mar de GTA 6 hay un pulpo gigante.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-14 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-8410615934457590155"
  }
 ]
