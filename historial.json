@@ -499,5 +499,29 @@
   "formato": "real o falso de 1 dato",
   "fecha_publicacion": "2026-12-14 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-8410615934457590155"
+ },
+ {
+  "slug": "pixel_curioso_florida_gente",
+  "spec": "specs/florida_gente.json",
+  "gancho": "Florida es más chica que Uruguay. Pero tiene casi siete veces más gente.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-15 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=788748292415047975"
+ },
+ {
+  "slug": "pixel_curioso_final_volves_atras",
+  "spec": "specs/final_volves_atras.json",
+  "gancho": "Si terminás GTA 6, el juego te manda para atrás.",
+  "formato": "vos / qué pasa después del final",
+  "fecha_publicacion": "2026-12-15 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-2651094426967847162"
+ },
+ {
+  "slug": "pixel_curioso_rof_cangrejo",
+  "spec": "specs/rof_cangrejo.json",
+  "gancho": "¿Real o falso? En un pantano de GTA 6 vive un cangrejo gigante.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-15 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=1133292583901873814"
  }
 ]

@@ -1,0 +1,186 @@
+{
+ "slug": "pixel_curioso_florida_gente",
+ "bg_tags": [
+  "avion",
+  "atardecer",
+  "agua"
+ ],
+ "scenes": [
+  {
+   "say": "Florida es más chica que Uruguay. Pero tiene casi siete veces más gente.",
+   "noauto": true,
+   "clip": "c341.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "FLORIDA",
+     "y": 420,
+     "size": 160,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "CASI 7 VECES",
+     "y": 590,
+     "size": 130,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MÁS GENTE",
+     "y": 750,
+     "size": 120,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "flag",
+     "codes": [
+      "uy"
+     ],
+     "at": 1.2,
+     "x": 540,
+     "y": 1000,
+     "w": 260
+    }
+   ]
+  },
+  {
+   "say": "Uruguay tiene casi tres millones y medio. Florida, el estado que inspira GTA 6, más de veintitrés.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "PERSONAS",
+     "a": {
+      "label": "Uruguay",
+      "val": "3,4 M",
+      "sub": "más grande"
+     },
+     "b": {
+      "label": "Florida",
+      "val": "23,5 M",
+      "sub": "más chica"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Le gana a Chile. Pero Perú, Argentina y España tienen más gente.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "MILLONES DE PERSONAS",
+     "y": 380,
+     "size": 70,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 18.5,
+     "max": 50,
+     "y": 470,
+     "color": "teal",
+     "at": 0.2,
+     "suffix": " M",
+     "dec": 1,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Florida",
+     "val": 23.5,
+     "max": 50,
+     "y": 650,
+     "color": "orange",
+     "at": 0.5,
+     "suffix": " M",
+     "dec": 1,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Perú",
+     "val": 34.2,
+     "max": 50,
+     "y": 830,
+     "color": "teal",
+     "at": 1.0,
+     "suffix": " M",
+     "dec": 1,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Argentina",
+     "val": 46.0,
+     "max": 50,
+     "y": 1010,
+     "color": "teal",
+     "at": 1.5,
+     "suffix": " M",
+     "dec": 1,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "España",
+     "val": 49.5,
+     "max": 50,
+     "y": 1190,
+     "color": "teal",
+     "at": 2.0,
+     "suffix": " M",
+     "dec": 1,
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "say": "¿Y tu país tiene más gente que Florida? Decime de dónde sos.",
+   "noauto": true,
+   "clip": "c340.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y TU PAÍS?",
+     "y": 470,
+     "size": 140,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿MÁS O MENOS?",
+     "y": 640,
+     "size": 110,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}
