@@ -1,0 +1,1324 @@
+{
+ "slug": "pixel_curioso_10_peliculas_escondidas",
+ "bg_tags": [
+  "ciudad",
+  "playa",
+  "noche",
+  "agua"
+ ],
+ "scenes": [
+  {
+   "say": "Diez películas y series que Rockstar escondió en GTA 6. A ver cuántas reconocés. Y la número uno es la película más famosa que pasa en Miami.",
+   "els": [
+    {
+     "type": "text",
+     "t": "10 PELÍCULAS",
+     "y": 250,
+     "size": 160,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ESCONDIDAS EN GTA 6",
+     "y": 430,
+     "size": 110,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántas reconocés?",
+     "y": 590,
+     "size": 84,
+     "color": "teal",
+     "at": 0.8,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "la #1: la más famosa de Miami",
+     "y": 800,
+     "at": 5.5,
+     "size": 60
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Intro",
+   "clip": "h837.mp4"
+  },
+  {
+   "say": "En cada una te doy una pista, y vos adivinás de qué película es. Anotá cuántas acertás.",
+   "els": [
+    {
+     "type": "text",
+     "t": "ADIVINÁ LA PELÍCULA",
+     "y": 330,
+     "size": 115,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "anotá tu puntaje",
+     "y": 520,
+     "size": 80,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 4.5,
+   "clip": "h118.mp4"
+  },
+  {
+   "say": "Puesto diez. Las alcantarillas.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#10",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LAS ALCANTARILLAS",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#10 Las alcantarillas",
+   "clip": "h229.mp4"
+  },
+  {
+   "say": "En una alcantarilla de Leonida hay cuatro tortugas y una rata, juntas. ¿De qué te suena?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 10",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "4 TORTUGAS + 1 RATA",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en una alcantarilla",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h851.mp4"
+  },
+  {
+   "say": "Las Tortugas Ninja. Cuatro tortugas, y la rata, que es el maestro Splinter. Escondidas donde casi nadie mira.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 10",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "LAS TORTUGAS NINJA",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "y la rata es Splinter",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "abajo de la ciudad",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h283.mp4"
+  },
+  {
+   "say": "Puesto nueve. Las frutillas gigantes.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#9",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LAS FRUTILLAS GIGANTES",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#9 Las frutillas gigantes",
+   "clip": "h483.mp4"
+  },
+  {
+   "say": "Un granjero cultiva frutillas enormes con un químico raro. Y un día, alguien se transforma en un monstruo rojo. ¿Qué personaje es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 9",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN MONSTRUO ROJO",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "por un químico",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h663.mp4"
+  },
+  {
+   "say": "Es una referencia al Hulk rojo, el de Marvel. El monstruo ataca a todos, pero lo podés calmar, y se va de un salto.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 9",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "EL HULK ROJO",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de Marvel",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "lo podés calmar",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h661.mp4"
+  },
+  {
+   "say": "Puesto ocho. La casa de Halloween.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#8",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA CASA DE HALLOWEEN",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#8 La casa de Halloween",
+   "clip": "h701.mp4"
+  },
+  {
+   "say": "En la zona de Capri hay una casa decorada para Halloween todo el año: un esqueleto gigante en el techo, y tumbas en el jardín.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "HALLOWEEN TODO EL AÑO",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "esqueleto en el techo",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "tumbas en el jardín",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h474.mp4"
+  },
+  {
+   "say": "En la entrada hay una camioneta vieja, pintada con fantasmas, que dice: cazadores de fantasmas. ¿Qué película es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA CAMIONETA",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "pintada con fantasmas",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h519.mp4"
+  },
+  {
+   "say": "Los Cazafantasmas. Y lo mejor: la camioneta no tiene alarma ni rastreador. Te la podés llevar sin problema.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "LOS CAZAFANTASMAS",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "sin alarma ni rastreador",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "te la podés llevar",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h278.mp4"
+  },
+  {
+   "say": "Puesto siete. El granero.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#7",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL GRANERO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#7 El granero",
+   "clip": "h341.mp4"
+  },
+  {
+   "say": "En un granero rojo, en el campo, hay un auto clásico de los años sesenta, abandonado. ¿De quién es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN CLÁSICO DEL 69",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en un granero rojo",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h233.mp4"
+  },
+  {
+   "say": "Es el auto de John Wick. Lo sacás del granero, lo llevás al taller, lo pintás gris oscuro con dos rayas negras, y queda igual al de la película.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "EL AUTO DE JOHN WICK",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "gris oscuro + dos rayas",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "igual al de la película",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h388.mp4"
+  },
+  {
+   "say": "Puesto seis. El auto poseído.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#6",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL AUTO POSEÍDO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#6 El auto poseído",
+   "clip": "h484.mp4"
+  },
+  {
+   "say": "En el garaje de una granja hay un auto rojo con techo blanco, y los faros brillan en rojo. ¿Qué película de terror es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "ROJO, TECHO BLANCO",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "y faros rojos",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h214.mp4"
+  },
+  {
+   "say": "Christine, el auto asesino de la novela de Stephen King. Y mirá la matrícula: se lee casi como poseído, en inglés.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "CHRISTINE",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el auto asesino",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "matrícula: P05 ESD",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h513.mp4"
+  },
+  {
+   "say": "Vamos por la mitad. ¿Cuántas llevás? Las que vienen son más fáciles de ver, pero más difíciles de encontrar.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MITAD DEL CAMINO",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántas llevás?",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "clip": "h096.mp4"
+  },
+  {
+   "say": "Puesto cinco. El garaje de la isla.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#5",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL GARAJE DE VESPUCCI",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#5 El garaje de Vespucci",
+   "clip": "h090.mp4"
+  },
+  {
+   "say": "En un garaje de una casa grande, en la isla de Vespucci, hay un auto deportivo verde de los noventa. ¿De qué película es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN DEPORTIVO VERDE",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de los años noventa",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h172.mp4"
+  },
+  {
+   "say": "De Rápido y furioso. Es el auto verde que manejaba Paul Walker en la primera película. Y muchos lo toman como un homenaje a él.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "RÁPIDO Y FURIOSO",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el auto de Paul Walker",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "un homenaje",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h607.mp4"
+  },
+  {
+   "say": "Puesto cuatro. El departamento frente al agua.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#4",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "FRENTE AL AGUA",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#4 El departamento",
+   "clip": "h043.mp4"
+  },
+  {
+   "say": "En la isla Washington hay un edificio frente al agua. En la azotea, alguien dejó cuerdas, cinta y jeringas. ¿De qué serie es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "CUERDAS, CINTA, JERINGAS",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en una azotea",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h093.mp4"
+  },
+  {
+   "say": "De Dexter, la serie que pasaba justamente en Miami. El edificio se parece a la casa del personaje, y cerca hay un bote igual al suyo.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "DEXTER",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "la serie que pasaba en Miami",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "y hasta su bote",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h173.mp4"
+  },
+  {
+   "say": "Puesto tres. El contenedor.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#3",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL CONTENEDOR",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#3 El contenedor",
+   "clip": "h610.mp4"
+  },
+  {
+   "say": "Vas solo por una isla, te duermen con un dardo, y te despertás encerrado en un contenedor. En una pantalla, alguien te dice que te van a cazar. ¿Qué película es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "TE DESPERTÁS",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en un contenedor",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h463.mp4"
+  },
+  {
+   "say": "El juego del miedo. Pasa en la isla Hyde, al norte del mapa, y solo si andás sin compañía.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "EL JUEGO DEL MIEDO",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "isla Hyde, al norte",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "solo si vas sin compañía",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h742.mp4"
+  },
+  {
+   "say": "Puesto dos. El pasajero.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#2",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL PASAJERO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#2 El pasajero",
+   "clip": "h806.mp4"
+  },
+  {
+   "say": "Manejás por Váis Síti, y un hombre de traje, canoso y armado, se sube a tu auto. Te obliga a manejar rápido y a pasar en rojo. ¿Qué película es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN HOMBRE DE TRAJE",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "se sube a tu auto",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h275.mp4"
+  },
+  {
+   "say": "Colateral, la de Tom Cruise como asesino a sueldo. Si tocás la radio o atendés el teléfono, se enoja. Y al final, lo podés seguir hasta su escondite.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "COLATERAL",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "no toques la radio",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "y seguilo al final",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h521.mp4"
+  },
+  {
+   "say": "Antes del uno, una mención especial, que no suma puntos. Las luces en el cielo.",
+   "els": [
+    {
+     "type": "text",
+     "t": "EXTRA",
+     "y": 300,
+     "size": 220,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LUCES EN EL CIELO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "Mención especial",
+   "clip": "h502.mp4"
+  },
+  {
+   "say": "De noche, en los caminos de campo, aparecen luces raras en el cielo. Y si las seguís, ganás un trofeo que se llama: la verdad está ahí afuera. ¿De qué serie es esa frase?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "LUCES EN EL CIELO",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "la verdad está ahí afuera",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h555.mp4"
+  },
+  {
+   "say": "De Los expedientes secretos X, la serie de los agentes que investigaban platillos voladores. Una frase que cualquier fan reconoce.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "EXPEDIENTES X",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "la serie de los extraterrestres",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "una frase de culto",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h175.mp4"
+  },
+  {
+   "say": "Y el puesto uno. La película más famosa de Miami.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#1",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA MÁS FAMOSA DE MIAMI",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#1 La más famosa de Miami",
+   "clip": "h396.mp4"
+  },
+  {
+   "say": "Un motel en la playa de Váis Síti, un baño con una escena de crimen, y un arma que se llama pequeño amigo. ¿Ya sabés cuál es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN MOTEL EN LA PLAYA",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "y un arma: pequeño amigo",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h237.mp4"
+  },
+  {
+   "say": "Scarface, la de Al Pacino. Hay que ir al motel entre las doce y la una del mediodía, cuando la puerta del segundo piso está cerrada.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "SCARFACE",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en un motel de la playa",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "entre las 12 y la 1",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h146.mp4"
+  },
+  {
+   "say": "Bajás, das la vuelta al edificio, mirás una escena, y cuando volvés, la puerta está abierta. Adentro está el baño de la escena más famosa de la película.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "LA PUERTA SE ABRE",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "y adentro está el baño",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "de la escena más famosa",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h378.mp4"
+  },
+  {
+   "say": "Y hay más: en un muelle de la isla Waxman te espera un descapotable rojo como el de Tony Montana. Igual al de la película.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "EL AUTO DE TONY",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "descapotable rojo",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "en la isla Waxman",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h791.mp4"
+  },
+  {
+   "say": "Terminamos. Si reconociste menos de cuatro, te falta cine. De cuatro a siete, vas bien. Y de ocho a diez, sos un cinéfilo de GTA 6.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTAS ACERTASTE?",
+     "y": 180,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "0 a 3 · te falta cine",
+     "y": 360,
+     "size": 74,
+     "color": "dim",
+     "at": 2.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "4 a 7 · vas bien",
+     "y": 480,
+     "size": 74,
+     "color": "teal",
+     "at": 4.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "8 a 10 · CINÉFILO DE GTA 6",
+     "y": 610,
+     "size": 96,
+     "color": "orange",
+     "at": 6.5,
+     "font": "black"
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Resultado",
+   "clip": "h174.mp4"
+  },
+  {
+   "say": "Dejá tu puntaje en los comentarios, y contame qué película te gustaría encontrar en el juego. Suscribite a Píxel Curioso: todos los días hay datos nuevos de GTA.",
+   "els": [
+    {
+     "type": "text",
+     "t": "DEJÁ TU PUNTAJE",
+     "y": 260,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "EN LOS COMENTARIOS",
+     "y": 460,
+     "at": 1.5,
+     "size": 70
+    },
+    {
+     "type": "text",
+     "t": "PIXEL CURIOSO · suscribite",
+     "y": 650,
+     "size": 68,
+     "color": "white",
+     "at": 6.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h273.mp4"
+  }
+ ]
+}

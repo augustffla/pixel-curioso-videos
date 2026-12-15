@@ -523,5 +523,29 @@
   "formato": "real o falso de 1 dato",
   "fecha_publicacion": "2026-12-15 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=1133292583901873814"
+ },
+ {
+  "slug": "pixel_curioso_velocidad_maxima",
+  "spec": "specs/velocidad_maxima.json",
+  "gancho": "En Argentina podés manejar más rápido que en la Florida de GTA 6.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-16 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=1932562020747528362"
+ },
+ {
+  "slug": "pixel_curioso_10_peliculas_escondidas",
+  "spec": "specs/long12.json",
+  "gancho": "Diez películas y series que Rockstar escondió en GTA 6. A ver cuántas reconocés. Y la número uno es la película más famosa que pasa en Miami.",
+  "formato": "video largo ranking (películas escondidas)",
+  "fecha_publicacion": "2026-12-16 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-2670917654572216761"
+ },
+ {
+  "slug": "pixel_curioso_rof_llorona",
+  "spec": "specs/rof_llorona.json",
+  "gancho": "¿Real o falso? En GTA 6 te aparece La Llorona.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-16 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=2500078336564807572"
  }
 ]

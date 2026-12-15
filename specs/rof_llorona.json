@@ -1,0 +1,144 @@
+{
+ "slug": "pixel_curioso_rof_llorona",
+ "bg_tags": [
+  "naturaleza",
+  "atardecer",
+  "noche"
+ ],
+ "scenes": [
+  {
+   "say": "¿Real o falso? En GTA 6 te aparece La Llorona.",
+   "noauto": true,
+   "clip": "c176.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 420,
+     "size": 100,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA LLORONA",
+     "y": 590,
+     "size": 150,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN GTA 6",
+     "y": 770,
+     "size": 130,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Real. De madrugada, manejando solo por una ruta del campo, el auto empieza a fallar. Y una mujer cruza la ruta gateando.",
+   "noauto": true,
+   "clip": "c294.mp4",
+   "els": [
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 400,
+     "at": 0.1,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "t": "DE MADRUGADA",
+     "y": 600,
+     "size": 105,
+     "color": "white",
+     "at": 0.9,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL AUTO FALLA",
+     "y": 760,
+     "size": 105,
+     "color": "teal",
+     "at": 3.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Y CRUZA GATEANDO",
+     "y": 920,
+     "size": 95,
+     "color": "orange",
+     "at": 4.8,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Si te bajás y la llamás, se escucha llorar en la radio. Y cuando volvés a subir, ojo con el asiento de al lado.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "timeline",
+     "items": [
+      [
+       "1",
+       "Te bajás"
+      ],
+      [
+       "2",
+       "Llora la radio"
+      ],
+      [
+       "3",
+       "¿El asiento?"
+      ]
+     ],
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Los jugadores ya la llaman La Llorona. ¿Vos manejarías solo por ahí? Comentá.",
+   "noauto": true,
+   "clip": "c346.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿MANEJARÍAS",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "SOLO?",
+     "y": 640,
+     "size": 140,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentá",
+     "y": 800,
+     "size": 70,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}
