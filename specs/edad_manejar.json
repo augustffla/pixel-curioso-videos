@@ -1,0 +1,187 @@
+{
+ "slug": "pixel_curioso_edad_manejar",
+ "bg_tags": [
+  "deportivo",
+  "playa"
+ ],
+ "scenes": [
+  {
+   "say": "En la Florida de GTA 6, a los quince años ya podés manejar.",
+   "noauto": true,
+   "clip": "c230.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "15 AÑOS",
+     "y": 430,
+     "size": 190,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Y YA MANEJÁS",
+     "y": 620,
+     "size": 120,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN FLORIDA",
+     "y": 780,
+     "size": 120,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Con permiso de aprendiz y un adulto al lado, pero manejás. En Uruguay, recién a los dieciocho.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "EDAD PARA MANEJAR",
+     "a": {
+      "label": "Florida",
+      "val": "15",
+      "sub": "con un adulto"
+     },
+     "b": {
+      "label": "Uruguay",
+      "val": "18",
+      "sub": "años"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "En Colombia, dieciséis. En Argentina, diecisiete. En Chile y España, dieciocho.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "EDAD PARA MANEJAR",
+     "y": 380,
+     "size": 70,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "bar",
+     "label": "Florida",
+     "val": 15,
+     "max": 20,
+     "y": 480,
+     "color": "orange",
+     "at": 0.0,
+     "suffix": " años",
+     "dec": 0,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Colombia",
+     "val": 16,
+     "max": 20,
+     "y": 640,
+     "color": "teal",
+     "at": 0.2,
+     "suffix": " años",
+     "dec": 0,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Argentina",
+     "val": 17,
+     "max": 20,
+     "y": 800,
+     "color": "teal",
+     "at": 1.4,
+     "suffix": " años",
+     "dec": 0,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 18,
+     "max": 20,
+     "y": 960,
+     "color": "teal",
+     "at": 2.8,
+     "suffix": " años",
+     "dec": 0,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "España",
+     "val": 18,
+     "max": 20,
+     "y": 1120,
+     "color": "teal",
+     "at": 3.0,
+     "suffix": " años",
+     "dec": 0,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Uruguay",
+     "val": 18,
+     "max": 20,
+     "y": 1280,
+     "color": "teal",
+     "at": 3.2,
+     "suffix": " años",
+     "dec": 0,
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "say": "¿Y en tu país, a qué edad se puede? Decime de dónde sos.",
+   "noauto": true,
+   "clip": "c227.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿A QUÉ EDAD?",
+     "y": 640,
+     "size": 120,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

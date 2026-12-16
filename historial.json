@@ -547,5 +547,29 @@
   "formato": "real o falso de 1 dato",
   "fecha_publicacion": "2026-12-16 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=2500078336564807572"
+ },
+ {
+  "slug": "pixel_curioso_edad_manejar",
+  "spec": "specs/edad_manejar.json",
+  "gancho": "En la Florida de GTA 6, a los quince años ya podés manejar.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-17 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=6824465794704492177"
+ },
+ {
+  "slug": "pixel_curioso_tienda_cerrada",
+  "spec": "specs/tienda_cerrada.json",
+  "gancho": "GTA 6 tiene una tienda de tatuajes. Pero vos capaz no podés entrar.",
+  "formato": "frase sin terminar / secreto",
+  "fecha_publicacion": "2026-12-17 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-3921167567085744951"
+ },
+ {
+  "slug": "pixel_curioso_rof_faro_fantasmas",
+  "spec": "specs/rof_faro_fantasmas.json",
+  "gancho": "¿Real o falso? En un faro de GTA 6, de noche, aparecen dos fantasmas.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-17 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=8411100390167038871"
  }
 ]
