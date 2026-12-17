@@ -1,0 +1,133 @@
+{
+ "slug": "pixel_curioso_pistola_lucia",
+ "bg_tags": [
+  "ciudad",
+  "techo"
+ ],
+ "scenes": [
+  {
+   "say": "Lucía tira un arma al principio de GTA 6. Y sigue ahí.",
+   "noauto": true,
+   "clip": "c354.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "LUCÍA TIRÓ",
+     "y": 440,
+     "size": 130,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "UN ARMA",
+     "y": 630,
+     "size": 180,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Y SIGUE AHÍ...",
+     "y": 810,
+     "size": 120,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Es la pistola del robo del principio. Cae arriba de un techo del barrio cubano, adentro de una ventilación redonda.",
+   "noauto": true,
+   "clip": "c510.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "EN UN TECHO",
+     "y": 450,
+     "size": 120,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "BARRIO CUBANO",
+     "y": 620,
+     "size": 120,
+     "color": "teal",
+     "at": 2.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "VICE CITY",
+     "y": 790,
+     "size": 120,
+     "color": "orange",
+     "at": 2.4,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Más adelante, jugando con Lucía, subís al techo y la recuperás. Y te la quedás para siempre.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "LA PISTOLA",
+     "a": {
+      "label": "Al principio",
+      "val": "La tira",
+      "sub": "en el robo"
+     },
+     "b": {
+      "label": "Más adelante",
+      "val": "Es tuya",
+      "sub": "para siempre"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "¿Vos la encontraste? Comentá sí o no.",
+   "noauto": true,
+   "clip": "c348.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿LA",
+     "y": 470,
+     "size": 140,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ENCONTRASTE?",
+     "y": 640,
+     "size": 130,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "sí o no",
+     "y": 800,
+     "size": 70,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

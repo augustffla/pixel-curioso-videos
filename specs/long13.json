@@ -1,0 +1,1220 @@
+{
+ "slug": "pixel_curioso_10_guinos_rockstar",
+ "bg_tags": [
+  "ciudad",
+  "playa",
+  "noche",
+  "agua"
+ ],
+ "scenes": [
+  {
+   "say": "Diez cosas de otros juegos de Rockstar que están escondidas en GTA 6. A ver cuántas reconocés. Y la número uno está en la casa de Jason, y casi nadie la vio.",
+   "els": [
+    {
+     "type": "text",
+     "t": "10 GUIÑOS ESCONDIDOS",
+     "y": 250,
+     "size": 140,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN GTA 6",
+     "y": 420,
+     "size": 130,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿de qué juego es?",
+     "y": 580,
+     "size": 84,
+     "color": "teal",
+     "at": 0.8,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "la #1: en la casa de Jason",
+     "y": 790,
+     "at": 6.0,
+     "size": 60
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Intro",
+   "clip": "h341.mp4"
+  },
+  {
+   "say": "En cada puesto te doy una pista, y vos adivinás de qué juego viene: GTA 5, Red Dead, o el Váis Síti viejo. Anotá cuántas acertás.",
+   "els": [
+    {
+     "type": "text",
+     "t": "ADIVINÁ EL JUEGO",
+     "y": 300,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "GTA 5 · RED DEAD · VICE CITY",
+     "y": 470,
+     "size": 74,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "anotá tu puntaje",
+     "y": 660,
+     "at": 4.5,
+     "size": 60
+    }
+   ],
+   "min": 5.0,
+   "clip": "h233.mp4"
+  },
+  {
+   "say": "Puesto diez. Las patentes.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#10",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LAS PATENTES",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#10 Las patentes",
+   "clip": "h388.mp4"
+  },
+  {
+   "say": "Mirá las patentes de los autos que pasan por la calle. Algunas dicen: Nuevo Austin. ¿De qué juego es ese lugar?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 10",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "PATENTES: NEW AUSTIN",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿GTA 5, RED DEAD O VICE CITY?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h484.mp4"
+  },
+  {
+   "say": "De Red Dead. Nuevo Austin es la región del desierto del primer Red Dead Redemption, la del Lejano Oeste. Y ahora aparece en autos al azar.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 10",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "RED DEAD",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "New Austin: el desierto",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "en autos al azar",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h214.mp4"
+  },
+  {
+   "say": "Puesto nueve. El hotel rosa.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#9",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL HOTEL ROSA",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#9 El hotel rosa",
+   "clip": "h513.mp4"
+  },
+  {
+   "say": "En la playa de Váis Síti hay un hotel con un cartel de neón rosa que se llama Ocean View. ¿De qué juego es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 9",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "OCEAN VIEW, NEÓN ROSA",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿GTA 5, RED DEAD O VICE CITY?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h096.mp4"
+  },
+  {
+   "say": "Del Váis Síti viejo, el de dos mil dos. Era el primer escondite de Tommy Vercetti, el protagonista. Veinticuatro años después, sigue ahí.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 9",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "VICE CITY (2002)",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el primer escondite",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "de Tommy Vercetti",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h090.mp4"
+  },
+  {
+   "say": "Puesto ocho. La venta de garaje.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#8",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA VENTA DE GARAJE",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#8 La venta de garaje",
+   "clip": "h172.mp4"
+  },
+  {
+   "say": "En una venta de garaje en Port Gellhorn hay un sombrero de vaquero arriba de un estuche de guitarra. Sale treinta y cinco dólares. ¿De quién era?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "SOMBRERO A 35 DÓLARES",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿GTA 5, RED DEAD O VICE CITY?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h607.mp4"
+  },
+  {
+   "say": "Es igual al sombrero de Arthur Morgan, el protagonista de Red Dead dos. Y lo podés comprar y usar.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "EL DE ARTHUR MORGAN",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Red Dead 2",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "lo podés comprar",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h043.mp4"
+  },
+  {
+   "say": "Puesto siete. La fila del club.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#7",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA FILA DEL CLUB",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#7 La fila del club",
+   "clip": "h093.mp4"
+  },
+  {
+   "say": "Trabajando de seguridad en un club de Váis Síti, en la fila aparece un pibe que se hace el famoso. Si lo dejás pasar y le hablás, nombra a su papá. ¿Quién es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "EL PIBE DE LA FILA",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿GTA 5, RED DEAD O VICE CITY?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h173.mp4"
+  },
+  {
+   "say": "Es Jimmy, el hijo de Michael, de GTA 5. Ahora es influencer y se hace el millonario. Y vos decidís si entra o no. Y ojo, que no es lo único de GTA 5 que vas a ver hoy.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "JIMMY DE GTA 5",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el hijo de Michael",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "vos decidís si entra",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h610.mp4"
+  },
+  {
+   "say": "Vamos por la mitad. ¿Cuántas llevás? Las que vienen están todavía más escondidas.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MITAD DEL CAMINO",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántas llevás?",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "clip": "h463.mp4"
+  },
+  {
+   "say": "Puesto seis. Los billetes.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#6",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LOS BILLETES",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#6 Los billetes",
+   "clip": "h742.mp4"
+  },
+  {
+   "say": "Mirá bien los billetes del juego. Los presidentes que aparecen no existen en la vida real. ¿De qué juego vienen?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "LOS PRESIDENTES",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿GTA 5, RED DEAD O VICE CITY?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h806.mp4"
+  },
+  {
+   "say": "De Red Dead dos. Son presidentes que se nombran en ese juego, como Thaddeus Waxman. O sea: la plata de GTA 6 tiene caras del Lejano Oeste.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "RED DEAD 2",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "presidentes del Oeste",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "en la plata de GTA 6",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h275.mp4"
+  },
+  {
+   "say": "Puesto cinco. El minigolf.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#5",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL MINIGOLF",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#5 El minigolf",
+   "clip": "h521.mp4"
+  },
+  {
+   "say": "En un minigolf con temática del Oeste anda suelto un chihuahua. Y arriba lleva un muñequito de vaquero, con revólver. ¿Quién es el muñeco?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN CHIHUAHUA CON JINETE",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿GTA 5, RED DEAD O VICE CITY?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h502.mp4"
+  },
+  {
+   "say": "Arthur Morgan, otra vez. Si acariciás al perro, se anota en tu colección. Rockstar no se cansa de homenajearlo.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "ARTHUR MORGAN",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en miniatura",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "acaricialo y se anota",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h555.mp4"
+  },
+  {
+   "say": "Ojo, que las tres que siguen son las más difíciles. Si acertás dos de tres, estás entre los que más saben de Rockstar.",
+   "els": [
+    {
+     "type": "text",
+     "t": "LAS MÁS DIFÍCILES",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿acertás 2 de 3?",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.5,
+   "clip": "h175.mp4"
+  },
+  {
+   "say": "Puesto cuatro. El cuadro del garaje.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#4",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL CUADRO DEL GARAJE",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#4 El cuadro del garaje",
+   "clip": "h396.mp4"
+  },
+  {
+   "say": "En un garaje de las islas Rialto hay un cuadro de un dios azteca, con una máscara de piedra verde. ¿De qué juego es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA MÁSCARA VERDE",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿GTA 5, RED DEAD O VICE CITY?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h237.mp4"
+  },
+  {
+   "say": "De Red Dead, pero de la expansión de zombis. En esa historia, la máscara de jade era la que causaba la plaga. Y ahora está colgada en Leonida.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "RED DEAD: ZOMBIS",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "la máscara de jade",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "la que causó la plaga",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h146.mp4"
+  },
+  {
+   "say": "Puesto tres. El libro de la marina.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#3",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL LIBRO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#3 El libro de la marina",
+   "clip": "h378.mp4"
+  },
+  {
+   "say": "En la oficina de una marina, en los cayos, hay un libro que cuenta cómo murió un pistolero llamado Flaco Hernández. ¿De qué juego es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN LIBRO DE PISTOLEROS",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿GTA 5, RED DEAD O VICE CITY?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h791.mp4"
+  },
+  {
+   "say": "De Red Dead dos: Flaco Hernández es uno de los forajidos que Arthur tiene que enfrentar. El libro nombra lugares de los dos Red Dead. Por eso muchos creen que es el mismo universo.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "RED DEAD 2",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Flaco Hernández",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "¿el mismo universo?",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h174.mp4"
+  },
+  {
+   "say": "Puesto dos. El podcast.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#2",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL PODCAST",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#2 El podcast",
+   "clip": "h273.mp4"
+  },
+  {
+   "say": "En la radio del auto hay un podcast de crímenes. Entrevistan a un viejo conocido, que habla de sus amigos Michael, Franklin y Trevor, y de los bancos que robaron. ¿De qué juego son?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MICHAEL, FRANKLIN, TREVOR",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿GTA 5, RED DEAD O VICE CITY?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h751.mp4"
+  },
+  {
+   "say": "De GTA 5, obvio. El entrevistado es Wade, el amigo medio perdido de Trevor. Y en pleno GTA 6, se escuchan los nombres de los tres protagonistas.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA 5",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "lo cuenta Wade",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "los tres protagonistas",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h206.mp4"
+  },
+  {
+   "say": "Antes del uno, un dato: hay tantas cosas de Red Dead escondidas, que muchos jugadores creen que GTA 6 pasa en el mismo mundo, más de cien años después. Rockstar nunca lo confirmó, así que por ahora es solo una teoría.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿EL MISMO MUNDO?",
+     "y": 300,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Red Dead → GTA 6",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "solo una teoría",
+     "y": 660,
+     "at": 7.0,
+     "size": 60
+    }
+   ],
+   "min": 5.0,
+   "clip": "h837.mp4"
+  },
+  {
+   "say": "Y el puesto uno. La casa de Jason.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#1",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA CASA DE JASON",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#1 La casa de Jason",
+   "clip": "h118.mp4"
+  },
+  {
+   "say": "Al lado de la casa de Jason, en los cayos, hay un barco viejo, oxidado. Te subís, mirás el GPS del tablero, y aparece el mapa de otra ciudad. ¿Cuál?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN BARCO OXIDADO",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿GTA 5, RED DEAD O VICE CITY?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h229.mp4"
+  },
+  {
+   "say": "Los Santos, la ciudad de GTA 5. Y los jugadores dicen que es el barco de Michael, el que su hijo vendió en una de las primeras misiones.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "LOS SANTOS",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el GPS de GTA 5",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "¿el barco de Michael?",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h851.mp4"
+  },
+  {
+   "say": "O sea, el barco cruzó medio país y terminó en el patio de Jason. Una conexión directa entre los dos juegos, escondida a la vista de todos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "DE LOS SANTOS",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "al patio de Jason",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "a la vista de todos",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h283.mp4"
+  },
+  {
+   "say": "Terminamos. Si reconociste menos de cuatro, te falta jugar. De cuatro a siete, vas bien. Y de ocho a diez, sos un experto de Rockstar.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTAS ACERTASTE?",
+     "y": 180,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "0 a 3 · te falta jugar",
+     "y": 360,
+     "size": 74,
+     "color": "dim",
+     "at": 2.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "4 a 7 · vas bien",
+     "y": 480,
+     "size": 74,
+     "color": "teal",
+     "at": 4.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "8 a 10 · EXPERTO DE ROCKSTAR",
+     "y": 610,
+     "size": 96,
+     "color": "orange",
+     "at": 6.5,
+     "font": "black"
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Resultado",
+   "clip": "h483.mp4"
+  },
+  {
+   "say": "Dejá tu puntaje en los comentarios, y contame qué personaje de otro GTA te gustaría ver en el juego. Suscribite a Píxel Curioso: todos los días hay datos nuevos de GTA.",
+   "els": [
+    {
+     "type": "text",
+     "t": "DEJÁ TU PUNTAJE",
+     "y": 260,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "EN LOS COMENTARIOS",
+     "y": 460,
+     "at": 1.5,
+     "size": 70
+    },
+    {
+     "type": "text",
+     "t": "PIXEL CURIOSO · suscribite",
+     "y": 650,
+     "size": 68,
+     "color": "white",
+     "at": 6.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h663.mp4"
+  }
+ ]
+}

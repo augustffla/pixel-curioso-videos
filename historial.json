@@ -571,5 +571,29 @@
   "formato": "real o falso de 1 dato",
   "fecha_publicacion": "2026-12-17 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=8411100390167038871"
+ },
+ {
+  "slug": "pixel_curioso_florida_plana",
+  "spec": "specs/florida_plana.json",
+  "gancho": "La Florida de GTA 6 es más plana que Uruguay.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-18 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-2440180140417335082"
+ },
+ {
+  "slug": "pixel_curioso_10_guinos_rockstar",
+  "spec": "specs/long13.json",
+  "gancho": "Diez cosas de otros juegos de Rockstar que están escondidas en GTA 6. A ver cuántas reconocés. Y la número uno está en la casa de Jason, y casi nadie la vio.",
+  "formato": "video largo ranking (guiños a otros juegos de Rockstar)",
+  "fecha_publicacion": "2026-12-18 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=362652751032700274"
+ },
+ {
+  "slug": "pixel_curioso_pistola_lucia",
+  "spec": "specs/pistola_lucia.json",
+  "gancho": "Lucía tira un arma al principio de GTA 6. Y sigue ahí.",
+  "formato": "frase sin terminar / secreto",
+  "fecha_publicacion": "2026-12-18 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-5525779055546708183"
  }
 ]

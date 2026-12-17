@@ -184,7 +184,7 @@ def norm(s):
     for a, b in [("playstation", "pleisteishon"), ("xbox", "equis box"), ("vice city", "vais siti"),
                  ("gta iv", "gta cuatro"), ("gta iii", "gta tres"), ("chat gpt", "chatgpt"), ("yo tube", "youtube"), ("you tube", "youtube"), ("gta vi", "gta seis"), ("gta v", "gta cinco"), ("gtavi", "gta seis"), ("gtav", "gta cinco"),
                  ("jason", "yeison"), ("mrbeast", "mister bist"), ("mr beast", "mister bist"),
-                 ("%", " por ciento")]:
+                 ("mini golf", "minigolf"), ("garage", "garaje"), ("%", " por ciento")]:
         s = s.replace(a, b)
     toks = re.sub(r"[^a-zñ ]", " ", s).split()
     fix = {"vice": "vais", "city": "siti", "cocodrillos": "cocodrilos", "cocodrillo": "cocodrilo", "callos": "cayos",

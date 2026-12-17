@@ -77,6 +77,7 @@ El contenido va entre y≈380 y y≈1180 (abajo está el sol). El texto del ganc
 - Voz principal: **Gemini, voz Orus** (`motor/gemini_tts.py`), elegida por Augusto. Un solo pedido por video con el guion entero; el motor lo corta por escena con Whisper y verifica cada escena. Plan gratis: 3 pedidos por minuto y 10 por día, así que no regenerar videos a lo loco.
 - Respaldo automático: si falta `GEMINI_API_KEY`, Google está bloqueado, se agotó la cuota o la verificación falla, el motor usa la voz de antes (Kokoro). El motivo queda en `out/<video>/voz.txt`: **ponerlo siempre en el resumen** (qué voz salió en cada video).
 - La clave NUNCA va al repo (es público): se lee de la variable de entorno.
+- Desde 18/12, si el largo falla el control en los 2 audios: `python3 cortar_mejor.py ../specs/L.json ../out/L --write` (mejor versión de cada escena de todos los audios ya pedidos) antes de regrabar nada.
 - Desde 15/12: `python3 solo_voz.py ../specs/X.json ../out/X` (voz + dice/oye, sin renderizar) → `python3 acortar_voz.py ../out/X` (silencios a 0,22 s y tempo ×1,08, sin gastar cuota) → `python3 engine.py …` (usa la caché). Si el corte falla en UNA sola escena, cortar las demás del audio crudo y regrabar esa con regrabar.py en vez de pedir el guion entero de nuevo.
 - El audio crudo de cada pedido queda en `out/<video>/gemini_raw_<hash>.wav`; si el corte/verificación falla, se puede volver a correr y reusa ese audio sin gastar cuota. Para el largo, correr la voz en segundo plano (puede tardar más de 5 min).
 
