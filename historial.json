@@ -595,5 +595,29 @@
   "formato": "frase sin terminar / secreto",
   "fecha_publicacion": "2026-12-18 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-5525779055546708183"
+ },
+ {
+  "slug": "pixel_curioso_alcohol_volante",
+  "spec": "specs/alcohol_volante.json",
+  "gancho": "La Florida de GTA 6 te deja manejar con algo de alcohol. Uruguay, no.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-19 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=777987830565457341"
+ },
+ {
+  "slug": "pixel_curioso_ovni_secuestro",
+  "spec": "specs/ovni_secuestro.json",
+  "gancho": "GTA 6 tiene un ovni. Pero primero te tiene que secuestrar.",
+  "formato": "frase sin terminar / secreto",
+  "fecha_publicacion": "2026-12-19 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=2777324371294637284"
+ },
+ {
+  "slug": "pixel_curioso_codigo_garaje",
+  "spec": "specs/codigo_garaje.json",
+  "gancho": "Anotá este número: cero nueve, dos tres, uno nueve. Abre un garaje en GTA 6.",
+  "formato": "vos / código para anotar",
+  "fecha_publicacion": "2026-12-19 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-2034627447833474235"
  }
 ]

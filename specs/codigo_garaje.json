@@ -1,0 +1,170 @@
+{
+ "slug": "pixel_curioso_codigo_garaje",
+ "bg_tags": [
+  "casas",
+  "agua"
+ ],
+ "scenes": [
+  {
+   "say": "Anotá este número: cero nueve, dos tres, uno nueve. Abre un garaje en GTA 6.",
+   "noauto": true,
+   "clip": "c224.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "ANOTÁ ESTO",
+     "y": 440,
+     "size": 120,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "092319",
+     "y": 630,
+     "size": 190,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ABRE UN GARAJE",
+     "y": 810,
+     "size": 110,
+     "color": "orange",
+     "at": 2.6,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Es en la casa de la fiesta, en Key Lento. La clave es una fecha, escrita en un cuadro cerca de la cocina.",
+   "noauto": true,
+   "clip": "c710.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "KEY LENTO",
+     "y": 450,
+     "size": 130,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "UNA FECHA",
+     "y": 620,
+     "size": 130,
+     "color": "teal",
+     "at": 2.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN UN CUADRO",
+     "y": 790,
+     "size": 120,
+     "color": "orange",
+     "at": 3.6,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Adentro hay un deportivo rojo, con una telaraña dorada pintada.",
+   "noauto": true,
+   "clip": "c733.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "DEPORTIVO ROJO",
+     "y": 450,
+     "size": 110,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "TELARAÑA",
+     "y": 630,
+     "size": 150,
+     "color": "teal",
+     "at": 1.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DORADA",
+     "y": 800,
+     "size": 140,
+     "color": "orange",
+     "at": 2.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Le sacás el rastreador en el taller de pintura, y es tuyo.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "timeline",
+     "items": [
+      [
+       "1",
+       "Código"
+      ],
+      [
+       "2",
+       "Taller"
+      ],
+      [
+       "3",
+       "Tuyo"
+      ]
+     ],
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "¿Te acordás del número? Comentalo sin mirar.",
+   "noauto": true,
+   "clip": "c348.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿TE ACORDÁS",
+     "y": 470,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DEL NÚMERO?",
+     "y": 640,
+     "size": 120,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentalo sin mirar",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

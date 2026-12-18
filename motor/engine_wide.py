@@ -179,6 +179,7 @@ def norm(s):
     s = re.sub(r"(\d+)[\.\s](\d{3})\b", r"\1\2", s)
     s = s.replace("²", " cuadrados")
     s = re.sub(r"(\d+),(\d+)", lambda m: m.group(1) + " coma " + m.group(2), s)
+    s = re.sub(r"\b0\d+\b", lambda m: " ".join(num2words(int(c), lang="es") for c in m.group()), s)  # 19/12: códigos "092319" se leen dígito a dígito
     s = re.sub(r"\d+", lambda m: num2words(int(m.group()), lang="es"), s)
     s = "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
     for a, b in [("playstation", "pleisteishon"), ("xbox", "equis box"), ("vice city", "vais siti"),
