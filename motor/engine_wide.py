@@ -185,11 +185,11 @@ def norm(s):
     for a, b in [("playstation", "pleisteishon"), ("xbox", "equis box"), ("vice city", "vais siti"),
                  ("gta iv", "gta cuatro"), ("gta iii", "gta tres"), ("chat gpt", "chatgpt"), ("yo tube", "youtube"), ("you tube", "youtube"), ("gta vi", "gta seis"), ("gta v", "gta cinco"), ("gtavi", "gta seis"), ("gtav", "gta cinco"),
                  ("jason", "yeison"), ("mrbeast", "mister bist"), ("mr beast", "mister bist"),
-                 ("mini golf", "minigolf"), ("garage", "garaje"), ("%", " por ciento")]:
+                 ("mini golf", "minigolf"), ("bel ville", "belville"), ("bell ville", "belville"), ("qui lento", "key lento"), ("ki lento", "key lento"), ("cay lento", "key lento"), ("papa noel", "papa noel"), ("garage", "garaje"), ("%", " por ciento")]:
         s = s.replace(a, b)
     toks = re.sub(r"[^a-zñ ]", " ", s).split()
     fix = {"vice": "vais", "city": "siti", "cocodrillos": "cocodrilos", "cocodrillo": "cocodrilo", "callos": "cayos",
-           "km": "kilometros", "kmdos": "kilometros cuadrados", "ardeco": "art deco", "gt": "gta", "mediomundo": "medio mundo", "aseis": "seis", "acinco": "cinco", "jota": "j", "ele": "l", "liberty": "liberti"}
+           "km": "kilometros", "kmdos": "kilometros cuadrados", "ardeco": "art deco", "gt": "gta", "mediomundo": "medio mundo", "aseis": "seis", "acinco": "cinco", "jota": "j", "ele": "l", "liberty": "liberti", "bellville": "belville", "belvil": "belville", "bellvil": "belville", "belvill": "belville", "kilento": "key lento", "quilento": "key lento"}
     out = []
     for t in toks:
         t = fix.get(t, t)

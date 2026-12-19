@@ -1,0 +1,124 @@
+{
+ "slug": "pixel_curioso_edad_cerveza",
+ "bg_tags": [
+  "playa",
+  "deportivo"
+ ],
+ "scenes": [
+  {
+   "say": "En la Florida de GTA 6, hasta los veintiuno no te venden ni una cerveza.",
+   "noauto": true,
+   "clip": "c230.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "21 AÑOS",
+     "y": 450,
+     "size": 190,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "PARA UNA CERVEZA",
+     "y": 640,
+     "size": 100,
+     "color": "orange",
+     "at": 0.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en la Florida de GTA 6",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 0.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "En Uruguay, Argentina, Chile, México y España, alcanza con dieciocho.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "EDAD PARA COMPRAR ALCOHOL",
+     "a": {
+      "label": "Florida",
+      "val": "21",
+      "sub": "años"
+     },
+     "b": {
+      "label": "Latinoamérica",
+      "val": "18",
+      "sub": "y España"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Pero en Florida podés empezar a manejar a los quince. Manejás seis años antes de poder comprar una cerveza.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "timeline",
+     "items": [
+      [
+       "15",
+       "Manejar"
+      ],
+      [
+       "18",
+       "Votar"
+      ],
+      [
+       "21",
+       "Cerveza"
+      ]
+     ],
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Ojo: si tomás, no manejes. ¿Y en tu país, a qué edad? Decime de dónde sos.",
+   "noauto": true,
+   "clip": "c226.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿A QUÉ EDAD?",
+     "y": 640,
+     "size": 130,
+     "color": "orange",
+     "at": 1.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

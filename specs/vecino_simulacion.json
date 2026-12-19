@@ -1,0 +1,188 @@
+{
+ "slug": "pixel_curioso_vecino_simulacion",
+ "bg_tags": [
+  "casas",
+  "barrio"
+ ],
+ "scenes": [
+  {
+   "say": "Un vecino de GTA 6 sabe que está en un videojuego.",
+   "noauto": true,
+   "clip": "c345.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "UN VECINO",
+     "y": 440,
+     "size": 140,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "SABE QUE ES",
+     "y": 620,
+     "size": 130,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "UN JUEGO",
+     "y": 800,
+     "size": 150,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "En Belville hay una casa amarilla. Abrís el garaje, y adentro hay un tablero lleno de notas.",
+   "noauto": true,
+   "clip": "c199.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "UNA CASA",
+     "y": 450,
+     "size": 130,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL GARAJE",
+     "y": 620,
+     "size": 130,
+     "color": "teal",
+     "at": 1.8,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "NOTAS",
+     "y": 790,
+     "size": 150,
+     "color": "orange",
+     "at": 3.6,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Dicen: es una simulación. Hay ciento cuarenta personas iguales. ¿Por qué no puedo salir de Leonida?",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "ES UNA",
+     "y": 420,
+     "size": 120,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "SIMULACIÓN",
+     "y": 580,
+     "size": 140,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "140 PERSONAS IGUALES",
+     "y": 760,
+     "size": 80,
+     "color": "teal",
+     "at": 1.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿POR QUÉ NO PUEDO SALIR?",
+     "y": 900,
+     "size": 70,
+     "color": "white",
+     "at": 3.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Y la nota más rara pregunta: ¿quién es ele, y quién es jota?",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿QUIÉN ES",
+     "y": 470,
+     "size": 130,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "L",
+     "y": 660,
+     "size": 200,
+     "color": "teal",
+     "at": 2.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Y QUIÉN ES J?",
+     "y": 850,
+     "size": 110,
+     "color": "orange",
+     "at": 2.6,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "¿Y si el vecino tiene razón? Comentá.",
+   "noauto": true,
+   "clip": "c351.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y SI TIENE",
+     "y": 470,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "RAZÓN?",
+     "y": 640,
+     "size": 150,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentá",
+     "y": 800,
+     "size": 70,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

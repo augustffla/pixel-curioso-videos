@@ -619,5 +619,29 @@
   "formato": "vos / código para anotar",
   "fecha_publicacion": "2026-12-19 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-2034627447833474235"
+ },
+ {
+  "slug": "pixel_curioso_edad_cerveza",
+  "spec": "specs/edad_cerveza.json",
+  "gancho": "En la Florida de GTA 6, hasta los veintiuno no te venden ni una cerveza.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-20 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-1918466136484067408"
+ },
+ {
+  "slug": "pixel_curioso_vecino_simulacion",
+  "spec": "specs/vecino_simulacion.json",
+  "gancho": "Un vecino de GTA 6 sabe que está en un videojuego.",
+  "formato": "frase sin terminar / secreto",
+  "fecha_publicacion": "2026-12-20 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=5442222759486115083"
+ },
+ {
+  "slug": "pixel_curioso_casa_navidad",
+  "spec": "specs/casa_navidad.json",
+  "gancho": "En GTA 6 hay una casa donde es Navidad todo el año.",
+  "formato": "vos / lugar de estación (Navidad)",
+  "fecha_publicacion": "2026-12-20 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-7083510346924407827"
  }
 ]
