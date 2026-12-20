@@ -1,0 +1,134 @@
+{
+ "slug": "pixel_curioso_moto_sin_casco",
+ "bg_tags": [
+  "moto",
+  "autopista"
+ ],
+ "scenes": [
+  {
+   "say": "En la Florida de GTA 6, podés andar en moto sin casco.",
+   "noauto": true,
+   "clip": "c861.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "SIN CASCO",
+     "y": 450,
+     "size": 190,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN MOTO",
+     "y": 640,
+     "size": 130,
+     "color": "white",
+     "at": 0.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en la Florida de GTA 6",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 0.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Si tenés más de veintiún años y un seguro médico de diez mil dólares, el casco es opcional.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "¿CASCO OBLIGATORIO?",
+     "a": {
+      "label": "Menos de 21",
+      "val": "SÍ",
+      "sub": "siempre"
+     },
+     "b": {
+      "label": "Más de 21",
+      "val": "NO",
+      "sub": "con seguro"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "En Uruguay y en España, no hay seguro que te salve: el casco es obligatorio siempre.",
+   "noauto": true,
+   "clip": "c858.mp4",
+   "els": [
+    {
+     "type": "flag",
+     "codes": [
+      "uy",
+      "es"
+     ],
+     "at": 0.3,
+     "x": 540,
+     "y": 430
+    },
+    {
+     "type": "text",
+     "t": "OBLIGATORIO",
+     "y": 680,
+     "size": 140,
+     "color": "teal",
+     "at": 1.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "SIEMPRE",
+     "y": 850,
+     "size": 120,
+     "color": "orange",
+     "at": 2.4,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Ojo: usalo igual. ¿Y en tu país, es obligatorio? Decime de dónde sos.",
+   "noauto": true,
+   "clip": "c855.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿ES OBLIGATORIO?",
+     "y": 640,
+     "size": 110,
+     "color": "orange",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

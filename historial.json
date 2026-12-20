@@ -643,5 +643,35 @@
   "formato": "vos / lugar de estación (Navidad)",
   "fecha_publicacion": "2026-12-20 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-7083510346924407827"
+ },
+ {
+  "slug": "pixel_curioso_moto_sin_casco",
+  "spec": "specs/moto_sin_casco.json",
+  "gancho": "En la Florida de GTA 6, podés andar en moto sin casco.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-21 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-4079285991054293409"
+ },
+ {
+  "slug": "pixel_curioso_miami_vs_montevideo",
+  "spec": "specs/long14.json",
+  "gancho": "Váis Síti está inspirada en Miami. ¿Dónde es más caro vivir, en Miami o en Montevideo?",
+  "formato": "video largo quiz países (¿dónde es más caro?)",
+  "fecha_publicacion": "2026-12-21 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-104551663222569246",
+  "titulos": [
+   "La Vice City real contra Montevideo: 10 precios que no vas a creer",
+   "Uruguay le gana a Miami en lo caro: 10 precios de la Vice City real",
+   "¿Vivir en la Vice City real o en Uruguay? El resultado duele"
+  ],
+  "drive": "https://drive.google.com/drive/folders/190PO4EIlcBrpPUAn2b8f73nGQ6g_17VC"
+ },
+ {
+  "slug": "pixel_curioso_bloque_mario",
+  "spec": "specs/bloque_mario.json",
+  "gancho": "En GTA 6 hay un bloque de Mario escondido.",
+  "formato": "vos / secreto raro y visual",
+  "fecha_publicacion": "2026-12-21 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=4028402313784610511"
  }
 ]

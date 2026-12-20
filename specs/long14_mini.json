@@ -1,0 +1,67 @@
+{
+ "bg_tags": [
+  "skyline",
+  "playa",
+  "noche"
+ ],
+ "A": {
+  "lines": [
+   [
+    "MIAMI vs URUGUAY",
+    160,
+    "white"
+   ]
+  ],
+  "pills": [
+   [
+    "10 PRECIOS",
+    "pink"
+   ]
+  ],
+  "bottom": [
+   "¿adivinás quién gana?",
+   100,
+   "orange"
+  ]
+ },
+ "B": {
+  "lines": [
+   [
+    "US$ 8,90",
+    300,
+    "orange"
+   ],
+   [
+    "UNA BIG MAC",
+    150,
+    "white"
+   ]
+  ],
+  "pills": [],
+  "bottom": [
+   "en Uruguay",
+   110,
+   "teal"
+  ]
+ },
+ "C": {
+  "lines": [
+   [
+    "ADIVINÁ",
+    230,
+    "pink"
+   ],
+   [
+    "EL PRECIO",
+    170,
+    "white"
+   ]
+  ],
+  "pills": [],
+  "bottom": [
+   "Miami o Montevideo",
+   100,
+   "teal"
+  ]
+ }
+}

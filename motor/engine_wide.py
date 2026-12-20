@@ -189,7 +189,7 @@ def norm(s):
         s = s.replace(a, b)
     toks = re.sub(r"[^a-zñ ]", " ", s).split()
     fix = {"vice": "vais", "city": "siti", "cocodrillos": "cocodrilos", "cocodrillo": "cocodrilo", "callos": "cayos",
-           "km": "kilometros", "kmdos": "kilometros cuadrados", "ardeco": "art deco", "gt": "gta", "mediomundo": "medio mundo", "aseis": "seis", "acinco": "cinco", "jota": "j", "ele": "l", "liberty": "liberti", "bellville": "belville", "belvil": "belville", "bellvil": "belville", "belvill": "belville", "kilento": "key lento", "quilento": "key lento"}
+           "km": "kilometros", "kmdos": "kilometros cuadrados", "ardeco": "art deco", "gt": "gta", "mediomundo": "medio mundo", "aseis": "seis", "acinco": "cinco", "jota": "j", "ele": "l", "liberty": "liberti", "bellville": "belville", "belvil": "belville", "bellvil": "belville", "belvill": "belville", "kilento": "key lento", "quilento": "key lento", "cerbeza": "cerveza", "chins": "jeans", "yins": "jeans", "llins": "jeans", "shins": "jeans"}
     out = []
     for t in toks:
         t = fix.get(t, t)
