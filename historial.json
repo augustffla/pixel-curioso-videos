@@ -673,5 +673,29 @@
   "formato": "vos / secreto raro y visual",
   "fecha_publicacion": "2026-12-21 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=4028402313784610511"
+ },
+ {
+  "slug": "pixel_curioso_cinturon_atras",
+  "spec": "specs/cinturon_atras.json",
+  "gancho": "En la Florida de GTA 6, si vas atrás, no tenés que usar cinturón.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-23 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=3577905691699137783"
+ },
+ {
+  "slug": "pixel_curioso_10_series_escondidas",
+  "spec": "specs/long15.json",
+  "gancho": "Diez series, películas y juegos que no son de Rockstar, y que están escondidos en GTA 6. A ver cuántos reconocés. Y el número uno es una de las escenas más famosas de la tele, y está arriba de un techo.",
+  "formato": "video largo ranking (series, películas y juegos no Rockstar)",
+  "fecha_publicacion": "2026-12-23 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-8299347175428043840"
+ },
+ {
+  "slug": "pixel_curioso_caja_4444",
+  "spec": "specs/caja_4444.json",
+  "gancho": "Anotá este número: cuatro, cuatro, cuatro, cuatro. Abre una caja fuerte en GTA 6.",
+  "formato": "vos / código para anotar",
+  "fecha_publicacion": "2026-12-23 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-1161514830619324954"
  }
 ]

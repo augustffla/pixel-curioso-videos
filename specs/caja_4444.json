@@ -1,0 +1,170 @@
+{
+ "slug": "pixel_curioso_caja_4444",
+ "bg_tags": [
+  "ciudad",
+  "noche"
+ ],
+ "scenes": [
+  {
+   "say": "Anotá este número: cuatro, cuatro, cuatro, cuatro. Abre una caja fuerte en GTA 6.",
+   "noauto": true,
+   "clip": "c337.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "ANOTÁ ESTO",
+     "y": 440,
+     "size": 120,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "4444",
+     "y": 640,
+     "size": 220,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ABRE UNA CAJA FUERTE",
+     "y": 820,
+     "size": 96,
+     "color": "orange",
+     "at": 2.8,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Es en un taller de autos de Váis Síti. La clave está en un papelito, en la heladera de la oficina.",
+   "noauto": true,
+   "clip": "c734.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "UN TALLER",
+     "y": 450,
+     "size": 140,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN VICE CITY",
+     "y": 620,
+     "size": 120,
+     "color": "teal",
+     "at": 1.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA HELADERA",
+     "y": 800,
+     "size": 120,
+     "color": "orange",
+     "at": 3.4,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Abrís la caja, y hay plata. Y en el taller te espera un auto rosa.",
+   "noauto": true,
+   "clip": "c356.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "PLATA",
+     "y": 450,
+     "size": 170,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Y UN AUTO",
+     "y": 630,
+     "size": 130,
+     "color": "white",
+     "at": 2.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ROSA",
+     "y": 800,
+     "size": 160,
+     "color": "pink",
+     "at": 2.4,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Taller, heladera, caja fuerte. Y listo.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "timeline",
+     "items": [
+      [
+       "1",
+       "Taller"
+      ],
+      [
+       "2",
+       "Heladera"
+      ],
+      [
+       "3",
+       "Caja"
+      ]
+     ],
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "¿Te acordás dónde estaba la clave? Comentalo sin mirar.",
+   "noauto": true,
+   "clip": "c354.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿DÓNDE ESTABA",
+     "y": 470,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA CLAVE?",
+     "y": 640,
+     "size": 140,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentalo sin mirar",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

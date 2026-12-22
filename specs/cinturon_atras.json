@@ -1,0 +1,136 @@
+{
+ "slug": "pixel_curioso_cinturon_atras",
+ "bg_tags": [
+  "manejo",
+  "deportivo"
+ ],
+ "scenes": [
+  {
+   "say": "En la Florida de GTA 6, si vas atrás, no tenés que usar cinturón.",
+   "noauto": true,
+   "clip": "c230.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "ATRÁS",
+     "y": 440,
+     "size": 200,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "SIN CINTURÓN",
+     "y": 630,
+     "size": 130,
+     "color": "white",
+     "at": 0.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en la Florida de GTA 6",
+     "y": 790,
+     "size": 66,
+     "color": "white",
+     "at": 0.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Adelante es obligatorio para todos. Atrás, solo para los menores de dieciocho.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "¿CINTURÓN OBLIGATORIO?",
+     "a": {
+      "label": "Adelante",
+      "val": "SÍ",
+      "sub": "todos"
+     },
+     "b": {
+      "label": "Atrás",
+      "val": "NO",
+      "sub": "si sos mayor"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "En Uruguay, en Argentina y en España, es obligatorio en todos los asientos.",
+   "noauto": true,
+   "clip": "c858.mp4",
+   "els": [
+    {
+     "type": "flag",
+     "codes": [
+      "uy",
+      "ar",
+      "es"
+     ],
+     "at": 0.3,
+     "x": 540,
+     "y": 430,
+     "w": 240
+    },
+    {
+     "type": "text",
+     "t": "OBLIGATORIO",
+     "y": 680,
+     "size": 140,
+     "color": "teal",
+     "at": 1.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ATRÁS TAMBIÉN",
+     "y": 850,
+     "size": 110,
+     "color": "orange",
+     "at": 2.6,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Ojo: abrochate igual. ¿Y en tu país, es obligatorio atrás? Decime de dónde sos.",
+   "noauto": true,
+   "clip": "c225.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿ATRÁS TAMBIÉN?",
+     "y": 640,
+     "size": 110,
+     "color": "orange",
+     "at": 1.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 2.4,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

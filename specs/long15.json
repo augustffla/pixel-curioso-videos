@@ -1,0 +1,1227 @@
+{
+ "slug": "pixel_curioso_10_series_escondidas",
+ "bg_tags": [
+  "ciudad",
+  "playa",
+  "noche",
+  "agua"
+ ],
+ "scenes": [
+  {
+   "say": "Diez series, películas y juegos que no son de Rockstar, y que están escondidos en GTA 6. A ver cuántos reconocés. Y el número uno es una de las escenas más famosas de la tele, y está arriba de un techo.",
+   "els": [
+    {
+     "type": "text",
+     "t": "10 SERIES Y JUEGOS",
+     "y": 250,
+     "size": 140,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ESCONDIDOS EN GTA 6",
+     "y": 420,
+     "size": 120,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿de qué es?",
+     "y": 580,
+     "size": 84,
+     "color": "teal",
+     "at": 0.8,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "la #1: arriba de un techo",
+     "y": 790,
+     "at": 7.0,
+     "size": 60
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Intro",
+   "clip": "h175.mp4"
+  },
+  {
+   "say": "En cada puesto te doy una pista, y vos adivinás de qué serie, película o juego viene. Anotá cuántos acertás, y al final te digo tu nivel.",
+   "els": [
+    {
+     "type": "text",
+     "t": "ADIVINÁ DE QUÉ ES",
+     "y": 300,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "SERIE · PELI · JUEGO",
+     "y": 470,
+     "size": 80,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "anotá tu puntaje",
+     "y": 660,
+     "at": 4.5,
+     "size": 60
+    }
+   ],
+   "min": 5.0,
+   "clip": "h396.mp4"
+  },
+  {
+   "say": "Puesto diez. La revistería.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#10",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA REVISTERÍA",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#10 La revistería",
+   "clip": "h237.mp4"
+  },
+  {
+   "say": "En un almacén de Key Lento, en el estante de las revistas, hay un cómic de un grupo de superhéroes. Y el villano se llama Doctor Placebo. ¿A quiénes copian?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 10",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "DOCTOR PLACEBO",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿SERIE, PELI O JUEGO?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h146.mp4"
+  },
+  {
+   "say": "A los X-Men. El nombre del cómic es un chiste de farmacia, como las recetas del médico. Lo podés leer, y cuenta para tu colección de revistas.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 10",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "LOS X-MEN",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el cómic: RX-MEN",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "cuenta para tu colección",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h378.mp4"
+  },
+  {
+   "say": "Puesto nueve. La parada del bus.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#9",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA PARADA DEL BUS",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#9 La parada del bus",
+   "clip": "h791.mp4"
+  },
+  {
+   "say": "Cerca de Bluegrass, al costado de una calle, hay una parada de bus con forma de ananá gigante. Amarilla, con hojas verdes y una ventana redonda. ¿De quién es esa casa?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 9",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN ANANÁ GIGANTE",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿SERIE, PELI O JUEGO?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h174.mp4"
+  },
+  {
+   "say": "De Bob Esponja. Es igual a su casa del fondo del mar. Podés entrar y sentarte en el banco a esperar el bus. No te da nada, pero la foto vale la pena.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 9",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "BOB ESPONJA",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "su casa de ananá",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "entrás y te sentás",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h273.mp4"
+  },
+  {
+   "say": "Puesto ocho. La camioneta del patio.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#8",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA CAMIONETA",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#8 La camioneta del patio",
+   "clip": "h751.mp4"
+  },
+  {
+   "say": "En Millport, en el patio de una casa al lado de la ruta, hay una camioneta verde y amarilla, con el techo rojo y dos focos arriba. ¿De qué película es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "VERDE, AMARILLA Y ROJA",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿SERIE, PELI O JUEGO?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h206.mp4"
+  },
+  {
+   "say": "De Jurassic Park. Es igual a las camionetas que recorrían el parque de los dinosaurios. Y la patente imita un rugido. Si te la llevás, es tuya.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "JURASSIC PARK",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "la camioneta del parque",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "la patente: un rugido",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h837.mp4"
+  },
+  {
+   "say": "Puesto siete. El oceanario.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#7",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL OCEANARIO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#7 El oceanario",
+   "clip": "h118.mp4"
+  },
+  {
+   "say": "En el oceanario de Váis Síti hay una protesta. Si ayudás a una chica del grupo, de noche entrás, subís una orca a un camión, y la llevás hasta el mar. ¿De qué película es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA ORCA EN UN CAMIÓN",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿SERIE, PELI O JUEGO?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h229.mp4"
+  },
+  {
+   "say": "De Liberen a Willy, la película de los noventa de la orca. Rockstar no la nombra, pero los jugadores la reconocieron enseguida. Y ojo: no te pagan nada. Lo hacés por la orca.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "LIBEREN A WILLY",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "la orca de los 90",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "no te pagan nada",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h851.mp4"
+  },
+  {
+   "say": "Vamos por la mitad. ¿Cuántos llevás? Los que vienen están todavía más escondidos, y dos son del mismo juego.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MITAD DEL CAMINO",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántos llevás?",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "dos son del mismo juego",
+     "y": 660,
+     "at": 4.0,
+     "size": 60
+    }
+   ],
+   "min": 4.5,
+   "clip": "h283.mp4"
+  },
+  {
+   "say": "Puesto seis. La tienda de videojuegos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#6",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA TIENDA DE JUEGOS",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#6 La tienda de juegos",
+   "clip": "h483.mp4"
+  },
+  {
+   "say": "En una tienda de videojuegos de Port Gellhorn, en un estante, hay un juego que se llama We Came Together. Y abajo dice: remasters de los remakes. ¿De qué juego se burlan?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "REMASTERS DE LOS REMAKES",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿SERIE, PELI O JUEGO?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h663.mp4"
+  },
+  {
+   "say": "De The Last of Us, que tuvo un montón de versiones nuevas. Rockstar le hizo un chiste con la tapa, las letras y todo. No se puede jugar: es solo para mirar.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "THE LAST OF US",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "una burla en la tapa",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "solo para mirar",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h661.mp4"
+  },
+  {
+   "say": "Puesto cinco. Los hongos gigantes.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#5",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LOS HONGOS GIGANTES",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#5 Los hongos gigantes",
+   "clip": "h701.mp4"
+  },
+  {
+   "say": "En el norte, en medio del campo, hay unos hongos gigantes de metal. Subís a uno, y adentro hay un escondite con un colchón, una guitarra, y más hongos. ¿De qué es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN ESCONDITE EN UN HONGO",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿SERIE, PELI O JUEGO?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h474.mp4"
+  },
+  {
+   "say": "Otra vez The Last of Us. Los hongos son la infección del juego, y la guitarra es un guiño a Joel. Sí: dos homenajes al mismo juego, en el mismo mapa.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "THE LAST OF US",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "otra vez",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "la guitarra de Joel",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h519.mp4"
+  },
+  {
+   "say": "Puesto cuatro. El gato negro.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#4",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL GATO NEGRO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#4 El gato negro",
+   "clip": "h278.mp4"
+  },
+  {
+   "say": "En el pueblo de Grayson aparece un gato negro que desaparece en humo azul. Lo seguís hasta un cementerio en el bosque, prendés una vela, y el gato vuelve a la vida. ¿De qué libro es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN GATO QUE REVIVE",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿SERIE, PELI O JUEGO?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h341.mp4"
+  },
+  {
+   "say": "De Cementerio de animales, de Stephen King. El gato se llama Gomez, lo podés acariciar, y además te ganás un tatuaje de un ciervo zombi.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "CEMENTERIO DE ANIMALES",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de Stephen King",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "el gato se llama Gomez",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h233.mp4"
+  },
+  {
+   "say": "Ojo, que los tres que siguen son los más difíciles. Si acertás dos de tres, sabés más de series que la mayoría.",
+   "els": [
+    {
+     "type": "text",
+     "t": "LOS MÁS DIFÍCILES",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿acertás 2 de 3?",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.5,
+   "clip": "h388.mp4"
+  },
+  {
+   "say": "Puesto tres. La cueva.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#3",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA CUEVA",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#3 La cueva",
+   "clip": "h484.mp4"
+  },
+  {
+   "say": "En un cañón al noreste de Port Gellhorn hay una grieta en la roca. Entrás agachado, y adentro hay una bicicleta abandonada y rayitas en la pared, contando días. ¿De qué serie es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "RAYITAS EN LA PARED",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿SERIE, PELI O JUEGO?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h214.mp4"
+  },
+  {
+   "say": "De Stranger Things. Los jugadores dicen que es igual a una cueva de la última temporada. Y en el piso hay una grieta con una luz blanca y azul que parpadea.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "STRANGER THINGS",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "la cueva de la serie",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "una luz que parpadea",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h513.mp4"
+  },
+  {
+   "say": "Puesto dos. El hotel abandonado.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#2",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL HOTEL ABANDONADO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#2 El hotel abandonado",
+   "clip": "h096.mp4"
+  },
+  {
+   "say": "En Váis Síti hay un hotel abandonado. Entrás por atrás, subís la escalera, y una puerta se cierra sola. Se apagan las luces, y aparecen símbolos rojos y susurros. ¿De qué juego de terror es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "SÍMBOLOS ROJOS",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿SERIE, PELI O JUEGO?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h090.mp4"
+  },
+  {
+   "say": "De Silent Hill, o eso dicen los jugadores, porque Rockstar no lo nombra. Cuando salís al techo, está todo tapado de niebla. Y en la caja fuerte del hotel hay un reloj.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "SILENT HILL",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "niebla en el techo",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "Rockstar no lo nombra",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h172.mp4"
+  },
+  {
+   "say": "Antes del uno, un dato: casi todas estas cosas están en el mundo abierto. No hace falta avanzar en la historia: las podés buscar desde el principio.",
+   "els": [
+    {
+     "type": "text",
+     "t": "SIN SPOILERS",
+     "y": 300,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en el mundo abierto",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "buscalas desde el principio",
+     "y": 660,
+     "at": 5.5,
+     "size": 60
+    }
+   ],
+   "min": 5.0,
+   "clip": "h607.mp4"
+  },
+  {
+   "say": "Y el puesto uno. El techo.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#1",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL TECHO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#1 El techo",
+   "clip": "h043.mp4"
+  },
+  {
+   "say": "En Ambrosia, en una calle con casas, hay una casa verde de un piso. Mirás el techo, y arriba hay una caja de pizza. ¿De qué serie es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA PIZZA EN EL TECHO",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿SERIE, PELI O JUEGO?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h093.mp4"
+  },
+  {
+   "say": "De Breaking Bad. Es la escena en la que Walter White, enojado, tira una pizza entera arriba del techo de su casa. Una de las escenas más famosas de la tele.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "BREAKING BAD",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "la pizza de Walter White",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "una escena famosa",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h173.mp4"
+  },
+  {
+   "say": "Y no es la única: en Capri hay una casa tapada con una carpa de fumigación verde y amarilla, igual a las de la última temporada de la serie.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Y HAY MÁS",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "la casa fumigada",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "en Capri",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h610.mp4"
+  },
+  {
+   "say": "Terminamos. Si reconociste menos de cuatro, te falta tele. De cuatro a siete, vas bien. Y de ocho a diez, sos un experto en series y juegos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTOS ACERTASTE?",
+     "y": 180,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "0 a 3 · te falta tele",
+     "y": 360,
+     "size": 74,
+     "color": "dim",
+     "at": 2.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "4 a 7 · vas bien",
+     "y": 480,
+     "size": 74,
+     "color": "teal",
+     "at": 4.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "8 a 10 · EXPERTO",
+     "y": 610,
+     "size": 96,
+     "color": "orange",
+     "at": 6.5,
+     "font": "black"
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Resultado",
+   "clip": "h463.mp4"
+  },
+  {
+   "say": "Dejá tu puntaje en los comentarios, y contame qué serie te gustaría encontrar en GTA 6. Suscribite a Píxel Curioso: todos los días hay datos nuevos de GTA.",
+   "els": [
+    {
+     "type": "text",
+     "t": "DEJÁ TU PUNTAJE",
+     "y": 260,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "EN LOS COMENTARIOS",
+     "y": 460,
+     "at": 1.5,
+     "size": 70
+    },
+    {
+     "type": "text",
+     "t": "PIXEL CURIOSO · suscribite",
+     "y": 650,
+     "size": 68,
+     "color": "white",
+     "at": 6.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h742.mp4"
+  }
+ ]
+}
