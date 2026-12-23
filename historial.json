@@ -697,5 +697,29 @@
   "formato": "vos / código para anotar",
   "fecha_publicacion": "2026-12-23 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-1161514830619324954"
+ },
+ {
+  "slug": "pixel_curioso_celular_manejando",
+  "spec": "specs/celular_manejando.json",
+  "gancho": "En la Florida de GTA 6, podés manejar hablando por celular, con el celular en la mano.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-24 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=4579867899459619442"
+ },
+ {
+  "slug": "pixel_curioso_leviatan",
+  "spec": "specs/leviatan.json",
+  "gancho": "GTA 6 tiene un monstruo marino. Pero solo quedan sus huesos.",
+  "formato": "frase sin terminar / secreto",
+  "fecha_publicacion": "2026-12-24 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-7558348410804943270"
+ },
+ {
+  "slug": "pixel_curioso_bunker_010317",
+  "spec": "specs/bunker_010317.json",
+  "gancho": "Anotá este número: cero, uno, cero, tres, uno, siete. Abre un búnker secreto en GTA 6.",
+  "formato": "vos / código para anotar",
+  "fecha_publicacion": "2026-12-24 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-6077965611125223566"
  }
 ]

@@ -1,0 +1,133 @@
+{
+ "slug": "pixel_curioso_leviatan",
+ "bg_tags": [
+  "agua",
+  "nadar"
+ ],
+ "scenes": [
+  {
+   "say": "GTA 6 tiene un monstruo marino. Pero solo quedan sus huesos.",
+   "noauto": true,
+   "clip": "c341.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "UN MONSTRUO",
+     "y": 440,
+     "size": 150,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MARINO",
+     "y": 610,
+     "size": 170,
+     "color": "white",
+     "at": 0.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "PERO...",
+     "y": 800,
+     "size": 120,
+     "color": "orange",
+     "at": 2.2,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Está en el fondo del mar, lejos de la costa, a unos veinte metros. Tenés que bajar buceando.",
+   "noauto": true,
+   "clip": "c466.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "EN EL FONDO",
+     "y": 450,
+     "size": 140,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DEL MAR",
+     "y": 620,
+     "size": 140,
+     "color": "teal",
+     "at": 0.9,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "unos 20 metros",
+     "y": 790,
+     "size": 70,
+     "color": "white",
+     "at": 2.6,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "La calavera sola es más alta que Jason. Y podés nadar entre sus costillas.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "¿QUIÉN ES MÁS ALTO?",
+     "a": {
+      "label": "Calavera",
+      "val": "MÁS ALTA",
+      "sub": "del monstruo"
+     },
+     "b": {
+      "label": "Jason",
+      "val": "MÁS BAJO",
+      "sub": "el protagonista"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Nadie sabe qué era. ¿Vos te meterías a nadar ahí? Sí o no.",
+   "noauto": true,
+   "clip": "c457.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿TE METERÍAS?",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "SÍ O NO",
+     "y": 640,
+     "size": 150,
+     "color": "orange",
+     "at": 1.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentalo",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 2.2,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

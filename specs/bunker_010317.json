@@ -1,0 +1,136 @@
+{
+ "slug": "pixel_curioso_bunker_010317",
+ "bg_tags": [
+  "ciudad",
+  "noche"
+ ],
+ "scenes": [
+  {
+   "say": "Anotá este número: cero, uno, cero, tres, uno, siete. Abre un búnker secreto en GTA 6.",
+   "noauto": true,
+   "clip": "c350.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "ANOTÁ ESTO",
+     "y": 440,
+     "size": 120,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "010317",
+     "y": 640,
+     "size": 200,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ABRE UN BÚNKER",
+     "y": 820,
+     "size": 110,
+     "color": "orange",
+     "at": 3.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Es la fecha en que nació un presidente inventado del juego. Y su búnker está en una isla chiquita.",
+   "noauto": true,
+   "clip": "c817.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "UN PRESIDENTE",
+     "y": 450,
+     "size": 130,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "INVENTADO",
+     "y": 620,
+     "size": 130,
+     "color": "teal",
+     "at": 0.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN UNA ISLA",
+     "y": 800,
+     "size": 120,
+     "color": "orange",
+     "at": 3.6,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Adentro hay una pista que te lleva a otro búnker. Y ahí te espera un tanque.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "timeline",
+     "items": [
+      [
+       "1",
+       "Isla"
+      ],
+      [
+       "2",
+       "Pista"
+      ],
+      [
+       "3",
+       "Tanque"
+      ]
+     ],
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "¿Te acordás del número? Comentalo sin mirar.",
+   "noauto": true,
+   "clip": "c354.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿TE ACORDÁS",
+     "y": 470,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DEL NÚMERO?",
+     "y": 640,
+     "size": 130,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentalo sin mirar",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}
