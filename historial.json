@@ -721,5 +721,29 @@
   "formato": "vos / código para anotar",
   "fecha_publicacion": "2026-12-24 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-6077965611125223566"
+ },
+ {
+  "slug": "pixel_curioso_derecha_en_rojo",
+  "spec": "specs/derecha_en_rojo.json",
+  "gancho": "En la Florida de GTA 6, con el semáforo en rojo, podés doblar a la derecha.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-25 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=4316877832591527058"
+ },
+ {
+  "slug": "pixel_curioso_10_codigos_secretos",
+  "spec": "specs/long16.json",
+  "gancho": "Diez códigos secretos de GTA 6, y lo que abren. Anotalos, porque al final te pregunto uno. Y el número uno es una palabra en inglés que, en una calculadora, te da un tanque.",
+  "formato": "video largo ranking (códigos, ¿dónde está la clave?)",
+  "fecha_publicacion": "2026-12-25 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=6859201277471769374"
+ },
+ {
+  "slug": "pixel_curioso_torre_quemada",
+  "spec": "specs/torre_quemada.json",
+  "gancho": "GTA 6 tiene una torre quemada. Y de noche, su radio hace ruidos.",
+  "formato": "frase sin terminar / misterio",
+  "fecha_publicacion": "2026-12-25 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-7383213445446743913"
  }
 ]

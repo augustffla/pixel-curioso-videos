@@ -1,0 +1,1225 @@
+{
+ "slug": "pixel_curioso_10_codigos_secretos",
+ "bg_tags": [
+  "ciudad",
+  "noche",
+  "industrial",
+  "casas"
+ ],
+ "scenes": [
+  {
+   "say": "Diez códigos secretos de GTA 6, y lo que abren. Anotalos, porque al final te pregunto uno. Y el número uno es una palabra en inglés que, en una calculadora, te da un tanque.",
+   "els": [
+    {
+     "type": "text",
+     "t": "10 CÓDIGOS",
+     "y": 250,
+     "size": 160,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "SECRETOS DE GTA 6",
+     "y": 420,
+     "size": 110,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "anotalos",
+     "y": 580,
+     "size": 84,
+     "color": "teal",
+     "at": 0.8,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "la #1 te da un tanque",
+     "y": 790,
+     "at": 7.0,
+     "size": 60
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Intro",
+   "clip": "h851.mp4"
+  },
+  {
+   "say": "En cada puesto te cuento el lugar, y vos adivinás dónde está escondida la clave. Contá cuántas acertás.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿DÓNDE ESTÁ LA CLAVE?",
+     "y": 300,
+     "size": 110,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "adiviná antes que yo",
+     "y": 470,
+     "size": 80,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "contá tus aciertos",
+     "y": 660,
+     "at": 4.0,
+     "size": 60
+    }
+   ],
+   "min": 5.0,
+   "clip": "h283.mp4"
+  },
+  {
+   "say": "Puesto diez. El depósito de chatarra.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#10",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA CHATARRERÍA",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#10 La chatarrería",
+   "clip": "h483.mp4"
+  },
+  {
+   "say": "En Hamlet hay un depósito de autos viejos. En un garaje, al lado de un ómnibus escolar amarillo, hay una caja fuerte. ¿Dónde está la clave?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 10",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA CAJA ENTRE CHATARRA",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿DÓNDE ESTÁ LA CLAVE?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h663.mp4"
+  },
+  {
+   "say": "Escrita en la pared, justo enfrente de la caja. Siete, siete, siete, siete. Es la guarida de una banda, y nadie se molestó en esconderla.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 10",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "7777",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "escrita en la pared",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "enfrente de la caja",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h661.mp4"
+  },
+  {
+   "say": "Puesto nueve. La banda de motos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#9",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA BANDA DE MOTOS",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#9 La banda de motos",
+   "clip": "h701.mp4"
+  },
+  {
+   "say": "Cerca de Ambrosia hay un bar de una banda de motoqueros. En la oficina de atrás hay una caja fuerte. ¿Dónde está la clave?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 9",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "EL BAR DE LOS MOTOQUEROS",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿DÓNDE ESTÁ LA CLAVE?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h474.mp4"
+  },
+  {
+   "say": "En la bandera de la banda, que está colgada ahí al lado. La clave es un año: mil novecientos ochenta y dos. Uno, nueve, ocho, dos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 9",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "1982",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "un año en la bandera",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "de la propia banda",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h519.mp4"
+  },
+  {
+   "say": "Puesto ocho. El astillero.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#8",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL ASTILLERO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#8 El astillero",
+   "clip": "h278.mp4"
+  },
+  {
+   "say": "En Port Gellhorn hay un astillero de lanchas. Arriba, en la oficina, hay algo colgado en la pared que te da tres claves de golpe. ¿Qué es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "TRES CLAVES DE GOLPE",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ HAY EN LA PARED?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h341.mp4"
+  },
+  {
+   "say": "Un mapa. Marca tres lugares de la misma banda, cada uno con su clave: el astillero, un boliche de bolos y un motel. Seis, ocho, dos, tres; cero, tres, cero, cero; y seis, nueve, seis, nueve.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN MAPA",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "6823 · 0300 · 6969",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "3 cajas, 1 mapa",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h233.mp4"
+  },
+  {
+   "say": "Puesto siete. La casa de Watson Bay.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#7",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA CASA SEGURA",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#7 La casa segura",
+   "clip": "h388.mp4"
+  },
+  {
+   "say": "En Watson Bay hay una casa escondite. Subís a la cocina, y la caja fuerte está en un lugar rarísimo. ¿Dónde está la caja, y dónde la clave?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA CAJA EN LA COCINA",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿DÓNDE ESTÁ LA CAJA?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h484.mp4"
+  },
+  {
+   "say": "La caja está debajo del microondas. Y la clave está en la última línea de un mail, en la compu de la cocina. Uno, ocho, uno, nueve.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "1819",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "debajo del microondas",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "la clave: en un mail",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h214.mp4"
+  },
+  {
+   "say": "Vamos por la mitad. ¿Cuántas llevás? Y los que vienen ya no abren cajas: abren garajes con autos adentro.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MITAD DEL CAMINO",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántas llevás?",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "ahora: garajes con autos",
+     "y": 660,
+     "at": 4.0,
+     "size": 60
+    }
+   ],
+   "min": 4.5,
+   "clip": "h513.mp4"
+  },
+  {
+   "say": "Puesto seis. El garaje de Grayson.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#6",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL GARAJE DE GRAYSON",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#6 El garaje de Grayson",
+   "clip": "h096.mp4"
+  },
+  {
+   "say": "Un mecánico te pide que le robes un auto viejo, del setenta y cuatro, que está en un garaje en Grayson. Al lado hay un tráiler, y adentro, un hombre durmiendo en un sillón. ¿Dónde está la clave?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN HOMBRE DURMIENDO",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿DÓNDE ESTÁ LA CLAVE?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h090.mp4"
+  },
+  {
+   "say": "En una patente colgada en la pared del tráiler, justo arriba del hombre que duerme. Dos, siete, dos, siete. Te llevás el auto sin despertarlo, y te pagan unos cuatro mil dólares.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "2727",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "una patente en la pared",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "sin despertarlo",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h172.mp4"
+  },
+  {
+   "say": "Puesto cinco. El túnel de la cárcel.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#5",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL TÚNEL",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#5 El túnel de la cárcel",
+   "clip": "h607.mp4"
+  },
+  {
+   "say": "Al norte de la cárcel de Leonida hay un galpón. Rompés una puerta chiquita, y adentro hay un túnel que unos presos cavaron para escaparse. ¿Qué hay al final?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN TÚNEL DE PRESOS",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ HAY AL FINAL?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h043.mp4"
+  },
+  {
+   "say": "Una pistola, y una tarjeta de un taller mecánico. Atrás dice: código de garaje, uno, dos, cero, uno, uno, tres. El garaje está cerca de Ambrosia, y adentro hay un auto clásico de los años sesenta.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "120113",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en una tarjeta",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "un clásico de los 60",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h093.mp4"
+  },
+  {
+   "say": "Puesto cuatro. La granja de manzanas.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#4",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA GRANJA",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#4 La granja de manzanas",
+   "clip": "h173.mp4"
+  },
+  {
+   "say": "Al norte de Port Gellhorn hay una granja de manzanas con un garaje cerrado. Subís al altillo del granero. ¿Dónde está la clave?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN ALTILLO EN UN GRANERO",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿DÓNDE ESTÁ LA CLAVE?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h610.mp4"
+  },
+  {
+   "say": "En la fecha de una revista vieja, tirada en el altillo. Tres, seis, cero, siete, ocho, dos. Adentro hay un auto clásico. Y lo gracioso: registrarlo cuesta casi quince mil dólares, y venderlo te da cuatro mil.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "360782",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "la fecha de una revista",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "registrarlo: casi 15 mil",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h463.mp4"
+  },
+  {
+   "say": "Ojo, que los tres que siguen son los más difíciles de encontrar. Si conocías alguno, ya sabés más que la mayoría.",
+   "els": [
+    {
+     "type": "text",
+     "t": "LOS MÁS DIFÍCILES",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿conocías alguno?",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.5,
+   "clip": "h742.mp4"
+  },
+  {
+   "say": "Puesto tres. Los cinco murales.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#3",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LOS 5 MURALES",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#3 Los cinco murales",
+   "clip": "h806.mp4"
+  },
+  {
+   "say": "En Váis Síti hay cinco murales pintados con el mismo número. Les sacás una foto a todos, y la última te da una pista hacia un garaje. ¿Cuál es la clave?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "5 MURALES IGUALES",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿CUÁL ES LA CLAVE?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h275.mp4"
+  },
+  {
+   "say": "El mismo número de los murales: uno, cero, uno, cero. Y adentro te espera un Cheetah, un deportivo de Rockstar, con una pintura especial.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "1010",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el número de los murales",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "un deportivo pintado",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h521.mp4"
+  },
+  {
+   "say": "Puesto dos. La cabaña del lago.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#2",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA CABAÑA DEL LAGO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#2 La cabaña del lago",
+   "clip": "h502.mp4"
+  },
+  {
+   "say": "En un lago del norte hay una cabaña con alarma. Para sacar la clave tenés que leer dos mails y visitar cuatro monumentos. ¿Qué te da cada monumento?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "4 MONUMENTOS",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ TE DA CADA UNO?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h555.mp4"
+  },
+  {
+   "say": "Un número cada uno: siete, tres, cero, cuatro. Arriba, en un círculo de velas, hay un cuchillo dorado. Y al lado, una caja con más de sesenta mil dólares en joyas.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "7304",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "un número por monumento",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "+60 mil en joyas",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h175.mp4"
+  },
+  {
+   "say": "Antes del uno, un dato: casi todos estos códigos están en el mundo abierto. No hace falta avanzar mucho en la historia para buscarlos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "SIN SPOILERS",
+     "y": 300,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en el mundo abierto",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "buscalos cuando quieras",
+     "y": 660,
+     "at": 5.5,
+     "size": 60
+    }
+   ],
+   "min": 5.0,
+   "clip": "h396.mp4"
+  },
+  {
+   "say": "Y el puesto uno. La foto del búnker.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#1",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA FOTO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#1 La foto del búnker",
+   "clip": "h237.mp4"
+  },
+  {
+   "say": "En el búnker de un presidente inventado hay una foto vieja. Atrás dice una palabra en inglés: obsess. Con eso abrís otro búnker. ¿Cómo se convierte en número?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "OBSESS",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿CÓMO ES EL NÚMERO?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h146.mp4"
+  },
+  {
+   "say": "Como en una calculadora dada vuelta: la O es cero, la B es ocho, la S es cinco, y la E es tres. Cero, ocho, cinco, tres, cinco, cinco.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "085355",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "O·B·S·E·S·S",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "una calculadora al revés",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h378.mp4"
+  },
+  {
+   "say": "El teclado está en un pino, al lado de una escotilla en el bosque. Abajo hay un rifle, y un blindado de los años cuarenta con torreta. Sí: un tanque, gratis.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN TANQUE",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en un pino del bosque",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "blindado de los años 40",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h791.mp4"
+  },
+  {
+   "say": "Y ahora, la pregunta que te prometí. Sin mirar: ¿cuál era el código de la casa con la caja debajo del microondas? Si te acordás, sos un experto.",
+   "els": [
+    {
+     "type": "text",
+     "t": "SIN MIRAR",
+     "y": 180,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿EL CÓDIGO DEL",
+     "y": 360,
+     "size": 96,
+     "color": "white",
+     "at": 2.5,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MICROONDAS?",
+     "y": 500,
+     "size": 110,
+     "color": "teal",
+     "at": 4.0,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "comentalo",
+     "y": 700,
+     "at": 6.5,
+     "size": 66
+    }
+   ],
+   "min": 6.0,
+   "chapter": "La pregunta final",
+   "clip": "h174.mp4"
+  },
+  {
+   "say": "Dejalo en los comentarios, con cuántas acertaste. Suscribite a Píxel Curioso: todos los días hay datos nuevos de GTA.",
+   "els": [
+    {
+     "type": "text",
+     "t": "DEJÁ TU RESPUESTA",
+     "y": 260,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "EN LOS COMENTARIOS",
+     "y": 460,
+     "at": 1.5,
+     "size": 70
+    },
+    {
+     "type": "text",
+     "t": "PIXEL CURIOSO · suscribite",
+     "y": 650,
+     "size": 68,
+     "color": "white",
+     "at": 5.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h273.mp4"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "slug": "pixel_curioso_torre_quemada",
+ "bg_tags": [
+  "naturaleza",
+  "avion"
+ ],
+ "scenes": [
+  {
+   "say": "GTA 6 tiene una torre quemada. Y de noche, su radio hace ruidos.",
+   "noauto": true,
+   "clip": "c346.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "UNA TORRE",
+     "y": 440,
+     "size": 160,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "QUEMADA",
+     "y": 620,
+     "size": 180,
+     "color": "orange",
+     "at": 0.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "y su radio suena de noche",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 2.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Está en el bosque, en el norte. Y alrededor hay otras tres torres, con libretas de guardabosques.",
+   "noauto": true,
+   "clip": "c481.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "4 TORRES",
+     "y": 450,
+     "size": 160,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN EL BOSQUE",
+     "y": 630,
+     "size": 120,
+     "color": "white",
+     "at": 0.8,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "con libretas",
+     "y": 800,
+     "size": 70,
+     "color": "white",
+     "at": 3.2,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Las libretas hablan de guardabosques que desaparecieron, de luces raras, y de un hombre que planea por el aire.",
+   "noauto": true,
+   "clip": "c473.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "DESAPARECIDOS",
+     "y": 450,
+     "size": 120,
+     "color": "orange",
+     "at": 0.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LUCES RARAS",
+     "y": 620,
+     "size": 120,
+     "color": "white",
+     "at": 2.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "UN HOMBRE QUE PLANEA",
+     "y": 800,
+     "size": 88,
+     "color": "teal",
+     "at": 3.8,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Nadie lo resolvió. ¿Vos subirías a esa torre de noche? Sí o no.",
+   "noauto": true,
+   "clip": "c398.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿SUBIRÍAS",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DE NOCHE?",
+     "y": 640,
+     "size": 140,
+     "color": "orange",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "sí o no",
+     "y": 800,
+     "size": 70,
+     "color": "white",
+     "at": 2.6,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

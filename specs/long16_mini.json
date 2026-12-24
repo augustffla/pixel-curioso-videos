@@ -1,0 +1,67 @@
+{
+ "bg_tags": [
+  "noche",
+  "ciudad",
+  "atardecer"
+ ],
+ "A": {
+  "lines": [
+   [
+    "CÓDIGOS SECRETOS",
+    150,
+    "white"
+   ]
+  ],
+  "pills": [
+   [
+    "ANOTALOS",
+    "pink"
+   ]
+  ],
+  "bottom": [
+   "10 en GTA 6",
+   110,
+   "orange"
+  ]
+ },
+ "B": {
+  "lines": [
+   [
+    "085355",
+    240,
+    "teal"
+   ],
+   [
+    "= UN TANQUE",
+    140,
+    "white"
+   ]
+  ],
+  "pills": [],
+  "bottom": [
+   "¿de dónde sale?",
+   100,
+   "orange"
+  ]
+ },
+ "C": {
+  "lines": [
+   [
+    "¿DÓNDE ESTÁ",
+    190,
+    "pink"
+   ],
+   [
+    "LA CLAVE?",
+    200,
+    "white"
+   ]
+  ],
+  "pills": [],
+  "bottom": [
+   "10 secretos de GTA 6",
+   100,
+   "teal"
+  ]
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "slug": "pixel_curioso_derecha_en_rojo",
+ "bg_tags": [
+  "manejo",
+  "calle"
+ ],
+ "scenes": [
+  {
+   "say": "En la Florida de GTA 6, con el semáforo en rojo, podés doblar a la derecha.",
+   "noauto": true,
+   "clip": "c219.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "EN ROJO",
+     "y": 440,
+     "size": 200,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DOBLÁS",
+     "y": 630,
+     "size": 150,
+     "color": "white",
+     "at": 0.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en la Florida de GTA 6",
+     "y": 790,
+     "size": 64,
+     "color": "white",
+     "at": 0.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Frenás del todo, dejás pasar a la gente, y doblás. Salvo que un cartel lo prohíba.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "timeline",
+     "items": [
+      [
+       "1",
+       "Frenás"
+      ],
+      [
+       "2",
+       "Cedés"
+      ],
+      [
+       "3",
+       "Doblás"
+      ]
+     ],
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "En Uruguay, en Argentina y en España, no. Con rojo, te quedás quieto hasta el verde.",
+   "noauto": true,
+   "clip": "c213.mp4",
+   "els": [
+    {
+     "type": "flag",
+     "codes": [
+      "uy",
+      "ar",
+      "es"
+     ],
+     "at": 0.3,
+     "x": 540,
+     "y": 430,
+     "w": 220
+    },
+    {
+     "type": "text",
+     "t": "CON ROJO, NO",
+     "y": 680,
+     "size": 130,
+     "color": "teal",
+     "at": 1.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ESPERÁS EL VERDE",
+     "y": 850,
+     "size": 96,
+     "color": "orange",
+     "at": 3.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "¿Y en tu país, se puede? Decime de dónde sos.",
+   "noauto": true,
+   "clip": "c293.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿SE PUEDE?",
+     "y": 640,
+     "size": 130,
+     "color": "orange",
+     "at": 1.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}
