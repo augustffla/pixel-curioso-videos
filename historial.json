@@ -745,5 +745,29 @@
   "formato": "frase sin terminar / misterio",
   "fecha_publicacion": "2026-12-25 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-7383213445446743913"
+ },
+ {
+  "slug": "pixel_curioso_luces_de_dia",
+  "spec": "specs/luces_de_dia.json",
+  "gancho": "En la Florida de GTA 6, de día, podés manejar con las luces apagadas.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-26 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=4943983759564031414"
+ },
+ {
+  "slug": "pixel_curioso_carteles_consume",
+  "spec": "specs/carteles_consume.json",
+  "gancho": "Los carteles de Vice City esconden una palabra. Y es una orden.",
+  "formato": "frase sin terminar / secreto visual",
+  "fecha_publicacion": "2026-12-26 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=4180711544502567509"
+ },
+ {
+  "slug": "pixel_curioso_caja_23554",
+  "spec": "specs/caja_23554.json",
+  "gancho": "Anotá este número: dos, tres, cinco, cinco, cuatro. Abre una caja fuerte en GTA 6.",
+  "formato": "vos / código para anotar",
+  "fecha_publicacion": "2026-12-26 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=1258952340383418445"
  }
 ]

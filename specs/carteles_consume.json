@@ -1,0 +1,136 @@
+{
+ "slug": "pixel_curioso_carteles_consume",
+ "bg_tags": [
+  "noche",
+  "ciudad"
+ ],
+ "scenes": [
+  {
+   "say": "Los carteles de Vice City esconden una palabra. Y es una orden.",
+   "noauto": true,
+   "clip": "c354.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "UNA PALABRA",
+     "y": 440,
+     "size": 150,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ESCONDIDA",
+     "y": 620,
+     "size": 170,
+     "color": "orange",
+     "at": 0.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en los carteles de Vice City",
+     "y": 800,
+     "size": 62,
+     "color": "white",
+     "at": 2.2,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Son siete carteles de neón, cerca de una plaza. De noche, a cada uno le parpadea una sola letra.",
+   "noauto": true,
+   "clip": "c401.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "7 CARTELES",
+     "y": 450,
+     "size": 160,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DE NEÓN",
+     "y": 630,
+     "size": 130,
+     "color": "white",
+     "at": 0.8,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "una letra parpadea",
+     "y": 800,
+     "size": 70,
+     "color": "white",
+     "at": 3.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Si leés las siete letras seguidas, dicen: consumí.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "C·O·N·S·U·M·E",
+     "y": 520,
+     "size": 120,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "= CONSUMÍ",
+     "y": 720,
+     "size": 140,
+     "color": "teal",
+     "at": 1.6,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Rockstar no dijo nada. ¿La habías visto? Sí o no.",
+   "noauto": true,
+   "clip": "c350.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿LA HABÍAS",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "VISTO?",
+     "y": 640,
+     "size": 150,
+     "color": "orange",
+     "at": 1.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "sí o no",
+     "y": 800,
+     "size": 70,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

@@ -181,6 +181,7 @@ def norm(s):
     s = re.sub(r"(\d+),(\d+)", lambda m: m.group(1) + " coma " + m.group(2), s)
     s = re.sub(r"\b(\d)\1{3,}\b", lambda m: " ".join(num2words(int(c), lang="es") for c in m.group()), s)  # 22/12: "4444" = dígito a dígito
     s = re.sub(r"\b0\d+\b", lambda m: " ".join(num2words(int(c), lang="es") for c in m.group()), s)  # 19/12: códigos "092319" se leen dígito a dígito
+    s = re.sub(r"\b\d{5}\b", lambda m: m.group() if m.group().endswith("000") else " ".join(num2words(int(c), lang="es") for c in m.group()), s)  # 26/12: códigos de 5 cifras ("23554") dígito a dígito
     s = re.sub(r"\b\d{6}\b", lambda m: m.group() if m.group().endswith("000") else " ".join(num2words(int(c), lang="es") for c in m.group()), s)  # 24/12: códigos de 6 cifras ("955214") dígito a dígito
     s = re.sub(r"\d+", lambda m: num2words(int(m.group()), lang="es"), s)
     s = "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
