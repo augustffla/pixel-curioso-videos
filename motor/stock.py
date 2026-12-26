@@ -1,5 +1,6 @@
-"""Fotos y videos REALES de Pexels (gratis, uso libre) para mostrar lo que se nombra: "limones" → limones.
-Necesita PEXELS_API_KEY en el entorno y los dominios api.pexels.com, images.pexels.com, videos.pexels.com.
+"""Fotos y videos REALES (gratis, uso libre) para mostrar lo que se nombra: "limones" → limones.
+Proveedor: Pixabay con PIXABAY_API_KEY (dominios pixabay.com y cdn.pixabay.com), o Pexels con PEXELS_API_KEY
+(api.pexels.com, images.pexels.com, videos.pexels.com). Pexels pausó las claves nuevas en dic/2026: hoy va Pixabay.
 Sin clave o sin red: no rompe nada, simplemente no pone el recurso (y lo anota en stock.txt).
 
 En el spec (buscar SIEMPRE en inglés, 1–3 palabras concretas):
@@ -22,9 +23,24 @@ def _save(url, ext):
     if not os.path.exists(p): open(p, "wb").write(_get(url))
     return p
 
+PXB = "https://pixabay.com/api/"
+
+def _pxb(kind, q):
+    key = os.environ["PIXABAY_API_KEY"]
+    qs = {"key": key, "q": q, "safesearch": "true", "per_page": 12}
+    if kind == "photo": qs.update(image_type="photo", orientation="horizontal")
+    return json.loads(_get((PXB if kind == "photo" else PXB + "videos/") + "?" + urllib.parse.urlencode(qs))).get("hits", [])
+
 def photo(q, vertical=True, used=None):
+    if os.environ.get("PIXABAY_API_KEY"):
+        try:
+            hs = [h for h in _pxb("photo", q) if h["id"] not in (used or set())][:4]
+            if not hs: _log.append(f"sin resultados de foto para '{q}'"); return None
+            h = random.choice(hs); (used or set()).add(h["id"])
+            return _save(h.get("largeImageURL") or h["webformatURL"], ".jpg")
+        except Exception as ex: _log.append(f"foto '{q}': {ex}"); return None
     key = os.environ.get("PEXELS_API_KEY")
-    if not key: _log.append(f"sin PEXELS_API_KEY: foto '{q}' omitida"); return None
+    if not key: _log.append(f"sin PIXABAY_API_KEY ni PEXELS_API_KEY: foto '{q}' omitida"); return None
     try:
         d = json.loads(_get(f"{API}/search?" + urllib.parse.urlencode({"query": q, "per_page": 8, "orientation": "landscape"}), key))
         ph = [p for p in d.get("photos", []) if p["id"] not in (used or set())][:4]
@@ -34,8 +50,18 @@ def photo(q, vertical=True, used=None):
     except Exception as ex: _log.append(f"foto '{q}': {ex}"); return None
 
 def video(q, vertical=True, used=None):
+    if os.environ.get("PIXABAY_API_KEY"):
+        try:
+            hs = [h for h in _pxb("video", q) if h["id"] not in (used or set()) and h.get("duration", 0) >= 3]
+            if vertical: hs.sort(key=lambda h: h["videos"]["medium"]["height"] < h["videos"]["medium"]["width"])  # verticales primero
+            hs = hs[:4]
+            if not hs: _log.append(f"sin resultados de video para '{q}'"); return None
+            h = random.choice(hs); (used or set()).add(h["id"])
+            v = h["videos"]; f = v.get("large") if v.get("large", {}).get("url") else v["medium"]
+            return _save(f["url"], ".mp4")
+        except Exception as ex: _log.append(f"video '{q}': {ex}"); return None
     key = os.environ.get("PEXELS_API_KEY")
-    if not key: _log.append(f"sin PEXELS_API_KEY: video '{q}' omitido"); return None
+    if not key: _log.append(f"sin PIXABAY_API_KEY ni PEXELS_API_KEY: video '{q}' omitido"); return None
     try:
         d = json.loads(_get(f"{API}/videos/search?" + urllib.parse.urlencode(
             {"query": q, "per_page": 8, "orientation": "portrait" if vertical else "landscape"}), key))

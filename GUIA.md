@@ -147,8 +147,8 @@ Ganchos que fallaron en nuestro canal (no repetir): "¿Sabés esto de GTA 6?", "
 - Los largos de los lunes, miércoles y viernes priorizan el formato "secretos / cosas escondidas" (ranking o recopilación).
 - 25/12: primer manual en `virales/2026-12-25.md`. El modelo de Gemini para mirar videos es `gemini-3.5-flash-lite` (el 2.5 ya no está disponible para claves nuevas). Aprendizaje clave aplicado al motor: **el fondo cambia de clip cada 2 s dentro de cada escena** (2 clips extra del mismo tipo); para una escena que necesite un solo plano, poner "one_clip": true.
 
-## Recursos reales de Pexels (25/12) — "nombrás limones, aparecen limones"
-Módulo `motor/stock.py` (leer su docstring). Necesita `PEXELS_API_KEY` (Augusto la pega en las instrucciones de la tarea) y los dominios api.pexels.com, images.pexels.com, videos.pexels.com. Si falta la clave o la red, el video sale igual sin el recurso y queda anotado en `stock.txt`.
+## Recursos reales de Pixabay o Pexels (25/12) — "nombrás limones, aparecen limones"
+Módulo `motor/stock.py` (leer su docstring). Necesita `PIXABAY_API_KEY` (dominios pixabay.com y cdn.pixabay.com) o `PEXELS_API_KEY`; Augusto pega la clave en las instrucciones de la tarea. Pexels pausó las claves nuevas, así que va Pixabay. Si falta la clave o la red, el video sale igual sin el recurso y queda anotado en `stock.txt`.
 - Foto: `{"type": "photo", "q": "lemons", "cap": "Limones", "at": 1.2, "until": 3.0}` — la búsqueda va en inglés, 1 a 3 palabras concretas.
 - Video real como corte de fondo: `"stock_video": "flamingo"` en la escena (entra como el segundo corte de 2 s).
 - Usarlo SOLO para cosas del mundo real que el guion nombra (animales, comida, lugares reales, plata, objetos, Uruguay vs Florida). Nunca logos, marcas, personas famosas ni nada que parezca del juego.
