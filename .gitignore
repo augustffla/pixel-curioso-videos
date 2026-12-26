@@ -1,3 +1,11 @@
 out/
 __pycache__/
 __pycache__/
+# temporales de los Shorts animados (videos, mezclas, hojas de control y voz cruda)
+motor/animados/*/*.mp4
+motor/animados/*/*.jpg
+motor/animados/*/mix.wav
+motor/animados/*/voz/_t.wav
+motor/animados/*/voz/gemini_raw_*.wav
+motor/animados/*/voz/v_*
+motor/animados/*/voz/voz.txt
