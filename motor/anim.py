@@ -14,7 +14,7 @@ No dibujar logos ni personajes oficiales (marcas registradas / derechos)."""
 import math, os
 from PIL import Image, ImageDraw
 HERE = os.path.dirname(os.path.abspath(__file__))
-TYPES = {"people_vs", "money", "versus", "flagfill", "timeline"}
+TYPES = {"people_vs", "money", "versus", "flagfill", "timeline", "stamp"}
 
 def _c(x, a=0.0, b=1.0): return max(a, min(b, x))
 def _ease(x): x = _c(x); return 1 - (1 - x) ** 3
@@ -52,6 +52,7 @@ def draw(ov, e, t, W, H, F, C, text_fn):
     lt = t - e.get("at", 0)
     if lt < 0: return
     d = ImageDraw.Draw(ov); typ = e["type"]
+    if typ == "stamp": return _stamp(ov, e, lt, W, H, F, C)
     if typ == "people_vs":
         unit = e.get("unit", 10); suf = e.get("suf", "")
         cols = 4; s = 74; gx = 92
@@ -125,3 +126,18 @@ def draw(ov, e, t, W, H, F, C, text_fn):
             up = i % 2 == 0
             text_fn(d, yr, y - 150 if up else y + 150, 84, col, min(1, k), x=fx)
             text_fn(d, lab, y - 70 if up else y + 230, 50, (255, 255, 255), min(1, k), bold=True, x=fx)
+
+def _stamp(ov, e, lt, W, H, F, C):
+    """Sello REAL / FALSO que golpea girado, con sacudida."""
+    word = e.get("t", "REAL"); col = C["teal"] if word.upper().startswith("REAL") else C["pink"]
+    k = _c(lt / 0.22); sc = 1.9 - 0.9 * _ease(k)
+    if k <= 0: return
+    size = int(e.get("size", 200) * sc); f = F(size)
+    w = int(f.getlength(word) + size * .7); h = int(size * 1.45)
+    im = Image.new("RGBA", (w + 40, h + 40), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([20, 20, w + 20, h + 20], int(size * .18), outline=col + (255,), width=max(6, size // 12))
+    d.text(((w + 40) / 2, (h + 40) / 2 + 4), word, font=f, fill=col + (255,), anchor="mm")
+    im = im.rotate(e.get("rot", -10), expand=True, resample=Image.BICUBIC)
+    a = int(255 * min(1, k * 1.5)); im.putalpha(im.getchannel("A").point(lambda v: v * a // 255))
+    shake = int(18 * math.sin(lt * 60) * max(0, 1 - lt / 0.4)) if lt > 0.2 else 0
+    ov.alpha_composite(im, (int(e.get("x", W / 2) - im.size[0] / 2 + shake), int(e.get("y", H * .42) - im.size[1] / 2)))

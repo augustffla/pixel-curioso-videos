@@ -1,0 +1,249 @@
+{
+ "slug": "ejemplo_mitos_parte1",
+ "bg_tags": [
+  "deportivo",
+  "playa",
+  "skyline"
+ ],
+ "scenes": [
+  {
+   "say": "Tres mitos de GTA 6. Uno es falso.",
+   "clip": "c223.mp4",
+   "noauto": true,
+   "min": 2.6,
+   "els": [
+    {
+     "type": "text",
+     "t": "3 MITOS",
+     "y": 450,
+     "size": 190,
+     "color": "orange",
+     "at": 0.0
+    },
+    {
+     "type": "text",
+     "t": "DE GTA 6",
+     "y": 640,
+     "size": 140,
+     "at": 0.0
+    },
+    {
+     "type": "pop",
+     "t": "UNO ES FALSO",
+     "y": 820,
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "say": "Mito uno: en GTA 6 podés jugar al tenis.",
+   "bg_tags": [
+    "playa"
+   ],
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "MITO 1",
+     "y": 420,
+     "size": 110,
+     "color": "teal",
+     "at": 0.0
+    },
+    {
+     "type": "text",
+     "t": "SE PUEDE JUGAR",
+     "y": 580,
+     "size": 110,
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "t": "AL TENIS",
+     "y": 720,
+     "size": 140,
+     "color": "orange",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Falso. El tenis se cortó del juego. El minigolf, en cambio, sí quedó.",
+   "bg": "dark",
+   "els": [
+    {
+     "type": "stamp",
+     "t": "FALSO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "el tenis se cortó",
+     "y": 1050,
+     "size": 72,
+     "font": "bold",
+     "at": 1.0
+    },
+    {
+     "type": "text",
+     "t": "el minigolf sí quedó",
+     "y": 1160,
+     "size": 72,
+     "font": "bold",
+     "color": "teal",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "say": "Mito dos: el mapa de papel viene aparte.",
+   "bg_tags": [
+    "skyline"
+   ],
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "MITO 2",
+     "y": 420,
+     "size": 110,
+     "color": "teal",
+     "at": 0.0
+    },
+    {
+     "type": "text",
+     "t": "EL MAPA DE PAPEL",
+     "y": 580,
+     "size": 105,
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "t": "VIENE APARTE",
+     "y": 720,
+     "size": 130,
+     "color": "orange",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Real. Se vende por separado, a noventa y nueve centavos de dólar.",
+   "bg": "dark",
+   "els": [
+    {
+     "type": "stamp",
+     "t": "REAL",
+     "at": 0.1,
+     "rot": 8
+    },
+    {
+     "type": "text",
+     "t": "se vende aparte",
+     "y": 1050,
+     "size": 72,
+     "font": "bold",
+     "at": 1.0
+    },
+    {
+     "type": "text",
+     "t": "US$ 0,99",
+     "y": 1200,
+     "size": 130,
+     "color": "orange",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "say": "Mito tres: la caja de GTA 6 no trae disco.",
+   "bg_tags": [
+    "deportivo"
+   ],
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "MITO 3",
+     "y": 420,
+     "size": 110,
+     "color": "teal",
+     "at": 0.0
+    },
+    {
+     "type": "text",
+     "t": "LA CAJA",
+     "y": 580,
+     "size": 140,
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "t": "NO TRAE DISCO",
+     "y": 730,
+     "size": 120,
+     "color": "orange",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Real. Adentro viene un código para descargarlo. Y pide más de doscientos gigas.",
+   "bg": "dark",
+   "els": [
+    {
+     "type": "stamp",
+     "t": "REAL",
+     "at": 0.1,
+     "rot": -8
+    },
+    {
+     "type": "text",
+     "t": "trae un código",
+     "y": 1050,
+     "size": 72,
+     "font": "bold",
+     "at": 1.0
+    },
+    {
+     "type": "text",
+     "t": "+200 GB",
+     "y": 1200,
+     "size": 130,
+     "color": "orange",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "say": "¿Cuántos acertaste? Dejalo en los comentarios. Mañana, parte dos.",
+   "bg_tags": [
+    "noche"
+   ],
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTOS",
+     "y": 470,
+     "size": 140,
+     "at": 0.0
+    },
+    {
+     "type": "text",
+     "t": "ACERTASTE?",
+     "y": 640,
+     "size": 140,
+     "color": "teal",
+     "at": 0.0
+    },
+    {
+     "type": "pop",
+     "t": "MAÑANA: PARTE 2",
+     "y": 840,
+     "at": 1.8
+    }
+   ]
+  }
+ ]
+}
