@@ -777,5 +777,22 @@
   "formato": "animado",
   "fecha_publicacion": "2026-12-26 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-4770838895348989609"
+ },
+ {
+  "slug": "pixel_curioso_matricula_adelante",
+  "spec": "specs/matricula_adelante.json",
+  "gancho": "En la Florida de GTA 6, los autos no llevan matrícula adelante.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-27 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=8730628977726146441"
+ },
+ {
+  "slug": "pixel_curioso_lago_animado",
+  "spec": "motor/animados/lago/lago.py",
+  "gancho": "En GTA 6 podés vaciar un lago entero.",
+  "formato": "animado",
+  "secreto_n": 1,
+  "fecha_publicacion": "2026-12-27 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=1881274964167442820"
  }
 ]

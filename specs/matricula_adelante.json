@@ -1,0 +1,148 @@
+{
+ "slug": "pixel_curioso_matricula_adelante",
+ "bg_tags": [
+  "manejo",
+  "playa"
+ ],
+ "scenes": [
+  {
+   "say": "En la Florida de GTA 6, los autos no llevan matrícula adelante.",
+   "noauto": true,
+   "one_clip": true,
+   "clip": "c225.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "SIN MATRÍCULA",
+     "y": 440,
+     "size": 140,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ADELANTE",
+     "y": 620,
+     "size": 170,
+     "color": "white",
+     "at": 0.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en la Florida de GTA 6",
+     "y": 790,
+     "size": 62,
+     "color": "white",
+     "at": 0.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Llevan una sola, atrás. Adelante, nada.",
+   "noauto": true,
+   "clip": "c733.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "UNA SOLA",
+     "y": 450,
+     "size": 160,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ATRÁS",
+     "y": 630,
+     "size": 150,
+     "color": "orange",
+     "at": 0.8,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "matrícula · placa · patente",
+     "y": 800,
+     "size": 62,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Pero en Uruguay y en España son obligatorias dos: una adelante y otra atrás.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "flag",
+     "codes": [
+      "uy",
+      "es"
+     ],
+     "at": 0.3,
+     "x": 540,
+     "y": 470,
+     "w": 220
+    },
+    {
+     "type": "text",
+     "t": "DOS",
+     "y": 720,
+     "size": 190,
+     "color": "teal",
+     "at": 1.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ADELANTE Y ATRÁS",
+     "y": 900,
+     "size": 100,
+     "color": "orange",
+     "at": 2.6,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "¿Y en tu país, cuántas lleva el auto? Decime de dónde sos.",
+   "noauto": true,
+   "clip": "c294.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿UNA O DOS?",
+     "y": 640,
+     "size": 140,
+     "color": "orange",
+     "at": 1.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}
