@@ -160,8 +160,17 @@ def render_scene(args):
                           "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "18", "-preset", "veryfast",
                           "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
     rd = None
-    if scene.get("_bg") and scene.get("bg") != "dark":
-        rd = subprocess.Popen(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-i", scene["_bg"], "-vf", f"scale={W}:{H}:flags=bicubic,fps={FPS}",
+    src = scene.get("_bg")
+    if src and scene.get("bg") != "dark" and dur > 2.8 and scene.get("_alts") and not scene.get("one_clip"):
+        seg = 2.0; files = [src] + scene["_alts"]; ins = []; fc = ""
+        for j, f in enumerate(files):
+            ins += ["-i", f]; fc += f"[{j}:v]trim=0:{seg},setpts=PTS-STARTPTS,scale={W}:{H}:flags=bicubic,fps={FPS},setsar=1[v{j}];"
+        fc += "".join(f"[v{j}]" for j in range(len(files))) + f"concat=n={len(files)}:v=1:a=0[o]"
+        mixed = out.replace(".mp4", ".bgmix.mp4")
+        subprocess.run(["ffmpeg", "-v", "error", "-y"] + ins + ["-filter_complex", fc, "-map", "[o]", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", mixed], check=True)
+        src = mixed
+    if src and scene.get("bg") != "dark":
+        rd = subprocess.Popen(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-i", src, "-vf", f"scale={W}:{H}:flags=bicubic,fps={FPS}",
                                "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     for i in range(n):
         t = i / FPS; bg = vid_bg(rd.stdout.read(W * H * 3)) if rd else None
@@ -253,6 +262,10 @@ def assign_clips(spec):
             rnd.shuffle(cand); f = cand[0]["file"] if cand else None
         if not f: f = next((e["file"] for e in pool if e["file"] not in used), pool[i % len(pool)]["file"])
         used.add(f); sc["_bg"] = os.path.join(CLIPS, f)
+        # 25/12: los virales cambian de imagen cada ~2 s → 2 clips extra del mismo tipo para cortar dentro de la escena
+        tags = set(sc.get("bg_tags") or next((e["tags"] for e in idx if e["file"] == f), []))
+        alts = [e["file"] for e in idx if tags & set(e["tags"]) and e["file"] not in used]
+        rnd.shuffle(alts); sc["_alts"] = [os.path.join(CLIPS, a) for a in alts[:2]]; used.update(alts[:2])
 
 def main(spec_path, outdir):
     spec = json.load(open(spec_path)); outdir = os.path.abspath(outdir); os.makedirs(outdir, exist_ok=True)

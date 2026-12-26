@@ -37,14 +37,14 @@ Respondé en español, conciso, con estas secciones:
 
 def analizar(vid):
     body = {"contents": [{"parts": [{"file_data": {"file_uri": f"https://www.youtube.com/watch?v={vid}"}}, {"text": PROMPT}]}]}
-    req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+    req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
                                  data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": GK})
     r = json.load(urllib.request.urlopen(req, timeout=300))
     return r["candidates"][0]["content"]["parts"][0]["text"]
 
 def patrones(textos):
     body = {"contents": [{"parts": [{"text": "Estos son análisis de los Shorts de GTA 6 más vistos de la semana. Resumí en español, en 6 a 10 viñetas, los PATRONES que se repiten (ganchos, estructura, ritmo, duración, temas) y 5 ideas de Shorts para un canal de curiosidades de GTA 6 en español rioplatense que apliquen esos patrones sin copiar a nadie.\n\n" + "\n\n---\n\n".join(textos)}]}]}
-    req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+    req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
                                  data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": GK})
     return json.load(urllib.request.urlopen(req, timeout=300))["candidates"][0]["content"]["parts"][0]["text"]
 
