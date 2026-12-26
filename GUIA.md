@@ -135,3 +135,13 @@ Ganchos que fallaron en nuestro canal (no repetir): "¿Sabés esto de GTA 6?", "
 - Ritmo típico de un Short de 20–30 s: gancho sobre gameplay → 1 o 2 escenas animadas con el dato → gameplay con el giro → cierre con pregunta. Ejemplo completo: specs/ejemplo_anim.json.
 - En los largos, una animación cada 3–4 escenas (people_vs/versus/timeline encajan en los quiz).
 - Nada de logos oficiales ni personajes (Jason, Lucía) dibujados o pegados: marcas y arte con derechos.
+
+## Manual de virales (desde 25/12) — los lunes
+- Cada LUNES, antes de producir: `GEMINI_API_KEY=… YOUTUBE_API_KEY=… python3 motor/virales.py 7 8` (exportar las dos claves desde las últimas líneas de las instrucciones de la tarea). Busca los Shorts de GTA 6 más vistos de los últimos 7 días (español e inglés), Gemini mira los 8 primeros y escribe `virales/AAAA-MM-DD.md` con la fórmula de cada uno y los patrones de la semana. Hacer commit de ese archivo.
+- Toda la semana, leer el manual de virales más reciente antes de elegir ideas y ganchos. Tomar el MECANISMO (tipo de gancho, estructura, ritmo, duración, final) y aplicarlo con nuestro estilo (Orus rioplatense, animaciones, banderas). NUNCA copiar guion, título, imágenes ni la idea exacta de otro canal (YouTube no monetiza contenido reutilizado).
+- Si falla la API (cuota, clave o red), seguir con el último manual y avisarlo en el resumen.
+
+## Serie fija "Secretos de GTA 6" (desde 25/12)
+- Análisis 25/12 (28 días): 69,7 K vistas, 51 suscriptores, 44,9 % "se quedaron viendo", largos 0,8 % de clics. Lo que más rinde en Shorts Y en largos: secretos y cosas escondidas del juego (lago vaciable, nieve oculta, casa de Navidad, personajes escondidos, perro en moto de agua).
+- Al menos 1 Short por día es de la serie numerada "Secreto #N de GTA 6": el número va en el texto del primer cuadro y en el título ("Secreto #14: …"). Llevar la cuenta en historial.json (campo "secreto_n"). Esto crea serie y hace que la gente vuelva (hoy 97 % es público nuevo).
+- Los largos de los lunes, miércoles y viernes priorizan el formato "secretos / cosas escondidas" (ranking o recopilación).
