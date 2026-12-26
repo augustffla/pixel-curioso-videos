@@ -1,0 +1,124 @@
+{
+ "slug": "ejemplo_stock_cangrejo",
+ "bg_tags": [
+  "naturaleza",
+  "agua"
+ ],
+ "scenes": [
+  {
+   "say": "¿Real o falso? En un pantano de GTA 6 vive un cangrejo gigante.",
+   "noauto": true,
+   "stock_video": "swamp",
+   "min": 3.2,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 430,
+     "size": 120,
+     "color": "teal",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "t": "UN CANGREJO",
+     "y": 600,
+     "size": 140,
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "t": "GIGANTE",
+     "y": 760,
+     "size": 170,
+     "color": "orange",
+     "at": 0.2
+    },
+    {
+     "type": "photo",
+     "q": "crab",
+     "cap": "Cangrejo",
+     "at": 1.6,
+     "y": 1300
+    }
+   ]
+  },
+  {
+   "say": "Real. Hay una cabaña en medio del pantano. Adivinás la clave de una computadora, y cuando salís, se te tira encima.",
+   "bg": "dark",
+   "els": [
+    {
+     "type": "stamp",
+     "t": "REAL",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "cabaña en el pantano",
+     "y": 1050,
+     "size": 72,
+     "font": "bold",
+     "at": 1.0
+    },
+    {
+     "type": "text",
+     "t": "y se te tira encima",
+     "y": 1160,
+     "size": 72,
+     "font": "bold",
+     "color": "orange",
+     "at": 3.4
+    }
+   ]
+  },
+  {
+   "say": "Después se escapa. Y en la cabaña te deja plata escondida, y un arma que no está en ningún otro lado.",
+   "bg_tags": [
+    "naturaleza"
+   ],
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "PLATA",
+     "y": 480,
+     "size": 150,
+     "color": "orange",
+     "at": 1.6
+    },
+    {
+     "type": "text",
+     "t": "+ UN ARMA ÚNICA",
+     "y": 650,
+     "size": 110,
+     "at": 2.8
+    },
+    {
+     "type": "photo",
+     "q": "cash money",
+     "cap": "Plata escondida",
+     "at": 1.6,
+     "until": 2.8,
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "say": "¿Te animás a buscarlo? Comentá si ya lo encontraste.",
+   "noauto": true,
+   "bg_tags": [
+    "noche"
+   ],
+   "els": [
+    {
+     "type": "text",
+     "t": "¿TE ANIMÁS?",
+     "y": 520,
+     "size": 150,
+     "color": "teal",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
