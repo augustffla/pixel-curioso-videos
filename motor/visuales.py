@@ -73,7 +73,7 @@ def auto(scenes, durs_voice, W, H, vertical=True):
     cx, cy = (W // 2, int(H * 0.72)) if vertical else (int(W * 0.80), int(H * 0.40))
     prev = False; gta_done = False
     for sc, dv in zip(scenes, durs_voice):
-        if sc.get("noauto") or sc.get("bg") == "dark" or any(e["type"] in ("flag", "card") for e in sc["els"]): prev = True; continue
+        if sc.get("noauto") or sc.get("bg") == "dark" or any(e["type"] in ("flag", "card", "photo") for e in sc["els"]): prev = True; continue
         say = sc["say"]; low = say.lower(); n = max(1, len(say))
         flags = []
         for k, c in FLAGS:
@@ -85,3 +85,17 @@ def auto(scenes, durs_voice, W, H, vertical=True):
             sc["els"].append({"type": "flag", "codes": [c for _, c in flags[:2]], "at": round(t, 2), "until": round(min(t + 2.6, dv + 0.6), 2), "x": cx, "y": cy})
             prev = True; continue
         prev = False
+
+def draw_photo(ov, path, cap, cx, cy, w, k, font_fn, colors):
+    key = ("p", path, w)
+    if key not in _cache:
+        im = Image.open(path).convert("RGB"); h = int(w * 3 / 4)
+        r = max(w / im.size[0], h / im.size[1]); im = im.resize((int(im.size[0] * r) + 1, int(im.size[1] * r) + 1), Image.LANCZOS)
+        l, t = (im.size[0] - w) // 2, (im.size[1] - h) // 2
+        _cache[key] = _round(im.crop((l, t, l + w, t + h)), int(w * .05))
+    r = _place(ov, _cache[key], cx, cy, k)
+    if r and cap and k > 0.5:
+        x, y, ww, hh = r; f = font_fn(int(w * 0.075)); tw = f.getlength(cap) + 50
+        d = ImageDraw.Draw(ov); yy = y + hh + int(w * 0.02)
+        d.rounded_rectangle([cx - tw / 2, yy, cx + tw / 2, yy + int(w * 0.11)], int(w * .05), fill=colors["pink"] + (255,))
+        d.text((cx, yy + int(w * 0.055)), cap, font=f, fill=(255, 255, 255, 255), anchor="mm")

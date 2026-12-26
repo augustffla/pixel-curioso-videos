@@ -87,11 +87,12 @@ def draw_el(d, e, t):
     import anim
     if e["type"] in anim.TYPES:
         anim.draw(d._image, e, t, W, H, F, C, lambda dd, s, y, size, fill, tt, bold=False, x=None: text(dd, s, y, size, fill, tt, bold=bold, x=x)); return
-    if e["type"] in ("flag", "card"):
+    if e["type"] in ("flag", "card", "photo"):
         import visuales
         if t < e.get("at", 0): return
         k = back(clamp((t - e["at"]) / 0.35)) * clamp((e.get("until", 1e9) - t) / 0.25)
         if e["type"] == "flag": visuales.draw_flag(d._image, e["codes"], e["x"], e["y"], e.get("w", 300), k, F)
+        elif e["type"] == "photo": visuales.draw_photo(d._image, e["_file"], e.get("cap", ""), e.get("x", W // 2), e.get("y", 1280), e.get("w", 640), k, F, C)
         else: visuales.draw_card(d._image, e["tag"], e.get("cap", ""), e["x"], e["y"], e.get("w", 560), k, F, C)
         return
     lt = lambda dur=0.35: clamp((t - e.get("at", 0)) / dur)
@@ -272,7 +273,7 @@ def main(spec_path, outdir):
     lines = [s["say"] for s in spec["scenes"]]
     assign_clips(spec)
     durs_v = tts(lines, outdir)
-    import visuales; visuales.auto(spec["scenes"], durs_v, W, H, vertical=True)
+    import visuales; import stock; stock.prepare(spec["scenes"], W, H, vertical=True, outdir=outdir); visuales.auto(spec["scenes"], durs_v, W, H, vertical=True)
     for s_, dv in zip(spec["scenes"], durs_v):
         if s_.get("cd"):  # cuenta regresiva 3-2-1 después de la voz (igual que engine_wide)
             for k, n_ in enumerate("321"):
