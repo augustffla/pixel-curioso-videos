@@ -767,7 +767,15 @@
   "spec": "specs/caja_23554.json",
   "gancho": "Anotá este número: dos, tres, cinco, cinco, cuatro. Abre una caja fuerte en GTA 6.",
   "formato": "vos / código para anotar",
-  "fecha_publicacion": "2026-12-26 20:00",
+  "fecha_publicacion": "2026-12-27 12:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=1258952340383418445"
+ },
+ {
+  "slug": "pixel_curioso_faro_animado",
+  "spec": "motor/animados/faro/faro.py",
+  "gancho": "No subas a este faro de GTA 6 de noche.",
+  "formato": "animado",
+  "fecha_publicacion": "2026-12-26 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-4770838895348989609"
  }
 ]

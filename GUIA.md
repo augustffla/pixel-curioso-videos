@@ -9,6 +9,7 @@ así que los controles de calidad de esta guía son obligatorios.
   NUNCA publicar en otra marca (Somos.rein = 7321384 y August = 8415042 son de otros proyectos).
 - Repositorio: augustffla/pixel-curioso-videos. Rama `main` = motor, specs, historial. Rama `media` = archivos temporales para Metricool.
 - Calendario (desde 07/12): **video largo solo lunes, miércoles y viernes a las 17:00**; esos días, 2 Shorts (12:00 y 20:00). **Martes, jueves, sábado y domingo: 3 Shorts** (12:00, 17:00 y 20:00), sin largo. Siempre se programa el día siguiente. Los Shorts no repiten el tema del largo.
+- **PRUEBA desde 26/12 (pedido de Augusto): 1 Short 100 % ANIMADO por día, siempre a las 20:00** (YouTube + TikTok). Ocupa el lugar del Short de las 20:00; los otros horarios siguen con gameplay. Ver la sección "Short 100 % animado" al final. **El 27/12 a las 12:00 YA está programado** (código 23554, movido del 26/12): ese día faltan solo el de las 17:00 y el animado de las 20:00.
 - Drive de entregas a Augusto: carpeta "Pixel Curioso - videos" id `1im_GOsirYlgx4itv1HG_9IIx2_a9mLl9`.
 - `aprendizajes.md`: lo que se aprendió de las estadísticas. Leerlo al empezar y actualizarlo al terminar. Cada día tiene que salir mejor que el anterior.
 
@@ -153,3 +154,23 @@ Módulo `motor/stock.py` (leer su docstring). Necesita `PIXABAY_API_KEY` (domini
 - Video real como corte de fondo: `"stock_video": "flamingo"` en la escena (entra como el segundo corte de 2 s).
 - Usarlo SOLO para cosas del mundo real que el guion nombra (animales, comida, lugares reales, plata, objetos, Uruguay vs Florida). Nunca logos, marcas, personas famosas ni nada que parezca del juego.
 - 1 recurso por escena como máximo y en 2–3 escenas por Short, no en todas. Lo del juego se sigue mostrando con los clips de gameplay.
+
+## Short 100 % animado (prueba desde 26/12) — uno por día, 20:00
+Pedido de Augusto: subir un video dibujado y animado de cero por día y ver cómo funciona. Referencia de calidad: `motor/animados/faro/` (faro.py + audio.py; el video salió el 26/12).
+**Kit** (`pip install --break-system-packages cairocffi`):
+- `motor/animados/kit.py`: cámara (camkeys), cielo, rayos, lluvia, fantasma, visitante, brillos, títulos (put), subtítulos palabra por palabra (Captions), acabado y render (run).
+- `motor/animados/sonido.py`: música + efectos (trueno, whoosh, golpe, caída, splash, fantasma, campana…) + mezcla con la voz.
+- `motor/animados/voz.py`: Orus + tiempos por palabra. `motor/animados/plantilla.py`: esqueleto que ya funciona; copiarlo a `motor/animados/<slug>/<slug>.py`.
+**Pasos**
+1. Elegir UNA historia del juego, visual y con final (misterio, criatura, lugar escondido, algo absurdo), con datos ya verificados o verificados ese día. Se puede volver a contar un tema viejo que rindió bien, si pasaron más de 7 días. No repetir historia animada.
+2. Guion de 5–6 líneas, 20–28 s: gancho (con "GTA 6") → 3–4 hechos que se puedan VER → pregunta. Guardar `guion.json` y correr voz.py. Controlar dice/oye.
+3. Dibujar la historia: escenario, personajes y objetos propios de ese tema (no reciclar el faro ni los fantasmas si no van). Reglas de animación:
+   - Cuadro 0 con el gancho en pantalla (4 palabras o menos, tamaño 150+) y algo llamativo pasando.
+   - En cada frase se VE lo que se dice, justo en esa palabra (usar los tiempos de words.json). Algo cambia cada 2 s o menos.
+   - Al menos una toma continua donde la cámara sigue la acción (caer, zambullirse, volar) y un remate gracioso o inquietante al final.
+   - Fondo con 3+ capas, luz con una fuente clara, paleta corta. Personajes con cara, gesto y brazos; nada de rectángulos sueltos ni íconos.
+   - Sin gameplay, fotos, emojis, logos ni personajes oficiales del juego: todo diseño propio.
+4. **Control obligatorio**: `still` con 10 momentos (incluir 0 y cada acción clave) y MIRAR la hoja: nada tapado por el texto, cortado, quemado de luz ni irreconocible. Corregir y volver a mirar antes de renderizar. Después `video`, y revisar unos cuadros del resultado.
+5. Programar a las 20:00 igual que los demás Shorts, con #animacion en el texto. En historial.json: `"formato": "animado"`.
+6. Si no pasa el control después de 3 rondas, NO publicarlo: poner un Short normal a las 20:00 y decirlo en el resumen.
+**Medir:** cada día comparar en aprendizajes.md los animados contra los otros Shorts (vistas, likes, comentarios, duración media ÷ largo; YouTube y TikTok por separado). El **2/1/2027** poner en el resumen un balance de los primeros 7 con recomendación: seguir, bajar a 2–3 por semana o cortar.
