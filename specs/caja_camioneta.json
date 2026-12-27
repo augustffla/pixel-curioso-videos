@@ -1,0 +1,183 @@
+{
+ "slug": "pixel_curioso_caja_camioneta",
+ "bg_tags": [
+  "manejo",
+  "playa",
+  "autopista"
+ ],
+ "scenes": [
+  {
+   "say": "En la Florida de GTA 6, podés viajar en la caja de una camioneta.",
+   "noauto": true,
+   "one_clip": true,
+   "clip": "c225.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "EN LA CAJA",
+     "y": 440,
+     "size": 150,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¡ES LEGAL!",
+     "y": 620,
+     "size": 160,
+     "color": "white",
+     "at": 0.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en la Florida de GTA 6",
+     "y": 790,
+     "size": 62,
+     "color": "white",
+     "at": 0.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Si sos mayor de edad, vas atrás, al aire libre, y nadie te multa.",
+   "noauto": true,
+   "one_clip": true,
+   "clip": "c802.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "MAYORES",
+     "y": 450,
+     "size": 150,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "AL AIRE LIBRE",
+     "y": 630,
+     "size": 120,
+     "color": "orange",
+     "at": 0.9,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "sin multa",
+     "y": 790,
+     "size": 70,
+     "color": "white",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Los menores de dieciocho, no: en la autopista está prohibido.",
+   "noauto": true,
+   "clip": "c861.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "MENORES",
+     "y": 450,
+     "size": 150,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "PROHIBIDO",
+     "y": 630,
+     "size": 150,
+     "color": "white",
+     "at": 0.8,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en la autopista",
+     "y": 790,
+     "size": 66,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Pero en Uruguay está prohibido para todos: nadie puede viajar en la caja.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "flag",
+     "codes": [
+      "uy"
+     ],
+     "at": 0.3,
+     "x": 540,
+     "y": 470,
+     "w": 240
+    },
+    {
+     "type": "text",
+     "t": "PROHIBIDO",
+     "y": 720,
+     "size": 150,
+     "color": "orange",
+     "at": 1.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "PARA TODOS",
+     "y": 880,
+     "size": 110,
+     "color": "teal",
+     "at": 2.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Ojo: es peligroso. ¿Y en tu país, se puede? Decime de dónde sos.",
+   "noauto": true,
+   "clip": "c230.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿SE PUEDE?",
+     "y": 640,
+     "size": 150,
+     "color": "orange",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

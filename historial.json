@@ -794,5 +794,30 @@
   "secreto_n": 1,
   "fecha_publicacion": "2026-12-27 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=1881274964167442820"
+ },
+ {
+  "slug": "pixel_curioso_caja_camioneta",
+  "spec": "specs/caja_camioneta.json",
+  "gancho": "En la Florida de GTA 6, podés viajar en la caja de una camioneta.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-28 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-5919590191225290389"
+ },
+ {
+  "slug": "pixel_curioso_8_secretos_messi",
+  "spec": "specs/long17.json",
+  "gancho": "Ocho secretos de GTA 6 que casi nadie encontró. En el número dos aparece Messi. Y el número uno es un videojuego entero, escondido adentro de GTA 6.",
+  "formato": "video largo ranking (secretos, ¿cuántos conocías?)",
+  "fecha_publicacion": "2026-12-28 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=4327141002862478237"
+ },
+ {
+  "slug": "pixel_curioso_ovni_animado",
+  "spec": "motor/animados/ovni/ovni.py",
+  "gancho": "En GTA 6, un ovni te puede secuestrar.",
+  "formato": "animado",
+  "secreto_n": 2,
+  "fecha_publicacion": "2026-12-28 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=7985667555677979145"
  }
 ]

@@ -1,0 +1,72 @@
+{
+ "bg_tags": [
+  "noche",
+  "playa",
+  "atardecer"
+ ],
+ "A": {
+  "lines": [
+   [
+    "UN JUEGO",
+    200,
+    "white"
+   ],
+   [
+    "ADENTRO DEL JUEGO",
+    130,
+    "orange"
+   ]
+  ],
+  "pills": [],
+  "bottom": [
+   "el secreto #1",
+   100,
+   "teal"
+  ]
+ },
+ "B": {
+  "lines": [
+   [
+    "¿MESSI?",
+    260,
+    "teal"
+   ],
+   [
+    "escondido en GTA 6",
+    110,
+    "white"
+   ]
+  ],
+  "pills": [],
+  "bottom": [
+   "mirá dónde",
+   100,
+   "orange"
+  ]
+ },
+ "C": {
+  "lines": [
+   [
+    "NADIE",
+    230,
+    "pink"
+   ],
+   [
+    "LOS ENCONTRÓ",
+    160,
+    "white"
+   ]
+  ],
+  "pills": [
+   [
+    "8",
+    "orange"
+   ]
+  ],
+  "bottom": [
+   "¿cuántos conocés?",
+   100,
+   "teal"
+  ]
+ }
+}
