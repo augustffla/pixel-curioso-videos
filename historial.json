@@ -819,5 +819,30 @@
   "secreto_n": 2,
   "fecha_publicacion": "2026-12-28 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=7985667555677979145"
+ },
+ {
+  "slug": "pixel_curioso_velocidad_minima",
+  "spec": "specs/velocidad_minima.json",
+  "gancho": "En la Florida de GTA 6, en la autopista te multan por ir despacio.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-29 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=8924443061340096659"
+ },
+ {
+  "slug": "pixel_curioso_ruinas_mar",
+  "spec": "specs/ruinas_mar.json",
+  "gancho": "GTA 6 tiene unas ruinas bajo el mar. Pero no podés entrar.",
+  "formato": "frase sin terminar / secreto visual",
+  "fecha_publicacion": "2026-12-29 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=7755648673388971808"
+ },
+ {
+  "slug": "pixel_curioso_cangrejo_animado",
+  "spec": "motor/animados/cangrejo/cangrejo.py",
+  "gancho": "En GTA 6 vive un cangrejo gigante.",
+  "formato": "animado",
+  "secreto_n": 3,
+  "fecha_publicacion": "2026-12-29 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-7167227296178094058"
  }
 ]
