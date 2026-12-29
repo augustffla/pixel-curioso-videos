@@ -844,5 +844,31 @@
   "secreto_n": 3,
   "fecha_publicacion": "2026-12-29 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-7167227296178094058"
+ },
+ {
+  "slug": "pixel_curioso_nene_adelante",
+  "spec": "specs/nene_adelante.json",
+  "gancho": "En la Florida de GTA 6, un nene puede ir en el asiento de adelante.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-30 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=7737895338749152532"
+ },
+ {
+  "slug": "pixel_curioso_9_famosos_volver_al_futuro",
+  "spec": "specs/long18.json",
+  "gancho": "Nueve películas y juegos famosos escondidos en GTA 6. Uno es la casa de Barbie. Y el número uno es el auto más famoso del cine. Pero no es el que pensás.",
+  "formato": "video largo ranking (¿de qué es?, películas y juegos famosos)",
+  "titulo": "Encontré la casa de Barbie y el auto de Volver al Futuro en GTA 6",
+  "fecha_publicacion": "2026-12-30 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-8612023810326180718"
+ },
+ {
+  "slug": "pixel_curioso_perro_animado",
+  "spec": "motor/animados/perro/perro.py",
+  "gancho": "En GTA 6, un perro te puede rescatar del mar.",
+  "formato": "animado",
+  "secreto_n": 4,
+  "fecha_publicacion": "2026-12-30 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-3330938240748994095"
  }
 ]

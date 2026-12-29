@@ -1,0 +1,187 @@
+{
+ "slug": "pixel_curioso_nene_adelante",
+ "bg_tags": [
+  "manejo",
+  "playa"
+ ],
+ "scenes": [
+  {
+   "say": "En la Florida de GTA 6, un nene puede ir en el asiento de adelante.",
+   "noauto": true,
+   "one_clip": true,
+   "clip": "c224.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "UN NENE",
+     "y": 440,
+     "size": 170,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ADELANTE",
+     "y": 620,
+     "size": 160,
+     "color": "orange",
+     "at": 0.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "es legal en la Florida de GTA 6",
+     "y": 790,
+     "size": 60,
+     "color": "white",
+     "at": 0.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "La ley pide sillita hasta los cinco años. Pero dónde se sienta, no lo dice.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "LA LEY EN FLORIDA",
+     "a": {
+      "label": "Sillita",
+      "val": "5",
+      "sub": "años"
+     },
+     "b": {
+      "label": "¿Atrás?",
+      "val": "NO",
+      "sub": "dice nada"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Pero hasta los doce años, en Uruguay y en Chile, van atrás. Y en Argentina, hasta los diez.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "ATRÁS HASTA LOS...",
+     "y": 380,
+     "size": 70,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "bar",
+     "label": "Uruguay",
+     "val": 12,
+     "max": 14,
+     "y": 520,
+     "color": "teal",
+     "at": 0.6,
+     "suffix": " años",
+     "dec": 0,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 12,
+     "max": 14,
+     "y": 720,
+     "color": "teal",
+     "at": 1.4,
+     "suffix": " años",
+     "dec": 0,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Argentina",
+     "val": 10,
+     "max": 14,
+     "y": 920,
+     "color": "orange",
+     "at": 3.0,
+     "suffix": " años",
+     "dec": 0,
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "say": "Y en España, si medís menos de un metro treinta y cinco, vas atrás.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "flag",
+     "codes": [
+      "es"
+     ],
+     "at": 0.3,
+     "x": 540,
+     "y": 470,
+     "w": 240
+    },
+    {
+     "type": "text",
+     "t": "1,35 m",
+     "y": 720,
+     "size": 170,
+     "color": "orange",
+     "at": 1.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "o menos: atrás",
+     "y": 880,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "¿Y vos, a qué edad pasaste adelante? Decime de dónde sos.",
+   "noauto": true,
+   "clip": "c861.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y VOS?",
+     "y": 470,
+     "size": 150,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿A QUÉ EDAD?",
+     "y": 640,
+     "size": 140,
+     "color": "orange",
+     "at": 0.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

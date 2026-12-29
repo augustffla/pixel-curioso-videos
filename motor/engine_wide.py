@@ -198,6 +198,7 @@ def norm(s):
     for t in toks:
         t = fix.get(t, t)
         if out and out[-1] == "gta" and t in ("vi", "v"): t = "seis" if t == "vi" else "cinco"
+        if out and len(t) == 1 and t not in "aeiouy" and re.fullmatch(r"[^aeiouy ]+", out[-1]): out[-1] += t; continue  # 29/12: letras sueltas ("F L X") = "flx"
         out.append(t)
     return " ".join(out).split()
 
