@@ -870,5 +870,32 @@
   "secreto_n": 4,
   "fecha_publicacion": "2026-12-30 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-3330938240748994095"
+ },
+ {
+  "slug": "pixel_curioso_fuegos_hoy",
+  "spec": "specs/fuegos_hoy.json",
+  "gancho": "Hoy, en la Florida de GTA 6, tirar fuegos artificiales es legal.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-31 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=6789175869502541476",
+  "secreto_n": null
+ },
+ {
+  "slug": "pixel_curioso_nieve_miami",
+  "spec": "specs/nieve_miami.json",
+  "gancho": "En Miami nevó una sola vez desde que hay registros.",
+  "formato": "frase sin terminar / secreto visual",
+  "fecha_publicacion": "2026-12-31 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=6356338451486755943",
+  "secreto_n": null
+ },
+ {
+  "slug": "pixel_curioso_pulpo_animado",
+  "spec": "motor/animados/pulpo/pulpo.py",
+  "gancho": "En GTA 6 hay un pulpo gigante bajo el mar.",
+  "formato": "animado",
+  "fecha_publicacion": "2026-12-31 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-9068733246333564856",
+  "secreto_n": 5
  }
 ]

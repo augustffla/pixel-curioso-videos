@@ -1,0 +1,201 @@
+{
+ "slug": "pixel_curioso_fuegos_hoy",
+ "bg_tags": [
+  "noche",
+  "skyline"
+ ],
+ "scenes": [
+  {
+   "say": "Hoy, en la Florida de GTA 6, tirar fuegos artificiales es legal.",
+   "noauto": true,
+   "clip": "c354.mp4",
+   "stock_video": "fireworks",
+   "els": [
+    {
+     "type": "text",
+     "t": "HOY",
+     "y": 430,
+     "size": 200,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ES LEGAL",
+     "y": 620,
+     "size": 150,
+     "color": "white",
+     "at": 0.15,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "tirar fuegos artificiales en la Florida de GTA 6",
+     "y": 790,
+     "size": 54,
+     "color": "white",
+     "at": 0.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Pero solo tres días al año: hoy, mañana, y el cuatro de julio. El resto del año, no.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "SOLO 3 DÍAS",
+     "y": 380,
+     "size": 100,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "31 DIC",
+     "y": 560,
+     "size": 120,
+     "color": "white",
+     "at": 0.9,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "1 ENE",
+     "y": 720,
+     "size": 120,
+     "color": "white",
+     "at": 1.5,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "4 JUL",
+     "y": 880,
+     "size": 120,
+     "color": "white",
+     "at": 2.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el resto: NO",
+     "y": 1060,
+     "size": 80,
+     "color": "orange",
+     "at": 3.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "En Uruguay, desde dos mil veintitrés, no se puede vender la pirotecnia que hace mucho ruido.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "flag",
+     "codes": [
+      "uy"
+     ],
+     "at": 0.2,
+     "x": 540,
+     "y": 470,
+     "w": 240
+    },
+    {
+     "type": "text",
+     "t": "ESTRUENDO",
+     "y": 720,
+     "size": 130,
+     "color": "orange",
+     "at": 1.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "prohibido venderla",
+     "y": 880,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Y en Chile, comprarlos y usarlos está prohibido desde el año dos mil.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "flag",
+     "codes": [
+      "cl"
+     ],
+     "at": 0.2,
+     "x": 540,
+     "y": 470,
+     "w": 240
+    },
+    {
+     "type": "text",
+     "t": "PROHIBIDOS",
+     "y": 720,
+     "size": 130,
+     "color": "orange",
+     "at": 0.9,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "desde el 2000",
+     "y": 880,
+     "size": 70,
+     "color": "white",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "¿Y en tu país, esta noche se pueden tirar? Decime de dónde sos.",
+   "noauto": true,
+   "one_clip": true,
+   "clip": "c401.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿ESTA NOCHE SÍ?",
+     "y": 640,
+     "size": 120,
+     "color": "orange",
+     "at": 0.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

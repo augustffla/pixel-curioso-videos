@@ -1,0 +1,161 @@
+{
+ "slug": "pixel_curioso_nieve_miami",
+ "bg_tags": [
+  "playa",
+  "skyline"
+ ],
+ "scenes": [
+  {
+   "say": "En Miami nevó una sola vez desde que hay registros.",
+   "noauto": true,
+   "one_clip": true,
+   "clip": "c230.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "NEVÓ",
+     "y": 440,
+     "size": 200,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN MIAMI",
+     "y": 630,
+     "size": 150,
+     "color": "white",
+     "at": 0.15,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "UNA SOLA VEZ",
+     "y": 800,
+     "size": 100,
+     "color": "orange",
+     "at": 0.35,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Fue el diecinueve de enero de mil novecientos setenta y siete. Unos copos, que llegaron hasta la playa.",
+   "noauto": true,
+   "bg_tags": [
+    "playa"
+   ],
+   "els": [
+    {
+     "type": "text",
+     "t": "19 / 01 / 1977",
+     "y": 420,
+     "size": 110,
+     "color": "white",
+     "at": 0.2,
+     "font": "black"
+    },
+    {
+     "type": "photo",
+     "q": "snowflakes",
+     "cap": "Copos de nieve",
+     "at": 2.6,
+     "until": 5.6
+    }
+   ]
+  },
+  {
+   "say": "Y GTA 6, que se inspira en esa ciudad, también tiene nieve. Pero escondida.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "NIEVE",
+     "a": {
+      "label": "Miami real",
+      "val": "1977",
+      "sub": "una vez"
+     },
+     "b": {
+      "label": "GTA 6",
+      "val": "?",
+      "sub": "escondida"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Está en los archivos del juego, apagada. Un jugador la prendió con un mod, y las ruedas dejan marcas en la nieve.",
+   "noauto": true,
+   "one_clip": true,
+   "clip": "c351.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "EN LOS ARCHIVOS",
+     "y": 430,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "APAGADA",
+     "y": 600,
+     "size": 140,
+     "color": "teal",
+     "at": 1.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "un jugador la prendió",
+     "y": 780,
+     "size": 66,
+     "color": "orange",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Rockstar no dijo nada. ¿Vos qué decís: algún día va a nevar en GTA 6?",
+   "noauto": true,
+   "one_clip": true,
+   "clip": "c861.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿VA A NEVAR",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN GTA 6?",
+     "y": 640,
+     "size": 140,
+     "color": "orange",
+     "at": 0.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime sí o no",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}
