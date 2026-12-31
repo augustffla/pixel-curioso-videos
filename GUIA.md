@@ -17,6 +17,14 @@ Augusto dejó de pagar Metricool. No usar Metricool para publicar.
 ### Ya programados el 31/12 (no volver a programarlos)
 Recuperación de videos que Metricool no publicó: Shorts extra a las 15:00 del 1, 3, 4, 5, 6 y 7/1 (YouTube + TikTok) y el largo del 30/12 el sábado 2/1 a las 15:00 (solo YouTube). Son adicionales al calendario normal.
 
+### COLA DE PUBLICACIÓN (desde el 31/12: esto reemplaza los pasos de programar)
+La tarea diaria NO publica ni programa nada, en ninguna app. La tarea "Pixel Curioso publicar" (19:12) toma la cola y programa en YouTube y TikTok.
+La tarea diaria, en lugar de programar:
+1. Sube video y miniatura a la rama `media` (URL https://raw.githubusercontent.com/augustffla/pixel-curioso-videos/media/<archivo>) con nombres únicos con fecha. Al hacer force-push conservar los archivos de todo lo que todavía no se publicó. Comprobar que cada URL responde.
+2. Escribe `cola/AAAA-MM-DD.json` (fecha de publicación) en `main` y hace push: lista de {id (único, ej. "2027-01-02-12-slug"), tipo "short"|"largo", fecha_hora "AAAA-MM-DDTHH:MM" (Montevideo), youtube_title, descripcion, tiktok_title, video_url, thumbnail_url (solo largos), tags, redes ["youtube","tiktok"] (largos: solo ["youtube"])}.
+3. En el resumen lista lo dejado en cola.
+Los videos del 1/1 ya están hechos (se manejan desde el chat): no rehacerlos.
+
 ## Datos fijos
 - Metricool: marca **Pixel Curioso**, blogId **8415052** (YouTube UCb2n6lPk3HKN2nSppzsIuqQ + TikTok). Zona horaria America/Montevideo.
   NUNCA publicar en otra marca (Somos.rein = 7321384 y August = 8415042 son de otros proyectos).
