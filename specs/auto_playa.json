@@ -1,0 +1,184 @@
+{
+ "slug": "pixel_curioso_auto_playa",
+ "bg_tags": [
+  "playa",
+  "deportivo"
+ ],
+ "scenes": [
+  {
+   "say": "En la Florida de GTA 6, podés manejar por la playa.",
+   "noauto": true,
+   "one_clip": true,
+   "clip": "c225.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "EN AUTO",
+     "y": 430,
+     "size": 150,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "POR LA PLAYA",
+     "y": 610,
+     "size": 140,
+     "color": "orange",
+     "at": 0.15,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "y en la Florida de GTA 6 es legal",
+     "y": 780,
+     "size": 56,
+     "color": "white",
+     "at": 0.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "En Daytona Beach se puede, de día, y a no más de dieciséis kilómetros por hora.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "DAYTONA BEACH",
+     "y": 400,
+     "size": 100,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DE DÍA",
+     "y": 600,
+     "size": 130,
+     "color": "white",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "16 km/h",
+     "y": 800,
+     "size": 150,
+     "color": "orange",
+     "at": 2.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "como máximo",
+     "y": 950,
+     "size": 66,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Es una costumbre de más de cien años: ahí corrían carreras de autos en la arena.",
+   "noauto": true,
+   "one_clip": true,
+   "clip": "c230.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "DESDE 1902",
+     "y": 440,
+     "size": 140,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "carreras en la arena",
+     "y": 620,
+     "size": 70,
+     "color": "white",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Pero en Uruguay y en España, entrar con el auto a la arena está prohibido. En Uruguay, te multan y te pueden llevar el auto.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "flag",
+     "codes": [
+      "uy",
+      "es"
+     ],
+     "at": 0.3,
+     "x": 540,
+     "y": 470,
+     "w": 220
+    },
+    {
+     "type": "text",
+     "t": "PROHIBIDO",
+     "y": 720,
+     "size": 140,
+     "color": "orange",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "multa + te llevan el auto",
+     "y": 900,
+     "size": 64,
+     "color": "white",
+     "at": 4.0,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "¿Y en tu país se puede entrar a la playa con el auto? Decime de dónde sos.",
+   "noauto": true,
+   "one_clip": true,
+   "clip": "c223.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿SE PUEDE?",
+     "y": 640,
+     "size": 140,
+     "color": "orange",
+     "at": 0.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

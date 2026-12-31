@@ -1,0 +1,67 @@
+{
+ "bg_tags": [
+  "noche",
+  "ciudad",
+  "playa"
+ ],
+ "A": {
+  "lines": [
+   [
+    "MÁS VIDA",
+    230,
+    "orange"
+   ],
+   [
+    "PARA SIEMPRE",
+    150,
+    "white"
+   ]
+  ],
+  "pills": [],
+  "bottom": [
+   "7 secretos de GTA 6",
+   96,
+   "teal"
+  ]
+ },
+ "B": {
+  "lines": [
+   [
+    "¿EL DIABLO?",
+    220,
+    "pink"
+   ],
+   [
+    "te da más vida",
+    120,
+    "white"
+   ]
+  ],
+  "pills": [],
+  "bottom": [
+   "en GTA 6",
+   110,
+   "orange"
+  ]
+ },
+ "C": {
+  "lines": [
+   [
+    "VIDA AL MÁXIMO",
+    170,
+    "teal"
+   ]
+  ],
+  "pills": [
+   [
+    "7",
+    "orange"
+   ]
+  ],
+  "bottom": [
+   "¿los conocés?",
+   110,
+   "white"
+  ]
+ }
+}

@@ -1,0 +1,1541 @@
+{
+ "slug": "pixel_curioso_7_secretos_mas_fuerte",
+ "bg_tags": [
+  "ciudad",
+  "playa",
+  "noche",
+  "atardecer"
+ ],
+ "scenes": [
+  {
+   "say": "Siete secretos de GTA 6 que te hacen más fuerte para siempre. Uno es pelear contra el diablo. Y el número uno es el único que te sube todo de una.",
+   "els": [
+    {
+     "type": "text",
+     "t": "7 SECRETOS",
+     "y": 250,
+     "size": 170,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "que te hacen más fuerte",
+     "y": 420,
+     "size": 92,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "pelear contra el diablo",
+     "y": 610,
+     "at": 3.4,
+     "size": 64
+    },
+    {
+     "type": "pop",
+     "t": "el #1 te sube TODO",
+     "y": 760,
+     "at": 6.0,
+     "size": 60
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Intro",
+   "clip": "h483.mp4"
+  },
+  {
+   "say": "En GTA 6 tenés tres barras: la vida, el aguante para correr y nadar, y la concentración para apuntar en cámara lenta.",
+   "els": [
+    {
+     "type": "text",
+     "t": "3 BARRAS",
+     "y": 260,
+     "size": 140,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "VIDA",
+     "y": 440,
+     "size": 90,
+     "color": "white",
+     "at": 1.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "AGUANTE",
+     "y": 560,
+     "size": 90,
+     "color": "white",
+     "at": 2.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "CONCENTRACIÓN",
+     "y": 680,
+     "size": 90,
+     "color": "white",
+     "at": 4.0,
+     "font": "black"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h663.mp4"
+  },
+  {
+   "say": "Y quedate hasta el final, porque el número uno es el secreto más famoso de todo el juego.",
+   "els": [
+    {
+     "type": "text",
+     "t": "HASTA EL FINAL",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "el #1 es el más famoso",
+     "y": 520,
+     "at": 2.0,
+     "size": 64
+    }
+   ],
+   "min": 4.0,
+   "clip": "h661.mp4"
+  },
+  {
+   "say": "En cada puesto te cuento el secreto, y vos adiviná qué barra te sube. Tenés tres segundos. Contá cuántas acertás.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿QUÉ TE SUBE?",
+     "y": 300,
+     "size": 130,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "tenés 3 segundos",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "contá tus aciertos",
+     "y": 660,
+     "at": 4.2,
+     "size": 60
+    }
+   ],
+   "min": 5.0,
+   "clip": "h701.mp4"
+  },
+  {
+   "say": "Puesto siete. Los campos de tiro.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#7",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LOS CAMPOS DE TIRO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#7 Los campos de tiro",
+   "clip": "h474.mp4"
+  },
+  {
+   "say": "Hay dos campos de tiro con recorridos de práctica. Si sacás medalla de oro en todos los recorridos, el juego te da un premio que se queda para siempre.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MEDALLA DE ORO",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en todos los recorridos",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "premio para siempre",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h519.mp4"
+  },
+  {
+   "say": "Pensalo: es un campo de tiro. ¿Qué barra te sube?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ TE SUBE?",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · VIDA",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · AGUANTE",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · CONCENTRACIÓN",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h278.mp4"
+  },
+  {
+   "say": "La concentración. La que usás para apuntar mejor, con todo en cámara lenta. Tiene lógica: practicás puntería, mejorás la puntería.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "CONCENTRACIÓN",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "para apuntar mejor",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h341.mp4"
+  },
+  {
+   "say": "Ojo: son dos campos de tiro distintos, y cada uno cuenta por separado. O sea, si querés todo, tenés que ganar en los dos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "SON DOS",
+     "y": 300,
+     "size": 140,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "cada uno cuenta aparte",
+     "y": 470,
+     "size": 80,
+     "color": "white",
+     "at": 1.6,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "ganá en los dos",
+     "y": 660,
+     "at": 4.0,
+     "size": 60
+    }
+   ],
+   "min": 5.0,
+   "clip": "h233.mp4"
+  },
+  {
+   "say": "Puesto seis. La frutilla.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#6",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA FRUTILLA",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#6 La frutilla",
+   "clip": "h388.mp4"
+  },
+  {
+   "say": "En la granja McKittrick, un granjero te pide ayuda. Primero fumigás sus cultivos desde una avioneta. Después le llevás una camioneta llena de químicos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "LA GRANJA McKITTRICK",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "fumigás desde una avioneta",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "una camioneta con químicos",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h484.mp4"
+  },
+  {
+   "say": "Al final, te convida la primera frutilla de la cosecha. Te la comés. ¿Qué te sube?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "TE COMÉS UNA FRUTILLA",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · VIDA",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · AGUANTE",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · CONCENTRACIÓN",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h214.mp4"
+  },
+  {
+   "say": "El aguante. Corrés y nadás más tiempo sin cansarte. Así que en GTA 6, comer una frutilla con químicos es buena idea. En la vida real, no lo intentes. Este se abre desde el capítulo dos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "AGUANTE",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "correr y nadar más",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "desde el capítulo 2",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h513.mp4"
+  },
+  {
+   "say": "Puesto cinco. La base abandonada.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#5",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA BASE ABANDONADA",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#5 La base abandonada",
+   "clip": "h096.mp4"
+  },
+  {
+   "say": "En una vieja base de radar, rodeada de rejas, hay guardias armados. Si los pasás y entrás, encontrás un laboratorio escondido.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA BASE DE RADAR",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "con guardias armados",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "un laboratorio escondido",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h090.mp4"
+  },
+  {
+   "say": "Adentro, al lado de un sillón enorme, hay una sustancia experimental. La usás. ¿Qué te sube?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "SUSTANCIA EXPERIMENTAL",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · VIDA",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · AGUANTE",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · CONCENTRACIÓN",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h172.mp4"
+  },
+  {
+   "say": "La vida. Tu barra de salud queda más larga para siempre. Y antes de irte, abrí la caja fuerte que está ahí mismo.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "VIDA",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "más larga para siempre",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "abrí la caja fuerte",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h607.mp4"
+  },
+  {
+   "say": "Un dato antes de seguir: ninguna guía dice cuánto sube exactamente cada barra. Lo que sí está claro es que no se pierde nunca.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTO SUBE?",
+     "y": 300,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "nadie lo sabe exacto",
+     "y": 470,
+     "size": 80,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "pero no se pierde nunca",
+     "y": 660,
+     "at": 4.4,
+     "size": 60
+    }
+   ],
+   "min": 5.0,
+   "clip": "h043.mp4"
+  },
+  {
+   "say": "Un consejo: los guardias disparan. Andá con la vida llena, y si podés, con un buen arma.",
+   "els": [
+    {
+     "type": "text",
+     "t": "UN CONSEJO",
+     "y": 300,
+     "size": 130,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "los guardias disparan",
+     "y": 470,
+     "size": 80,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "andá con la vida llena",
+     "y": 660,
+     "at": 3.2,
+     "size": 60
+    }
+   ],
+   "min": 4.5,
+   "clip": "h093.mp4"
+  },
+  {
+   "say": "Puesto cuatro. El contenedor del lago.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#4",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL CONTENEDOR",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#4 El contenedor",
+   "clip": "h173.mp4"
+  },
+  {
+   "say": "A orillas del lago Tallaloko, al norte de Millport, hay un contenedor abierto. Adentro, un paquete misterioso, con signos de pregunta.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN CONTENEDOR",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en el lago Tallaloko",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "un paquete con «???»",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h610.mp4"
+  },
+  {
+   "say": "Te lo comés, y todo se vuelve una carrera de obstáculos rarísima. Si llegás al final, ¿qué te sube?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA CARRERA RARÍSIMA",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · VIDA",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · AGUANTE",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · CONCENTRACIÓN",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h463.mp4"
+  },
+  {
+   "say": "El aguante, otra vez. Y es uno de los más fáciles: no hay que pelear con nadie, solo llegar al final sin perderte.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "AGUANTE",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "uno de los más fáciles",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "sin pelear con nadie",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h742.mp4"
+  },
+  {
+   "say": "Vamos por la mitad. ¿Cuántas llevás? Si acertaste las cuatro, vas muy bien. Pero ahora vienen los tres más raros.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MITAD DEL CAMINO",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántas llevás?",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "ahora, los más raros",
+     "y": 660,
+     "at": 3.8,
+     "size": 60
+    }
+   ],
+   "min": 4.5,
+   "clip": "h806.mp4"
+  },
+  {
+   "say": "Puesto tres. El garaje rojo.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#3",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL GARAJE ROJO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#3 El garaje rojo",
+   "clip": "h275.mp4"
+  },
+  {
+   "say": "En Port Gellhorn, de noche, hay un garaje abierto con una luz roja adentro. Tenés que ir solo, sin tu pareja.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA LUZ ROJA",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de noche, en Port Gellhorn",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "tenés que ir solo",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h521.mp4"
+  },
+  {
+   "say": "Te invitan a pasar. Aceptás. Y de repente estás peleando contra el mismísimo diablo.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "CONTRA EL DIABLO",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "sí: el diablo",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h502.mp4"
+  },
+  {
+   "say": "Si le ganás, te llevás una escopeta, y algo más. ¿Qué barra te sube?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "SI LE GANÁS AL DIABLO",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · VIDA",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · AGUANTE",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · CONCENTRACIÓN",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h555.mp4"
+  },
+  {
+   "say": "La vida. Así que en GTA 6, para tener más salud, hay que ganarle al diablo. Y este también se abre desde el capítulo dos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "VIDA",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "y una escopeta",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "desde el capítulo 2",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h175.mp4"
+  },
+  {
+   "say": "Antes del podio: la mayoría de estos secretos se abren en los primeros capítulos. O sea, podés hacerte más fuerte antes de las misiones difíciles.",
+   "els": [
+    {
+     "type": "text",
+     "t": "ANTES DEL PODIO",
+     "y": 300,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "los primeros capítulos",
+     "y": 470,
+     "size": 80,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "antes de lo difícil",
+     "y": 660,
+     "at": 5.0,
+     "size": 60
+    }
+   ],
+   "min": 5.0,
+   "clip": "h396.mp4"
+  },
+  {
+   "say": "Puesto dos. El baño.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#2",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL BAÑO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#2 El baño",
+   "clip": "h237.mp4"
+  },
+  {
+   "say": "En un baño público de Corsair Key hay un cartel raro en la pared. Lo escaneás con la aplicación del celular, y te piden que respondas una palabra.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN CARTEL RARO",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en un baño de Corsair Key",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "escanealo con el celular",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h146.mp4"
+  },
+  {
+   "say": "Respondés, y aparece un doctor muy extraño, que te termina metiendo en una cámara secreta.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN DOCTOR EXTRAÑO",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "y una cámara secreta",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h378.mp4"
+  },
+  {
+   "say": "Salís de la cámara distinto. ¿Qué te sube?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ TE SUBE?",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · VIDA",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · AGUANTE",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · CONCENTRACIÓN",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h791.mp4"
+  },
+  {
+   "say": "El aguante. Y lo mejor: este se puede hacer desde el capítulo uno, casi apenas empezás el juego.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "AGUANTE",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "desde el capítulo 1",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "casi apenas empezás",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h174.mp4"
+  },
+  {
+   "say": "Si llegaste hasta acá con seis de seis, sos un experto en GTA 6. Pero el último es el más famoso de todos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿SEIS DE SEIS?",
+     "y": 300,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "sos un experto",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "falta el más famoso",
+     "y": 660,
+     "at": 4.4,
+     "size": 60
+    }
+   ],
+   "min": 5.0,
+   "clip": "h273.mp4"
+  },
+  {
+   "say": "Y el puesto uno. El único que te sube todo.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#1",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL QUE SUBE TODO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#1 El que sube todo",
+   "clip": "h751.mp4"
+  },
+  {
+   "say": "De noche, en un camino de tierra cerca de Port Gellhorn, hay un auto abandonado, con las luces titilando. Si te acercás, empieza el secreto más famoso de GTA 6.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN AUTO ABANDONADO",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de noche, luces titilando",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "el secreto más famoso",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h206.mp4"
+  },
+  {
+   "say": "Te secuestra un ovni. Y si terminás toda la historia, ¿qué te sube?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "TE SECUESTRA UN OVNI",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · solo VIDA",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · solo AGUANTE",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · LAS TRES",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h837.mp4"
+  },
+  {
+   "say": "Las tres. Vida, aguante y concentración, de una sola vez. Es el único secreto que te sube todo. Se abre desde el capítulo dos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¡LAS TRES!",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "vida, aguante y concentración",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "desde el capítulo 2",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h118.mp4"
+  },
+  {
+   "say": "Hacerlo entero es largo: hay un sueño, un código que cambia en cada partida, y un búnker escondido. Pero es el que más te da de todos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "ES LARGO",
+     "y": 300,
+     "size": 130,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "un sueño · un código · un búnker",
+     "y": 470,
+     "size": 70,
+     "color": "white",
+     "at": 1.6,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "el que más te da",
+     "y": 660,
+     "at": 5.0,
+     "size": 60
+    }
+   ],
+   "min": 5.0,
+   "clip": "h229.mp4"
+  },
+  {
+   "say": "Ahora, decime la verdad: ¿cuántas de las siete adivinaste? Y si encontraste otro secreto que te haga más fuerte, contámelo.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTAS ADIVINASTE?",
+     "y": 220,
+     "size": 110,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de 0 a 7",
+     "y": 380,
+     "size": 96,
+     "color": "white",
+     "at": 2.0,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "comentalo",
+     "y": 600,
+     "at": 4.5,
+     "size": 66
+    }
+   ],
+   "min": 6.0,
+   "chapter": "La pregunta final",
+   "clip": "h851.mp4"
+  },
+  {
+   "say": "Dejalo en los comentarios. Suscribite a Píxel Curioso: todos los días hay secretos nuevos de GTA.",
+   "els": [
+    {
+     "type": "text",
+     "t": "DEJÁ TU RESPUESTA",
+     "y": 260,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "EN LOS COMENTARIOS",
+     "y": 460,
+     "at": 1.5,
+     "size": 70
+    },
+    {
+     "type": "text",
+     "t": "PIXEL CURIOSO · suscribite",
+     "y": 650,
+     "size": 68,
+     "color": "white",
+     "at": 4.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h283.mp4"
+  }
+ ]
+}
