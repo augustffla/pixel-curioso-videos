@@ -14,6 +14,9 @@ Augusto dejó de pagar Metricool. No usar Metricool para publicar.
 - Verificar con `list_posts` (Zernio y Buffer) que lo programado quedó, y que lo del día anterior salió publicado. Si algo falló, reportarlo y corregir sin duplicar.
 - Si el conector Zernio o Buffer no está disponible en la corrida, no inventar otro camino: decirlo en el resumen.
 
+### Ya programados el 31/12 (no volver a programarlos)
+Recuperación de videos que Metricool no publicó: Shorts extra a las 15:00 del 1, 3, 4, 5, 6 y 7/1 (YouTube + TikTok) y el largo del 30/12 el sábado 2/1 a las 15:00 (solo YouTube). Son adicionales al calendario normal.
+
 ## Datos fijos
 - Metricool: marca **Pixel Curioso**, blogId **8415052** (YouTube UCb2n6lPk3HKN2nSppzsIuqQ + TikTok). Zona horaria America/Montevideo.
   NUNCA publicar en otra marca (Somos.rein = 7321384 y August = 8415042 son de otros proyectos).
