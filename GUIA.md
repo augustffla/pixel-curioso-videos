@@ -4,6 +4,16 @@ Canal de Shorts de curiosidades animadas sobre GTA 6 (solo YouTube; TikTok pausa
 Dueño: Augusto (Montevideo, GMT-3). La corrida es 100 % automática: nadie revisa los videos antes de publicarse,
 así que los controles de calidad de esta guía son obligatorios.
 
+## PUBLICACIÓN DESDE EL 31/12/2026 (reemplaza todo lo que diga Metricool, también en las instrucciones de la tarea)
+Augusto dejó de pagar Metricool. No usar Metricool para publicar.
+- **YouTube (Shorts y largos): conector Zernio.** accountId `6b3684fd8f5c3f168654d96b` (canal Pixel Curioso). `create_post` con `content` (descripción), `mediaItems` [{type:"video", url, thumbnail (solo largos: miniatura A)}], `platforms` [{platform:"youtube", accountId, platformOptions:{title, visibility:"public", categoryId:"20", madeForKids:false}}], `scheduledFor` (hora local sin Z) y `timezone` "America/Montevideo".
+- **TikTok (solo Shorts): conector Buffer.** organizationId `6b180f550afa2ba48b808b11`, channelId `6b3681e4ff36e1dda25c8a21`. `upload_asset` (url) y `create_post` (schedulingType automatic, mode customScheduled, dueAt con -03:00, metadata.tiktok.title). Plan gratis: máximo 10 publicaciones en cola.
+- Buffer gratis NO publica en YouTube solo.
+- Rama `media`: los archivos deben seguir en línea HASTA que se publiquen. Al hacer force-push, conservar los de publicaciones todavía pendientes.
+- Estadísticas: usar la YouTube Data API (clave en las instrucciones de la tarea), no Metricool.
+- Verificar con `list_posts` (Zernio y Buffer) que lo programado quedó, y que lo del día anterior salió publicado. Si algo falló, reportarlo y corregir sin duplicar.
+- Si el conector Zernio o Buffer no está disponible en la corrida, no inventar otro camino: decirlo en el resumen.
+
 ## Datos fijos
 - Metricool: marca **Pixel Curioso**, blogId **8415052** (YouTube UCb2n6lPk3HKN2nSppzsIuqQ + TikTok). Zona horaria America/Montevideo.
   NUNCA publicar en otra marca (Somos.rein = 7321384 y August = 8415042 son de otros proyectos).
