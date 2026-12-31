@@ -25,6 +25,10 @@ La tarea diaria, en lugar de programar:
 3. En el resumen lista lo dejado en cola.
 Los videos del 1/1 ya están hechos (se manejan desde el chat): no rehacerlos.
 
+### Cambio automático de miniatura y título (desde el 31/12)
+Si un video largo tiene menos de 100 vistas a las 48 horas de publicado, la tarea publicadora le cambia UNA sola vez la miniatura y el título por la versión B. No es un A/B real.
+La tarea diaria, por cada largo nuevo: guardar la miniatura B en `miniaturas/<slug>_B.jpg` (rama `main`) y agregar a `miniaturas/cambios.json` {fecha_publicacion, titulo_A, titulo_B, thumbnail_B (URL raw de main)}. El título B no repite el texto de la miniatura B ni inventa datos.
+
 ## Datos fijos
 - Metricool: marca **Pixel Curioso**, blogId **8415052** (YouTube UCb2n6lPk3HKN2nSppzsIuqQ + TikTok). Zona horaria America/Montevideo.
   NUNCA publicar en otra marca (Somos.rein = 7321384 y August = 8415042 son de otros proyectos).
