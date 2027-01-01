@@ -1,0 +1,67 @@
+{
+ "bg_tags": [
+  "noche",
+  "playa",
+  "atardecer"
+ ],
+ "A": {
+  "lines": [
+   [
+    "SERIES ESCONDIDAS",
+    150,
+    "white"
+   ]
+  ],
+  "pills": [
+   [
+    "¿CUÁL ES?",
+    "pink"
+   ]
+  ],
+  "bottom": [
+   "10 en GTA 6",
+   110,
+   "orange"
+  ]
+ },
+ "B": {
+  "lines": [
+   [
+    "UNA PIZZA",
+    230,
+    "orange"
+   ],
+   [
+    "EN EL TECHO",
+    150,
+    "white"
+   ]
+  ],
+  "pills": [],
+  "bottom": [
+   "¿de qué serie es?",
+   100,
+   "teal"
+  ]
+ },
+ "C": {
+  "lines": [
+   [
+    "¿RECONOCÉS",
+    200,
+    "pink"
+   ],
+   [
+    "LOS 10?",
+    200,
+    "white"
+   ]
+  ],
+  "pills": [],
+  "bottom": [
+   "series, pelis y juegos",
+   100,
+   "teal"
+  ]
+ }
+}

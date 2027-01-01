@@ -1,0 +1,128 @@
+{
+ "slug": "pixel_curioso_rof_caja_sin_disco",
+ "bg_tags": [
+  "calle",
+  "barrio",
+  "deportivo"
+ ],
+ "scenes": [
+  {
+   "say": "¿Real o falso? La caja de GTA 6 no trae disco.",
+   "cd": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 440,
+     "size": 116,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "la caja de GTA 6",
+     "y": 600,
+     "size": 76,
+     "color": "white",
+     "at": 0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "NO TRAE DISCO",
+     "y": 720,
+     "size": 100,
+     "color": "teal",
+     "at": 0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Real. Adentro viene un código para descargarlo. Lo confirmó Rockstar.",
+   "els": [
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 440,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "solo un código",
+     "y": 620,
+     "size": 90,
+     "color": "orange",
+     "at": 1.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "para descargarlo",
+     "y": 730,
+     "size": 66,
+     "color": "white",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Y la descarga pide más de doscientos gigas. Con caja o sin caja, toca esperar.",
+   "els": [
+    {
+     "type": "text",
+     "t": "DESCARGA",
+     "y": 450,
+     "size": 80,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "+200 GB",
+     "y": 620,
+     "size": 150,
+     "color": "orange",
+     "at": 0.8,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "con caja o sin caja",
+     "y": 790,
+     "size": 62,
+     "color": "white",
+     "at": 2.6,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "¿Lo comprarías en caja igual? Comentá sí o no.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿LA COMPRARÍAS?",
+     "y": 470,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentá sí o no",
+     "y": 630,
+     "size": 66,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

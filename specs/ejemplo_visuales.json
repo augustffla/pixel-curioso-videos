@@ -1,0 +1,126 @@
+{
+ "slug": "ejemplo_visuales_brasil",
+ "bg_tags": [
+  "skyline",
+  "playa",
+  "deportivo"
+ ],
+ "scenes": [
+  {
+   "say": "GTA 5 vendió más copias que gente hay en Brasil.",
+   "bg_tags": [
+    "deportivo"
+   ],
+   "els": [
+    {
+     "type": "text",
+     "t": "MÁS COPIAS",
+     "y": 470,
+     "size": 150,
+     "color": "orange",
+     "at": 0.0
+    },
+    {
+     "type": "text",
+     "t": "QUE BRASIL",
+     "y": 640,
+     "size": 150,
+     "at": 0.0
+    }
+   ],
+   "min": 3.0,
+   "clip": "c223.mp4"
+  },
+  {
+   "say": "Mirá: Brasil tiene unos doscientos trece millones de habitantes.",
+   "bg_tags": [
+    "playa"
+   ],
+   "els": [
+    {
+     "type": "count",
+     "to": 213,
+     "suffix": " M",
+     "y": 520,
+     "size": 170,
+     "at": 0.6,
+     "dur": 1.6
+    },
+    {
+     "type": "text",
+     "t": "habitantes",
+     "y": 680,
+     "size": 80,
+     "font": "bold",
+     "at": 0.8
+    }
+   ],
+   "clip": "c676.mp4"
+  },
+  {
+   "say": "Y GTA 5 ya pasó los doscientos treinta millones de copias.",
+   "bg_tags": [
+    "skyline"
+   ],
+   "els": [
+    {
+     "type": "count",
+     "to": 230,
+     "prefix": "+",
+     "suffix": " M",
+     "y": 520,
+     "size": 170,
+     "color": "orange",
+     "at": 0.4,
+     "dur": 1.6
+    },
+    {
+     "type": "text",
+     "t": "copias de GTA 5",
+     "y": 680,
+     "size": 80,
+     "font": "bold",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Posta: una copia para cada brasileño, y todavía sobran.",
+   "bg_tags": [
+    "avion"
+   ],
+   "els": [
+    {
+     "type": "text",
+     "t": "UNA POR BRASILEÑO",
+     "y": 520,
+     "size": 110,
+     "at": 0.2
+    },
+    {
+     "type": "pop",
+     "t": "Y SOBRAN",
+     "y": 700,
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "say": "¿Y en tu país? Decime de dónde sos.",
+   "bg_tags": [
+    "noche"
+   ],
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 560,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1
+    }
+   ]
+  }
+ ]
+}

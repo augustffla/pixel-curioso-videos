@@ -1,0 +1,163 @@
+{
+ "slug": "pixel_curioso_florida_plana",
+ "bg_tags": [
+  "playa",
+  "avion"
+ ],
+ "scenes": [
+  {
+   "say": "La Florida de GTA 6 es más plana que Uruguay.",
+   "noauto": true,
+   "clip": "c345.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "FLORIDA ES",
+     "y": 430,
+     "size": 130,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MÁS PLANA",
+     "y": 620,
+     "size": 170,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "QUE URUGUAY",
+     "y": 800,
+     "size": 130,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Su punto más alto mide ciento cinco metros. El de Uruguay, el cerro Catedral, más de quinientos.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "EL PUNTO MÁS ALTO",
+     "a": {
+      "label": "Florida",
+      "val": "105",
+      "sub": "metros"
+     },
+     "b": {
+      "label": "Uruguay",
+      "val": "514",
+      "sub": "metros"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Y en Chile y Argentina hay montañas de casi siete mil.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "EL PUNTO MÁS ALTO",
+     "y": 380,
+     "size": 70,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "bar",
+     "label": "Florida",
+     "val": 105,
+     "max": 7000,
+     "y": 500,
+     "color": "orange",
+     "at": 0.0,
+     "suffix": " m",
+     "dec": 0,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Uruguay",
+     "val": 514,
+     "max": 7000,
+     "y": 700,
+     "color": "teal",
+     "at": 0.2,
+     "suffix": " m",
+     "dec": 0,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 6891,
+     "max": 7000,
+     "y": 900,
+     "color": "teal",
+     "at": 1.2,
+     "suffix": " m",
+     "dec": 0,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Argentina",
+     "val": 6959,
+     "max": 7000,
+     "y": 1100,
+     "color": "teal",
+     "at": 1.6,
+     "suffix": " m",
+     "dec": 0,
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "say": "¿Y en tu país, cuánto mide el cerro más alto? Decime de dónde sos.",
+   "noauto": true,
+   "clip": "c226.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿CUÁNTO MIDE?",
+     "y": 640,
+     "size": 120,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

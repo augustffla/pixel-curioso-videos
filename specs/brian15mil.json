@@ -1,0 +1,191 @@
+{
+ "slug": "pixel_curioso_brian_15mil_frases",
+ "bg_tags": [
+  "casas",
+  "barrio",
+  "muelle",
+  "atardecer"
+ ],
+ "scenes": [
+  {
+   "say": "Si escucharas una frase por minuto de un solo personaje de GTA 6, sin dormir, tardarías más de diez días.",
+   "els": [
+    {
+     "type": "text",
+     "t": "1 FRASE POR MINUTO",
+     "y": 440,
+     "size": 92,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "SIN DORMIR",
+     "y": 590,
+     "size": 80,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "+10 DÍAS",
+     "y": 740,
+     "size": 150,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ],
+   "clip": "c195.mp4"
+  },
+  {
+   "say": "Porque el actor que le pone la voz a Brian dice que grabó unas quince mil frases.",
+   "els": [
+    {
+     "type": "text",
+     "t": "LA VOZ DE BRIAN GRABÓ",
+     "y": 440,
+     "size": 80,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 15000,
+     "y": 630,
+     "at": 0.8,
+     "suffix": " FRASES",
+     "prefix": "≈",
+     "size": 130,
+     "color": "orange",
+     "dur": 1.4
+    }
+   ],
+   "clip": "c007.mp4"
+  },
+  {
+   "say": "Y Brian ni siquiera es protagonista. Es el casero de Yéison, el que le da trabajo al principio de la historia.",
+   "els": [
+    {
+     "type": "pop",
+     "t": "NO ES PROTAGONISTA",
+     "y": 450,
+     "at": 0.3,
+     "size": 80
+    },
+    {
+     "type": "text",
+     "t": "es el casero de Jason",
+     "y": 620,
+     "size": 70,
+     "color": "white",
+     "at": 2.6,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "y su primer jefe",
+     "y": 720,
+     "size": 70,
+     "color": "orange",
+     "at": 4.0,
+     "font": "bold"
+    }
+   ],
+   "clip": "c821.mp4"
+  },
+  {
+   "say": "Lo que dice cambia según lo que hagas vos. Por eso hacen falta tantas frases.",
+   "els": [
+    {
+     "type": "text",
+     "t": "LO QUE DICE CAMBIA",
+     "y": 450,
+     "size": 96,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "según lo que hagas vos",
+     "y": 600,
+     "size": 72,
+     "color": "teal",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "clip": "c710.mp4"
+  },
+  {
+   "say": "Si escucharas una cada diez segundos, igual tardarías más de cuarenta horas.",
+   "els": [
+    {
+     "type": "text",
+     "t": "1 FRASE CADA 10 SEGUNDOS",
+     "y": 450,
+     "size": 80,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "+40 HORAS",
+     "y": 640,
+     "size": 140,
+     "color": "orange",
+     "at": 2.0,
+     "font": "black"
+    }
+   ],
+   "clip": "c360.mp4"
+  },
+  {
+   "say": "¿Qué personaje de GTA 6 te gustaría escuchar más? Comentá.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y VOS?",
+     "y": 450,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿qué personaje",
+     "y": 610,
+     "size": 70,
+     "color": "white",
+     "at": 0.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "querés escuchar más?",
+     "y": 700,
+     "size": 70,
+     "color": "white",
+     "at": 0.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "comentá",
+     "y": 810,
+     "size": 62,
+     "color": "dim",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "clip": "c630.mp4"
+  }
+ ]
+}

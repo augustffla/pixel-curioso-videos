@@ -1,0 +1,1437 @@
+{
+ "slug": "pixel_curioso_9_famosos_volver_al_futuro",
+ "bg_tags": [
+  "ciudad",
+  "playa",
+  "casas",
+  "atardecer"
+ ],
+ "scenes": [
+  {
+   "say": "Nueve películas y juegos famosos escondidos en GTA 6. Uno es la casa de Barbie. Y el número uno es el auto más famoso del cine. Pero no es el que pensás.",
+   "els": [
+    {
+     "type": "text",
+     "t": "9 FAMOSOS",
+     "y": 250,
+     "size": 170,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "escondidos en GTA 6",
+     "y": 420,
+     "size": 96,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "la casa de Barbie",
+     "y": 610,
+     "at": 3.2,
+     "size": 64
+    },
+    {
+     "type": "pop",
+     "t": "el #1: el auto del cine",
+     "y": 760,
+     "at": 5.6,
+     "size": 60
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Intro",
+   "clip": "h275.mp4"
+  },
+  {
+   "say": "En cada puesto te doy una pista y tres segundos. Vos adiviná de qué película o juego es, y contá cuántas acertás.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿DE QUÉ ES?",
+     "y": 300,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "tenés 3 segundos",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 1.6,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "contá tus aciertos",
+     "y": 660,
+     "at": 4.0,
+     "size": 60
+    }
+   ],
+   "min": 5.0,
+   "clip": "h521.mp4"
+  },
+  {
+   "say": "Puesto nueve. Los ductos de ventilación.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#9",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LOS DUCTOS",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#9 Los ductos",
+   "clip": "h502.mp4"
+  },
+  {
+   "say": "Cerca de Hamlet hay una empresa que limpia ductos de ventilación, y regala gorras con su nombre: McClane. ¿De qué película es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 9",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "EMPRESA McCLANE",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · Duro de matar",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · Rambo",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · Arma mortal",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h555.mp4"
+  },
+  {
+   "say": "Duro de matar. John McClane es el policía que se pasa media película arrastrándose por los ductos de ventilación de un edificio. Rockstar le puso su nombre a una empresa que se dedica justo a eso.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 9",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "DURO DE MATAR",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "John McClane",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "y los ductos del edificio",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h175.mp4"
+  },
+  {
+   "say": "Puesto ocho. Las zapatillas.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#8",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LAS ZAPATILLAS",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#8 Las zapatillas",
+   "clip": "h396.mp4"
+  },
+  {
+   "say": "En la red social del juego aparece la publicidad de unas zapatillas que se llaman Eris Strife. ¿De qué juego es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "ZAPATILLAS ERIS STRIFE",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · Final Fantasy",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · Pokémon",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · Zelda",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h237.mp4"
+  },
+  {
+   "say": "Final Fantasy siete. Eris es por Aerith, y Strife es el apellido de Cloud, el protagonista. Son los dos personajes más famosos de ese juego, metidos en una marca de zapatillas.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "FINAL FANTASY VII",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Aerith + Cloud Strife",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "en una publicidad",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h146.mp4"
+  },
+  {
+   "say": "Puesto siete. Los tiburones.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#7",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LOS TIBURONES",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#7 Los tiburones",
+   "clip": "h378.mp4"
+  },
+  {
+   "say": "Cerca de Key Lento hay trabajos de buceo para buscar tesoros en el fondo del mar. Y mientras buscás, te rodean los tiburones.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "BUCEO CON TIBURONES",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "cerca de Key Lento",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h791.mp4"
+  },
+  {
+   "say": "Cuando los terminás, te dan un trofeo que se llama: esto no fue un accidente de barco. ¿De qué película es esa frase?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "«NO FUE UN ACCIDENTE»",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · Titanic",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · Tiburón",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · Piratas del Caribe",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h174.mp4"
+  },
+  {
+   "say": "Tiburón, la de mil novecientos setenta y cinco. Es lo que dice el científico cuando se da cuenta de que no fue un barco: fue un tiburón. Una frase de hace cincuenta años, como nombre de un trofeo.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "TIBURÓN",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "la de 1975",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "la frase del científico",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h273.mp4"
+  },
+  {
+   "say": "Puesto seis. La pelota.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#6",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA PELOTA",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#6 La pelota",
+   "clip": "h751.mp4"
+  },
+  {
+   "say": "En un cementerio hay una lápida que dice Wilson, mil novecientos noventa y nueve. Y al lado, una pelota de vóley. ¿De qué película es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "WILSON · 1999",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · Náufrago",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · Forrest Gump",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · Toy Story",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h206.mp4"
+  },
+  {
+   "say": "Náufrago. Wilson es la pelota que se hace amiga de Tom Hanks en la isla. Y acá la podés agarrar y tirar. Lo único que le falta es la cara pintada.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "NÁUFRAGO",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Wilson, la pelota",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "la podés agarrar",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h837.mp4"
+  },
+  {
+   "say": "Puesto cinco. La pareja de ladrones.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#5",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LOS LADRONES",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#5 La pareja",
+   "clip": "h118.mp4"
+  },
+  {
+   "say": "Cerca de Moreau hay una cabaña escondida. Es de una pareja de ladrones, Martha y Lyle, que vivían escapando de la policía.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA CABAÑA",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Martha y Lyle",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "escapaban de la policía",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h229.mp4"
+  },
+  {
+   "say": "Adentro hay armas únicas, y en un garaje, su auto para escapar. ¿A qué pareja famosa te hacen acordar?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ PAREJA ES?",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · Romeo y Julieta",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · Bonnie y Clyde",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · Mickey y Minnie",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h851.mp4"
+  },
+  {
+   "say": "Bonnie y Clyde, la pareja de ladrones más famosa de la historia. Y tiene sentido: Jason y Lucía son justo eso, una pareja que roba junta. Esta cabaña es como un aviso de cómo puede terminar.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "BONNIE Y CLYDE",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "como Jason y Lucía",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "armas únicas",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h283.mp4"
+  },
+  {
+   "say": "Vamos por la mitad. ¿Cuántas llevás? Si acertaste las cinco, sos de los que ven mucho cine. Pero las que vienen son las más famosas.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MITAD DEL CAMINO",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántas llevás?",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "ahora, las más famosas",
+     "y": 660,
+     "at": 3.6,
+     "size": 60
+    }
+   ],
+   "min": 4.5,
+   "clip": "h483.mp4"
+  },
+  {
+   "say": "Puesto cuatro. El túnel.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#4",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL TÚNEL",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#4 El túnel",
+   "clip": "h663.mp4"
+  },
+  {
+   "say": "En una calle de Váis Síti hay un túnel pintado en una pared. Si intentás entrar, te la das de frente. ¿De qué dibujo animado es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN TÚNEL PINTADO",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · Los Simpson",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · Bob Esponja",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · El Correcaminos",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h661.mp4"
+  },
+  {
+   "say": "El Correcaminos. Es la trampa que el Coyote pinta en una roca, y en la que siempre termina chocando él. Acá el Coyote sos vos: no hay premio, solo el golpe.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "EL CORRECAMINOS",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "la trampa del Coyote",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "el Coyote sos vos",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h701.mp4"
+  },
+  {
+   "say": "Puesto tres. La radio.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#3",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA RADIO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#3 La radio",
+   "clip": "h474.mp4"
+  },
+  {
+   "say": "Si escuchás la radio un rato, entre canción y canción, pasan la publicidad de un videojuego de guerra.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA PUBLICIDAD",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de un juego de guerra",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h519.mp4"
+  },
+  {
+   "say": "El juego se llama Righteous Slaughter, y se burla del juego de guerra más vendido. ¿De cuál?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ JUEGO ES?",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · Call of Duty",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · Fortnite",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · Halo",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h278.mp4"
+  },
+  {
+   "say": "Call of Duty. Y el chiste es buenísimo: en la publicidad, los soldados se contagian una enfermedad rarísima. ¿El síntoma? Les dan ganas de armar un sindicato.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "CALL OF DUTY",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "los soldados se contagian",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "ganas de un sindicato",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h341.mp4"
+  },
+  {
+   "say": "Antes del podio, un dato: Rockstar no confirmó ninguno de estos. Todos tienen los nombres cambiados. Pero cuando los ves, no hay mucha duda.",
+   "els": [
+    {
+     "type": "text",
+     "t": "NOMBRES CAMBIADOS",
+     "y": 300,
+     "size": 110,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Rockstar no lo confirmó",
+     "y": 470,
+     "size": 80,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "pero no hay duda",
+     "y": 660,
+     "at": 5.0,
+     "size": 60
+    }
+   ],
+   "min": 5.0,
+   "clip": "h233.mp4"
+  },
+  {
+   "say": "Puesto dos. La casa rosa.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#2",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA CASA ROSA",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#2 La casa rosa",
+   "clip": "h388.mp4"
+  },
+  {
+   "say": "Al sur de Waning Sands hay una casa toda rosa, con flamencos en el jardín. La gente le dice la casa de Barbie.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA CASA ROSA",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "con flamencos",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "«la casa de Barbie»",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h484.mp4"
+  },
+  {
+   "say": "Entrás al garaje por la puerta del costado. ¿Qué hay adentro?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ HAY EN EL GARAJE?",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · una moto rosa",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · un auto rosa de 1959",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · un caballo",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h214.mp4"
+  },
+  {
+   "say": "Un auto rosa de mil novecientos cincuenta y nueve, como el de Barbie. Pero ojo: tiene alarma y rastreador, y para quedártelo tenés que pagar más de veinte mil dólares. Ser Barbie sale caro.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN AUTO DE 1959",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "rosa, como el de Barbie",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "más de 20 mil para quedártelo",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h513.mp4"
+  },
+  {
+   "say": "Y el puesto uno. El auto más famoso del cine.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#1",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL AUTO DEL CINE",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#1 El auto del cine",
+   "clip": "h096.mp4"
+  },
+  {
+   "say": "En una mansión frente a la playa, al lado de la fuente, hay un auto plateado de mil novecientos ochenta y cinco. Parece un auto común.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN AUTO PLATEADO",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de 1985",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "parece común",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h090.mp4"
+  },
+  {
+   "say": "Pero mirale la patente: dice F L X, P W R D. ¿De qué película es?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "PATENTE «FLX PWRD»",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · Rápido y furioso",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · Volver al futuro",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · Cars",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h172.mp4"
+  },
+  {
+   "say": "Volver al futuro. FLX PWRD es flux powered: funciona con el condensador de flujo, la pieza que hace viajar en el tiempo al auto de Doc. Y mil novecientos ochenta y cinco es el año en que empieza la película.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "VOLVER AL FUTURO",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el condensador de flujo",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "1985: el año de la peli",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h607.mp4"
+  },
+  {
+   "say": "Ahora, lo que no te cuentan: no es un DeLorean, y el truco de escribir mil novecientos ochenta y cinco para viajar en el tiempo es mentira. Y un consejo: si lo registrás, le cambian la patente. Sacale una foto antes.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "NO ES UN DeLOREAN",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el truco del 1985 es mentira",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "sacale foto antes",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h043.mp4"
+  },
+  {
+   "say": "Y ahora, decime la verdad: ¿cuántas de las nueve adivinaste? Y si conocés otra película escondida en GTA 6, contámela.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTAS ADIVINASTE?",
+     "y": 220,
+     "size": 110,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de 0 a 9",
+     "y": 380,
+     "size": 96,
+     "color": "white",
+     "at": 2.0,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "comentalo",
+     "y": 600,
+     "at": 4.5,
+     "size": 66
+    }
+   ],
+   "min": 6.0,
+   "chapter": "La pregunta final",
+   "clip": "h093.mp4"
+  },
+  {
+   "say": "Dejalo en los comentarios. Suscribite a Píxel Curioso: todos los días hay secretos nuevos de GTA.",
+   "els": [
+    {
+     "type": "text",
+     "t": "DEJÁ TU RESPUESTA",
+     "y": 260,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "EN LOS COMENTARIOS",
+     "y": 460,
+     "at": 1.5,
+     "size": 70
+    },
+    {
+     "type": "text",
+     "t": "PIXEL CURIOSO · suscribite",
+     "y": 650,
+     "size": 68,
+     "color": "white",
+     "at": 4.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h173.mp4"
+  }
+ ]
+}

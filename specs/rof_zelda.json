@@ -1,0 +1,122 @@
+{
+ "slug": "pixel_curioso_rof_zelda_1998",
+ "bg_tags": [
+  "noche",
+  "skyline",
+  "deportivo"
+ ],
+ "scenes": [
+  {
+   "say": "¿Real o falso? Esta noche, GTA 6 compite contra un juego de mil novecientos noventa y ocho.",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 420,
+     "size": 100,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "VS UN JUEGO",
+     "y": 590,
+     "size": 140,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DE 1998",
+     "y": 760,
+     "size": 180,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ],
+   "clip": "c337.mp4"
+  },
+  {
+   "say": "Real, a medias. Es el Zelda de la ocarina: salió en el noventa y ocho, y este año volvió en versión nueva.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "pop",
+     "t": "REAL… A MEDIAS",
+     "y": 380,
+     "at": 0.1,
+     "size": 96
+    },
+    {
+     "type": "timeline",
+     "items": [
+      [
+       "1998",
+       "original"
+      ],
+      [
+       "2026",
+       "versión nueva"
+      ],
+      [
+       "HOY",
+       "premios"
+      ]
+     ],
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "say": "Y pelean por el juego del año. GTA 6 tiene ocho nominaciones. Zelda, cuatro.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "Nominaciones",
+     "a": {
+      "label": "GTA VI",
+      "val": "8",
+      "sub": "premios"
+     },
+     "b": {
+      "label": "Zelda",
+      "val": "4",
+      "sub": "premios"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "¿Quién gana esta noche? Comentá: ¿GTA o Zelda?",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿QUIÉN GANA?",
+     "y": 480,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "GTA o ZELDA",
+     "y": 650,
+     "size": 90,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "slug": "pixel_curioso_rof_cartas_panini",
+ "bg_tags": [
+  "playa",
+  "muelle",
+  "atardecer"
+ ],
+ "scenes": [
+  {
+   "say": "¿Real o falso? GTA 6 tiene sus propias cartas Panini.",
+   "cd": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 440,
+     "size": 116,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 tiene sus propias",
+     "y": 600,
+     "size": 72,
+     "color": "white",
+     "at": 0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "CARTAS PANINI",
+     "y": 720,
+     "size": 110,
+     "color": "teal",
+     "at": 0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Real. Panini y Rockstar las anunciaron, y salen este diciembre en Estados Unidos.",
+   "els": [
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 440,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "Panini × Rockstar",
+     "y": 620,
+     "size": 86,
+     "color": "orange",
+     "at": 1.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "diciembre · en EE. UU.",
+     "y": 730,
+     "size": 66,
+     "color": "white",
+     "at": 2.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Están basadas en las cartas de deportes que se coleccionan dentro del juego.",
+   "els": [
+    {
+     "type": "text",
+     "t": "COPIAN LAS CARTAS",
+     "y": 450,
+     "size": 88,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "que coleccionás",
+     "y": 600,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "DENTRO DEL JUEGO",
+     "y": 720,
+     "size": 96,
+     "color": "orange",
+     "at": 2.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Y hay una carta de oro que es única. Existe una sola.",
+   "els": [
+    {
+     "type": "text",
+     "t": "CARTA DE ORO",
+     "y": 450,
+     "size": 110,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "1 DE 1",
+     "y": 640,
+     "at": 1.4,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "t": "existe una sola",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 2.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "¿Las coleccionarías? Comentá sí o no.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿LAS COLECCIONARÍAS?",
+     "y": 470,
+     "size": 92,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentá sí o no",
+     "y": 630,
+     "size": 66,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

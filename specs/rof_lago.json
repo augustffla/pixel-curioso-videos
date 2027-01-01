@@ -1,0 +1,141 @@
+{
+ "slug": "pixel_curioso_rof_vaciar_lago",
+ "bg_tags": [
+  "agua",
+  "nadar",
+  "avion"
+ ],
+ "scenes": [
+  {
+   "say": "¿Real o falso? En GTA 6 podés vaciar un lago entero.",
+   "cd": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 420,
+     "size": 104,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "VACIAR",
+     "y": 590,
+     "size": 170,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "UN LAGO ENTERO",
+     "y": 750,
+     "size": 120,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    }
+   ],
+   "clip": "c466.mp4"
+  },
+  {
+   "say": "Real. Entrás por el techo de la represa, bajás el agua al mínimo, y en unos días del juego, el lago se seca.",
+   "els": [
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 440,
+     "at": 0.1,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "t": "AGUA AL MÍNIMO",
+     "y": 620,
+     "size": 96,
+     "color": "white",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "5 a 7 días del juego",
+     "y": 760,
+     "size": 70,
+     "color": "teal",
+     "at": 4.0,
+     "font": "bold"
+    }
+   ],
+   "clip": "c470.mp4"
+  },
+  {
+   "say": "Y en el fondo aparecen un auto hundido, un sombrero... y un meteorito.",
+   "els": [
+    {
+     "type": "text",
+     "t": "EN EL FONDO:",
+     "y": 440,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "un auto hundido",
+     "y": 600,
+     "size": 80,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "un sombrero",
+     "y": 700,
+     "size": 80,
+     "color": "teal",
+     "at": 2.2,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "¡UN METEORITO!",
+     "y": 840,
+     "size": 110,
+     "color": "orange",
+     "at": 3.4,
+     "font": "black"
+    }
+   ],
+   "clip": "c463.mp4"
+  },
+  {
+   "say": "¿Vos qué buscarías en el fondo del lago? Comentá.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿QUÉ BUSCARÍAS?",
+     "y": 470,
+     "size": 112,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentá",
+     "y": 630,
+     "size": 66,
+     "color": "white",
+     "at": 0.6,
+     "font": "bold"
+    }
+   ],
+   "clip": "c333.mp4"
+  }
+ ]
+}

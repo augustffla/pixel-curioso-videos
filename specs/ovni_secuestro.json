@@ -1,0 +1,170 @@
+{
+ "slug": "pixel_curioso_ovni_secuestro",
+ "bg_tags": [
+  "noche",
+  "naturaleza"
+ ],
+ "scenes": [
+  {
+   "say": "GTA 6 tiene un ovni. Pero primero te tiene que secuestrar.",
+   "noauto": true,
+   "clip": "c351.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "GTA 6 TIENE",
+     "y": 440,
+     "size": 120,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "UN OVNI",
+     "y": 630,
+     "size": 190,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "PERO...",
+     "y": 810,
+     "size": 130,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "De noche, en el campo, aparece un auto abandonado con las puertas abiertas. Seguís un rastro de ropa, y el ovni te lleva.",
+   "noauto": true,
+   "clip": "c398.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "DE NOCHE",
+     "y": 450,
+     "size": 120,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "AUTO ABANDONADO",
+     "y": 620,
+     "size": 100,
+     "color": "teal",
+     "at": 1.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Y TE LLEVA",
+     "y": 790,
+     "size": 130,
+     "color": "orange",
+     "at": 4.2,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Te despertás tres días después. Soñás con un código, y ese código abre un búnker escondido en el pantano.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "timeline",
+     "items": [
+      [
+       "1",
+       "Ovni"
+      ],
+      [
+       "2",
+       "Sueño"
+      ],
+      [
+       "3",
+       "Búnker"
+      ]
+     ],
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Adentro hay un extraterrestre. Si lo salvás, te deja más vida y más aguante, para siempre.",
+   "noauto": true,
+   "clip": "c473.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "UN EXTRATERRESTRE",
+     "y": 450,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "SI LO SALVÁS",
+     "y": 620,
+     "size": 120,
+     "color": "teal",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "+VIDA",
+     "y": 790,
+     "size": 150,
+     "color": "orange",
+     "at": 2.6,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "¿Vos lo salvarías, o lo dejarías ahí? Comentá.",
+   "noauto": true,
+   "clip": "c349.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿LO",
+     "y": 470,
+     "size": 140,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "SALVARÍAS?",
+     "y": 640,
+     "size": 140,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentá",
+     "y": 800,
+     "size": 70,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

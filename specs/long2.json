@@ -1,0 +1,1242 @@
+{
+ "slug": "pixel_curioso_real_o_falso_16",
+ "bg_tags": [
+  "manejo",
+  "ciudad",
+  "atardecer",
+  "agua"
+ ],
+ "scenes": [
+  {
+   "say": "Dieciséis datos de GTA 6. Algunos son reales y otros son mentira. Si acertás los dieciséis, sos un experto de verdad.",
+   "els": [
+    {
+     "type": "text",
+     "t": "16 DATOS DE GTA 6",
+     "y": 260,
+     "size": 130,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 430,
+     "size": 110,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿ACERTÁS LOS 16?",
+     "y": 640,
+     "at": 4.5,
+     "size": 64
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Las reglas son simples. Te digo el dato, tenés tres segundos para pensar, y después la respuesta. Anotá cuántas acertás.",
+   "els": [
+    {
+     "type": "text",
+     "t": "LAS REGLAS",
+     "y": 220,
+     "size": 90,
+     "color": "dim",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "1 · escuchás el dato",
+     "y": 370,
+     "size": 70,
+     "color": "white",
+     "at": 2.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "2 · tres segundos para pensar",
+     "y": 470,
+     "size": 70,
+     "color": "white",
+     "at": 4.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "3 · anotá tus aciertos",
+     "y": 570,
+     "size": 70,
+     "color": "teal",
+     "at": 6.5,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Dato 1. El primer tráiler de GTA 6 tuvo más de noventa millones de vistas en sus primeras veinticuatro horas. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 1 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "El primer tráiler tuvo +90",
+     "y": 270,
+     "size": 86,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "millones de vistas en 24 horas",
+     "y": 390,
+     "size": 86,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 580,
+     "at": 2.0,
+     "size": 64
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Real. Superó los noventa millones en un día y se llevó el récord Guinness del videojuego más visto en veinticuatro horas.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 1 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.2,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "t": "+90 millones en 24 horas",
+     "y": 470,
+     "size": 84,
+     "color": "teal",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Récord Guinness",
+     "y": 590,
+     "size": 60,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5
+  },
+  {
+   "say": "Dato 2. GTA 6 tiene un solo protagonista. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 2 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 tiene un solo protagonista",
+     "y": 320,
+     "size": 90,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 580,
+     "at": 2.0,
+     "size": 64
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Falso. Tiene dos protagonistas: Yéison y Lucía.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 2 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 260,
+     "at": 0.2,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "t": "Son dos protagonistas",
+     "y": 470,
+     "size": 84,
+     "color": "orange",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Jason y Lucía",
+     "y": 590,
+     "size": 60,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5
+  },
+  {
+   "say": "Dato 3. GTA 6 transcurre en Los Santos. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 3 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 transcurre en Los Santos",
+     "y": 320,
+     "size": 90,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 580,
+     "at": 2.0,
+     "size": 64
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Falso. Transcurre en Váis Síti, dentro del estado ficticio de Leonida.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 3 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 260,
+     "at": 0.2,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "t": "Transcurre en Vice City",
+     "y": 470,
+     "size": 84,
+     "color": "orange",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "estado de Leonida",
+     "y": 590,
+     "size": 60,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5
+  },
+  {
+   "say": "Dato 4. GTA 6 tiene caimanes en sus pantanos. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 4 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "En GTA 6 hay caimanes",
+     "y": 320,
+     "size": 90,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 580,
+     "at": 2.0,
+     "size": 64
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Real. Leonida está inspirada en Florida, y los pantanos tienen caimanes.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 4 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.2,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "t": "Sí, hay caimanes",
+     "y": 470,
+     "size": 84,
+     "color": "teal",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "como en los pantanos de Florida",
+     "y": 590,
+     "size": 60,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5
+  },
+  {
+   "say": "Dato 5. GTA 6 salió el mismo día en PC. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 5 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 salió el mismo día en PC",
+     "y": 320,
+     "size": 90,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 580,
+     "at": 2.0,
+     "size": 64
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Falso. Salió solo en Pléistéishon cinco y Équis Box Series. La versión de PC llega más adelante.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 5 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 260,
+     "at": 0.2,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "t": "Solo PS5 y Xbox Series",
+     "y": 470,
+     "size": 84,
+     "color": "orange",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "PC llega más adelante",
+     "y": 590,
+     "size": 60,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5,
+   "clip": "h029.mp4"
+  },
+  {
+   "say": "Dato 6. Váis Síti está inspirada en Miami. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 6 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Vice City está inspirada en Miami",
+     "y": 320,
+     "size": 90,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 580,
+     "at": 2.0,
+     "size": 64
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Real. Las playas, los neones y los puentes están inspirados en Miami.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 6 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.2,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "t": "Inspirada en Miami",
+     "y": 470,
+     "size": 84,
+     "color": "teal",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "playas, neones y puentes",
+     "y": 590,
+     "size": 60,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5
+  },
+  {
+   "say": "Dato 7. La edición estándar de GTA 6 cuesta cincuenta y nueve con noventa y nueve dólares. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 7 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "La edición estándar cuesta US$ 59,99",
+     "y": 320,
+     "size": 90,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 580,
+     "at": 2.0,
+     "size": 64
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Falso. Cuesta setenta y nueve con noventa y nueve. Veinte dólares más.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 7 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 260,
+     "at": 0.2,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "t": "Cuesta US$ 79,99",
+     "y": 470,
+     "size": 84,
+     "color": "orange",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "veinte dólares más",
+     "y": 590,
+     "size": 60,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5
+  },
+  {
+   "say": "Dato 8. GTA 5 ganó más plata que cualquier película de la historia. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 8 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA 5 ganó más plata",
+     "y": 270,
+     "size": 86,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "que cualquier película",
+     "y": 390,
+     "size": 86,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 580,
+     "at": 2.0,
+     "size": 64
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Real. Para dos mil dieciocho ya había generado unos seis mil millones de dólares. Ninguna película llegó a tanto.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 8 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.2,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "t": "≈ US$ 6.000 millones",
+     "y": 470,
+     "size": 84,
+     "color": "teal",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "más que cualquier película",
+     "y": 590,
+     "size": 60,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5
+  },
+  {
+   "say": "Vamos por la mitad. ¿Cuántas llevás? Acordate del número, que al final te digo qué nivel tenés.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MITAD DEL CAMINO",
+     "y": 260,
+     "size": 110,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántas llevás?",
+     "y": 430,
+     "size": 80,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Dato 9. El primer tráiler de GTA 6 salió en dos mil veintidós. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 9 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "El primer tráiler salió en 2022",
+     "y": 320,
+     "size": 90,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 580,
+     "at": 2.0,
+     "size": 64
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Falso. Salió en diciembre de dos mil veintitrés.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 9 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 260,
+     "at": 0.2,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "t": "Salió en diciembre de 2023",
+     "y": 470,
+     "size": 84,
+     "color": "orange",
+     "at": 1.4,
+     "font": "black"
+    }
+   ],
+   "min": 5.5
+  },
+  {
+   "say": "Dato 10. GTA 5 vendió más de doscientos treinta millones de copias. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 10 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA 5 vendió +230 millones de copias",
+     "y": 320,
+     "size": 90,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 580,
+     "at": 2.0,
+     "size": 64
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Real. Es uno de los videojuegos más vendidos de todos los tiempos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 10 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.2,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "t": "+230 millones de copias",
+     "y": 470,
+     "size": 84,
+     "color": "teal",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de los más vendidos de la historia",
+     "y": 590,
+     "size": 60,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5
+  },
+  {
+   "say": "Dato 11. Entre GTA 5 y GTA 6 pasaron diez años. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 11 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Entre GTA 5 y GTA 6 pasaron 10 años",
+     "y": 320,
+     "size": 90,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 580,
+     "at": 2.0,
+     "size": 64
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Falso. Pasaron trece años y dos meses: de septiembre de dos mil trece a noviembre de dos mil veintiséis.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 11 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 260,
+     "at": 0.2,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "t": "Fueron 13 años y 2 meses",
+     "y": 470,
+     "size": 84,
+     "color": "orange",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "sept. 2013 → nov. 2026",
+     "y": 590,
+     "size": 60,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5
+  },
+  {
+   "say": "Dato 12. Antes de salir, los videos de GTA 6 ya sumaban cuarenta mil millones de vistas en YouTube. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 12 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Antes de salir, 40.000",
+     "y": 270,
+     "size": 86,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "millones de vistas en YouTube",
+     "y": 390,
+     "size": 86,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 580,
+     "at": 2.0,
+     "size": 64
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Real. Son unas cinco vistas por cada persona del planeta.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 12 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.2,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "t": "40.000 millones de vistas",
+     "y": 470,
+     "size": 84,
+     "color": "teal",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "≈ 5 por persona en el planeta",
+     "y": 590,
+     "size": 60,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5
+  },
+  {
+   "say": "Dato 13. La edición más completa de GTA 6 cuesta cincuenta dólares más que la estándar. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 13 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "La edición más completa",
+     "y": 270,
+     "size": 86,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "cuesta US$ 50 más",
+     "y": 390,
+     "size": 86,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 580,
+     "at": 2.0,
+     "size": 64
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Falso. La diferencia es de veinte dólares.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 13 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 260,
+     "at": 0.2,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "t": "La diferencia es de US$ 20",
+     "y": 470,
+     "size": 84,
+     "color": "orange",
+     "at": 1.4,
+     "font": "black"
+    }
+   ],
+   "min": 5.5
+  },
+  {
+   "say": "Dato 14. En Argentina, con impuestos, GTA 6 cuesta casi noventa y siete dólares. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 14 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "En Argentina cuesta casi US$ 97",
+     "y": 320,
+     "size": 90,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 580,
+     "at": 2.0,
+     "size": 64
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Real. Con impuestos, la edición estándar queda en noventa y seis con setenta y nueve dólares.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 14 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.2,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "t": "US$ 96,79 con impuestos",
+     "y": 470,
+     "size": 84,
+     "color": "teal",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de los más caros del mundo",
+     "y": 590,
+     "size": 60,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5
+  },
+  {
+   "say": "Dato 15. En dos mil veintiséis, Sony subió el precio de la Pléistéishon cinco por la falta de chips de memoria. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 15 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Sony subió la PS5 por la",
+     "y": 270,
+     "size": 86,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "falta de chips de memoria",
+     "y": 390,
+     "size": 86,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 580,
+     "at": 2.0,
+     "size": 64
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Real. La falta de chips de memoria también encareció celulares y computadoras.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 15 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.2,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "t": "Faltan chips de memoria",
+     "y": 470,
+     "size": 84,
+     "color": "teal",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "también suben celulares y PC",
+     "y": 590,
+     "size": 60,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5
+  },
+  {
+   "say": "Dato 16. GTA 6 es el videojuego más caro de la historia. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 16 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 es el videojuego",
+     "y": 270,
+     "size": 86,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "más caro de la historia",
+     "y": 390,
+     "size": 86,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 580,
+     "at": 2.0,
+     "size": 64
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Real, según las estimaciones. Su presupuesto se calcula en más de mil millones de dólares.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO 16 DE 16",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.2,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "t": "+US$ 1.000 millones",
+     "y": 470,
+     "size": 84,
+     "color": "teal",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "presupuesto estimado",
+     "y": 590,
+     "size": 60,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5
+  },
+  {
+   "say": "Terminamos. Si acertaste menos de seis, todavía te falta jugar. De seis a once, sabés bastante. Y de doce a dieciséis, sos un experto en GTA 6.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTAS ACERTASTE?",
+     "y": 180,
+     "size": 90,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "0 a 5 · te falta jugar",
+     "y": 340,
+     "size": 70,
+     "color": "dim",
+     "at": 2.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "6 a 11 · sabés bastante",
+     "y": 450,
+     "size": 70,
+     "color": "teal",
+     "at": 5.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "12 a 16 · EXPERTO",
+     "y": 570,
+     "size": 90,
+     "color": "orange",
+     "at": 7.5,
+     "font": "black"
+    }
+   ],
+   "min": 6.0
+  },
+  {
+   "say": "Dejá tu puntaje en los comentarios. Y si te gustó, suscribite a Pixel Curioso: todos los días hay datos nuevos de GTA 6.",
+   "els": [
+    {
+     "type": "text",
+     "t": "DEJÁ TU PUNTAJE",
+     "y": 260,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "EN LOS COMENTARIOS",
+     "y": 450,
+     "at": 1.5,
+     "size": 64
+    },
+    {
+     "type": "text",
+     "t": "PIXEL CURIOSO · suscribite",
+     "y": 640,
+     "size": 64,
+     "color": "white",
+     "at": 4.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0
+  }
+ ]
+}

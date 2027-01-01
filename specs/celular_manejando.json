@@ -1,0 +1,137 @@
+{
+ "slug": "pixel_curioso_celular_manejando",
+ "bg_tags": [
+  "manejo",
+  "deportivo"
+ ],
+ "scenes": [
+  {
+   "say": "En la Florida de GTA 6, podés manejar hablando por celular, con el celular en la mano.",
+   "noauto": true,
+   "clip": "c226.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "CELULAR",
+     "y": 440,
+     "size": 190,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN LA MANO",
+     "y": 630,
+     "size": 130,
+     "color": "white",
+     "at": 0.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "manejando, en la Florida de GTA 6",
+     "y": 790,
+     "size": 60,
+     "color": "white",
+     "at": 0.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Lo que no podés es escribir mensajes. Y cerca de escuelas y de obras, tampoco en la mano.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "MANEJANDO EN FLORIDA",
+     "a": {
+      "label": "Hablar",
+      "val": "SÍ",
+      "sub": "en la mano"
+     },
+     "b": {
+      "label": "Mensajes",
+      "val": "NO",
+      "sub": "nunca"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "En Uruguay, en Argentina, en Chile y en España, con el celular en la mano te multan. Solo manos libres.",
+   "noauto": true,
+   "clip": "c861.mp4",
+   "els": [
+    {
+     "type": "flag",
+     "codes": [
+      "uy",
+      "ar",
+      "cl",
+      "es"
+     ],
+     "at": 0.3,
+     "x": 540,
+     "y": 430,
+     "w": 200
+    },
+    {
+     "type": "text",
+     "t": "TE MULTAN",
+     "y": 680,
+     "size": 140,
+     "color": "teal",
+     "at": 1.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "SOLO MANOS LIBRES",
+     "y": 850,
+     "size": 96,
+     "color": "orange",
+     "at": 3.2,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Ojo: mejor no lo uses. ¿Y en tu país, te multan? Decime de dónde sos.",
+   "noauto": true,
+   "clip": "c224.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿TE MULTAN?",
+     "y": 640,
+     "size": 120,
+     "color": "orange",
+     "at": 1.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 2.4,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

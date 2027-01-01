@@ -1,0 +1,1342 @@
+{
+ "slug": "pixel_curioso_8_secretos_messi",
+ "bg_tags": [
+  "ciudad",
+  "noche",
+  "playa",
+  "casas"
+ ],
+ "scenes": [
+  {
+   "say": "Ocho secretos de GTA 6 que casi nadie encontró. En el número dos aparece Messi. Y el número uno es un videojuego entero, escondido adentro de GTA 6.",
+   "els": [
+    {
+     "type": "text",
+     "t": "8 SECRETOS",
+     "y": 250,
+     "size": 170,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "que casi nadie vio",
+     "y": 420,
+     "size": 96,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "el #2: Messi",
+     "y": 610,
+     "at": 3.4,
+     "size": 64
+    },
+    {
+     "type": "pop",
+     "t": "el #1: un juego entero",
+     "y": 760,
+     "at": 5.6,
+     "size": 60
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Intro",
+   "clip": "h388.mp4"
+  },
+  {
+   "say": "Contá cuántos conocías. Si sabés más de cuatro, sos de los que exploran todo el mapa.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTOS CONOCÉS?",
+     "y": 300,
+     "size": 110,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "contalos",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "más de 4 = explorador",
+     "y": 660,
+     "at": 3.5,
+     "size": 60
+    }
+   ],
+   "min": 5.0,
+   "clip": "h484.mp4"
+  },
+  {
+   "say": "Puesto ocho. La oficina más famosa de la tele.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#8",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA OFICINA",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#8 La oficina",
+   "clip": "h214.mp4"
+  },
+  {
+   "say": "En Váis Síti, al sur de Crosstown, justo antes del puente, hay una empresa de papel. Fijate el cartel: el nombre y la letra son iguales a los de una serie muy famosa.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA EMPRESA DE PAPEL",
+     "y": 280,
+     "size": 100,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿de qué serie es?",
+     "y": 450,
+     "size": 76,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "cd": true,
+   "clip": "h513.mp4"
+  },
+  {
+   "say": "The Office. Se llama Gunther Griffin, y copia el cartel de Dunder Mifflin. No se puede entrar, pero arriba, en el techo, hay una cabina de teléfono amarilla con un poco de plata. Muchos pasan por al lado todos los días y nunca miran para arriba.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "THE OFFICE",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Gunther Griffin = Dunder Mifflin",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "plata en el techo",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h096.mp4"
+  },
+  {
+   "say": "Puesto siete. Las botellas.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#7",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LAS BOTELLAS",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#7 Las botellas",
+   "clip": "h090.mp4"
+  },
+  {
+   "say": "En unas islitas al oeste de Key Lento hay seis botellas tiradas en la arena. Cada una tiene un mensaje.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "6 BOTELLAS",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en islitas de Key Lento",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "con mensajes adentro",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h172.mp4"
+  },
+  {
+   "say": "Las seis botellas son del mismo autor. ¿Quién las tiró al mar?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUIÉN LAS TIRÓ?",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · un pirata",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · un hombre atrapado",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · Jason",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h607.mp4"
+  },
+  {
+   "say": "Las tiró un hombre que quedó atrapado en un barco, en algún lugar entre Váis Síti y Cuba. No dan premio, y el barco nadie lo encontró todavía. Es un misterio abierto.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN HOMBRE ATRAPADO",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "entre Vice City y Cuba",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "nadie encontró el barco",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h043.mp4"
+  },
+  {
+   "say": "Puesto seis. El contenedor amarillo.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#6",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL CONTENEDOR",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#6 El contenedor",
+   "clip": "h093.mp4"
+  },
+  {
+   "say": "En el puerto de Port Gellhorn hay un contenedor amarillo cerrado con candado. ¿Qué hay adentro?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN CONTENEDOR CON CANDADO",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · una lancha",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · un auto de 1950",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · plata",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h173.mp4"
+  },
+  {
+   "say": "Un auto de mil novecientos cincuenta, con llamas pintadas: un homenaje al Cuban Hermes de Váis Síti, el de dos mil dos. Para cortar el candado necesitás una herramienta que te dan más adelante en la historia. Y hay uno solo en todo el mapa: si lo vendés, no vuelve nunca más.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN AUTO DE 1950",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "homenaje a Vice City (2002)",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "hay uno solo",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h610.mp4"
+  },
+  {
+   "say": "Puesto cinco. El tritón.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#5",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL TRITÓN",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#5 El tritón",
+   "clip": "h463.mp4"
+  },
+  {
+   "say": "En una islita al oeste de Key Lento hay un hombre con cola de sirena. Es un influencer, y está filmando un video para sus seguidores.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN HOMBRE SIRENA",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "filmando para sus seguidores",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h742.mp4"
+  },
+  {
+   "say": "Si le hablás, te pide un favor. ¿Cuál?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "TE PIDE UN FAVOR",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · que lo filmes",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · que le mojes la cola",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · que lo lleves en lancha",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h806.mp4"
+  },
+  {
+   "say": "Que le mojes la cola con un rociador, para que no se le seque. Si lo hacés, tu personaje gana un poco de concentración para siempre. Ojo: no le pases por delante de la cámara, porque se enoja.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MOJALE LA COLA",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "+ concentración para siempre",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "no le tapes la cámara",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h275.mp4"
+  },
+  {
+   "say": "Vamos por la mitad. ¿Cuántos llevás? Si ya conocías los cuatro, felicitaciones. Pero ojo, que los que vienen son más raros todavía.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MITAD DEL CAMINO",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántos llevás?",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "ahora, los más raros",
+     "y": 660,
+     "at": 3.4,
+     "size": 60
+    }
+   ],
+   "min": 4.5,
+   "clip": "h521.mp4"
+  },
+  {
+   "say": "Puesto cuatro. El robot.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#4",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL ROBOT",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#4 El robot",
+   "clip": "h502.mp4"
+  },
+  {
+   "say": "En un depósito escondido, detrás de un taller, hay un robot doméstico. Si le hablás, te lee el manual de instrucciones. Si le disparás, no le pasa nada.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN ROBOT",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "no le hace nada un tiro",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h555.mp4"
+  },
+  {
+   "say": "Hay una sola forma de que te dé lo que tiene guardado. ¿Cuál?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿CÓMO SE ABRE?",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · un código",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · un gesto grosero",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · un abrazo",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h175.mp4"
+  },
+  {
+   "say": "Un gesto grosero con la mano. Le mostrás el dedo del medio, y se le abre el pecho. Adentro hay un reloj de lujo y plata. Rockstar escondió el premio detrás de la cosa más maleducada que podés hacer.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN GESTO GROSERO",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "y se le abre el pecho",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "un reloj de lujo",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h396.mp4"
+  },
+  {
+   "say": "Puesto tres. La vidente.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#3",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA VIDENTE",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#3 La vidente",
+   "clip": "h237.mp4"
+  },
+  {
+   "say": "En un estacionamiento de Grayson hay una vidente con una camioneta de colores. Te lee el aura gratis, y no pasa nada raro. Pero unos días después, te manda un mensaje: que vuelvas, y que vengas solo.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA VIDENTE",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "te lee el aura gratis",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "días después: «volvé solo»",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h146.mp4"
+  },
+  {
+   "say": "Cuando volvés y te sentás, pasa algo que casi ningún personaje de GTA hizo nunca. ¿Qué pasa?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ PASA?",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · te dice el futuro",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · te mira a vos",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · desaparece",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h378.mp4"
+  },
+  {
+   "say": "Volvés, te sentás, y según los que lo hicieron, en vez de mirar a tu personaje, mira a la cámara. O sea, a vos. Grita, se sube a la camioneta y se escapa. No da premio: solo el susto.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "TE MIRA A VOS",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "a la cámara, no al personaje",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "grita y se escapa",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h791.mp4"
+  },
+  {
+   "say": "Antes del podio, un dato: casi todos estos están en el mundo abierto. No hace falta avanzar mucho en la historia para buscarlos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "SIN SPOILERS",
+     "y": 300,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en el mundo abierto",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "buscalos cuando quieras",
+     "y": 660,
+     "at": 5.0,
+     "size": 60
+    }
+   ],
+   "min": 5.0,
+   "clip": "h174.mp4"
+  },
+  {
+   "say": "Puesto dos. La carta del diez.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#2",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA CARTA",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#2 La carta",
+   "clip": "h273.mp4"
+  },
+  {
+   "say": "En una casa de Capri, arriba, en un cuarto, al lado de la tele, hay una carta dorada de un jugador de fútbol. Es de un club de Váis Síti, con la camiseta celeste.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA CARTA DORADA",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Vice City Club de Fútbol",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "camiseta celeste",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h751.mp4"
+  },
+  {
+   "say": "El jugador se llama León Correo. ¿A quién te hace acordar?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "LEÓN CORREO",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · Messi",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · Cristiano",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · Neymar",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h206.mp4"
+  },
+  {
+   "say": "Los jugadores dicen que es Messi. León, por Leo, con el pelo largo y la vincha de cuando era chico. Rockstar no lo confirmó, pero es una de las cartas más buscadas.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿MESSI?",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "León = Leo",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "Rockstar no lo confirmó",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h837.mp4"
+  },
+  {
+   "say": "Y el puesto uno. El juego adentro del juego.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#1",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "UN JUEGO ENTERO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#1 El juego escondido",
+   "clip": "h118.mp4"
+  },
+  {
+   "say": "En la casa de Jason hay una consola. Al principio de la historia jugás un rato con un amigo. Pero después podés volver solo, y jugar un juego completo que se llama Tenebrae Lux.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "TENEBRAE LUX",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "un juego completo",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "en la consola de Jason",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h229.mp4"
+  },
+  {
+   "say": "Es una isla con un faro, en blanco y negro, llena de acertijos. Hay un búnker con un teléfono, y el número que tenés que marcar cambia en cada partida: no lo podés copiar de internet.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA ISLA Y UN FARO",
+     "y": 280,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en blanco y negro",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "la clave cambia en cada partida",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h851.mp4"
+  },
+  {
+   "say": "¿Y qué esconde esa isla, además de los acertijos?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ MÁS ESCONDE?",
+     "y": 280,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A · un arma",
+     "y": 420,
+     "size": 70,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "B · plata",
+     "y": 530,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "C · páginas secretas",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "cd_y": 820,
+   "clip": "h283.mp4"
+  },
+  {
+   "say": "Por la isla hay páginas escondidas que parecen llevar a un final secreto. Nadie confirmó todavía qué pasa si las encontrás todas. O sea: GTA 6 tiene un secreto adentro de otro juego, que todavía nadie resolvió.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿UN FINAL SECRETO?",
+     "y": 280,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "páginas escondidas",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "nadie lo resolvió",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h483.mp4"
+  },
+  {
+   "say": "Y ahora, decime la verdad: ¿cuántos de los ocho conocías? Y si encontraste las páginas de ese juego, contame qué pasa.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTOS CONOCÍAS?",
+     "y": 220,
+     "size": 110,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de 0 a 8",
+     "y": 380,
+     "size": 96,
+     "color": "white",
+     "at": 2.0,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "comentalo",
+     "y": 600,
+     "at": 4.5,
+     "size": 66
+    }
+   ],
+   "min": 6.0,
+   "chapter": "La pregunta final",
+   "clip": "h663.mp4"
+  },
+  {
+   "say": "Dejalo en los comentarios. Suscribite a Píxel Curioso: todos los días hay secretos nuevos de GTA.",
+   "els": [
+    {
+     "type": "text",
+     "t": "DEJÁ TU RESPUESTA",
+     "y": 260,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "EN LOS COMENTARIOS",
+     "y": 460,
+     "at": 1.5,
+     "size": 70
+    },
+    {
+     "type": "text",
+     "t": "PIXEL CURIOSO · suscribite",
+     "y": 650,
+     "size": 68,
+     "color": "white",
+     "at": 4.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h661.mp4"
+  }
+ ]
+}

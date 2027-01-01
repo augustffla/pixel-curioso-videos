@@ -1,0 +1,72 @@
+{
+ "bg_tags": [
+  "playa",
+  "atardecer",
+  "noche"
+ ],
+ "A": {
+  "lines": [
+   [
+    "¿DE QUÉ",
+    210,
+    "white"
+   ],
+   [
+    "PELI ES?",
+    210,
+    "orange"
+   ]
+  ],
+  "pills": [],
+  "bottom": [
+   "9 escondidas en GTA 6",
+   96,
+   "teal"
+  ]
+ },
+ "B": {
+  "lines": [
+   [
+    "FLX PWRD",
+    230,
+    "teal"
+   ],
+   [
+    "la patente secreta",
+    110,
+    "white"
+   ]
+  ],
+  "pills": [],
+  "bottom": [
+   "¿la reconocés?",
+   100,
+   "orange"
+  ]
+ },
+ "C": {
+  "lines": [
+   [
+    "¿CUÁNTAS",
+    220,
+    "pink"
+   ],
+   [
+    "ADIVINÁS?",
+    200,
+    "white"
+   ]
+  ],
+  "pills": [
+   [
+    "9",
+    "orange"
+   ]
+  ],
+  "bottom": [
+   "tenés 3 segundos",
+   100,
+   "teal"
+  ]
+ }
+}

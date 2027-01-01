@@ -1,0 +1,126 @@
+{
+ "slug": "pixel_curioso_pc_574_dias",
+ "bg_tags": [
+  "avion",
+  "deportivo",
+  "moto"
+ ],
+ "scenes": [
+  {
+   "say": "Si jugás en PC, GTA cinco te hizo esperar quinientos setenta y cuatro días.",
+   "els": [
+    {
+     "type": "text",
+     "t": "SI JUGÁS EN PC",
+     "y": 440,
+     "size": 100,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "574 DÍAS",
+     "y": 620,
+     "size": 170,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ],
+   "clip": "c336.mp4"
+  },
+  {
+   "say": "Pero esta semana, la empresa dueña de Rockstar borró más de siete mil versiones piratas para PC, y escribió que salían antes de su lanzamiento comercial.",
+   "els": [
+    {
+     "type": "count",
+     "to": 7000,
+     "y": 450,
+     "at": 0.3,
+     "suffix": "",
+     "prefix": "+",
+     "size": 140,
+     "color": "orange",
+     "dur": 1.4
+    },
+    {
+     "type": "text",
+     "t": "VERSIONES PIRATAS",
+     "y": 610,
+     "size": 84,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "\"antes de su",
+     "y": 760,
+     "size": 70,
+     "color": "teal",
+     "at": 4.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "lanzamiento comercial\"",
+     "y": 850,
+     "size": 70,
+     "color": "teal",
+     "at": 4.5,
+     "font": "bold"
+    }
+   ],
+   "clip": "c706.mp4"
+  },
+  {
+   "say": "Si tarda lo mismo que GTA cinco, llegaría a mitad de dos mil veintiocho. Es una estimación.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿MITAD DE 2028?",
+     "y": 460,
+     "size": 110,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "estimación",
+     "y": 620,
+     "size": 66,
+     "color": "dim",
+     "at": 2.5,
+     "font": "bold"
+    }
+   ],
+   "clip": "c612.mp4"
+  },
+  {
+   "say": "¿Vos lo esperás en PC, o ya lo jugás en consola? Comentá.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿PC O CONSOLA?",
+     "y": 470,
+     "size": 112,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentá",
+     "y": 630,
+     "size": 66,
+     "color": "white",
+     "at": 0.6,
+     "font": "bold"
+    }
+   ],
+   "clip": "c858.mp4"
+  }
+ ]
+}

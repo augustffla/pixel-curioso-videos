@@ -1,0 +1,162 @@
+{
+ "slug": "pixel_curioso_rof_fuente_juventud",
+ "bg_tags": [
+  "playa",
+  "naturaleza",
+  "agua",
+  "atardecer"
+ ],
+ "scenes": [
+  {
+   "say": "¿Real o falso? En GTA 6 hay una Fuente de la Juventud.",
+   "cd": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 440,
+     "size": 116,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "En GTA 6 hay una",
+     "y": 600,
+     "size": 72,
+     "color": "white",
+     "at": 0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "FUENTE DE LA JUVENTUD",
+     "y": 720,
+     "size": 90,
+     "color": "teal",
+     "at": 0,
+     "font": "black"
+    }
+   ],
+   "clip": "c466.mp4"
+  },
+  {
+   "say": "Real. Está en un parque de Capri, y la piedra dice: Fuente de la Eterna Juventud.",
+   "els": [
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 440,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "en un parque de Capri",
+     "y": 610,
+     "size": 72,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "\"FUENTE DE LA ETERNA JUVENTUD\"",
+     "y": 730,
+     "size": 62,
+     "color": "orange",
+     "at": 2.6,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Es un guiño a una leyenda de la Florida real: dicen que Ponce de León buscaba esa fuente.",
+   "els": [
+    {
+     "type": "text",
+     "t": "LA LEYENDA REAL",
+     "y": 450,
+     "size": 100,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Ponce de León",
+     "y": 610,
+     "size": 90,
+     "color": "orange",
+     "at": 1.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "buscaba esa fuente en Florida",
+     "y": 740,
+     "size": 62,
+     "color": "white",
+     "at": 2.6,
+     "font": "bold"
+    }
+   ],
+   "clip": "c567.mp4"
+  },
+  {
+   "say": "Pero los historiadores dicen que es un mito. En sus papeles, nunca menciona ninguna fuente.",
+   "els": [
+    {
+     "type": "pop",
+     "t": "¿MITO?",
+     "y": 450,
+     "at": 0.1,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "t": "en sus papeles",
+     "y": 620,
+     "size": 70,
+     "color": "white",
+     "at": 1.6,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "NUNCA LA MENCIONA",
+     "y": 730,
+     "size": 96,
+     "color": "orange",
+     "at": 2.6,
+     "font": "black"
+    }
+   ],
+   "clip": "c445.mp4"
+  },
+  {
+   "say": "¿Vos tomarías? Comentá sí o no.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿VOS TOMARÍAS?",
+     "y": 470,
+     "size": 110,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentá sí o no",
+     "y": 630,
+     "size": 66,
+     "color": "white",
+     "at": 0.6,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

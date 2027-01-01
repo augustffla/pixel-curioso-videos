@@ -1,0 +1,184 @@
+{
+ "slug": "pixel_curioso_gta6_precios_mundo",
+ "scenes": [
+  {
+   "say": "El mismo GTA 6 puede costar más del doble según el país donde lo compres. ¿Dónde sale más barato?",
+   "els": [
+    {
+     "type": "text",
+     "t": "EL MISMO GTA 6",
+     "y": 460,
+     "size": 100,
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "CUESTA MÁS DEL DOBLE",
+     "y": 590,
+     "size": 96,
+     "color": "teal",
+     "at": 0.7
+    },
+    {
+     "type": "text",
+     "t": "según dónde lo compres",
+     "y": 720,
+     "size": 64,
+     "font": "bold",
+     "at": 1.4
+    },
+    {
+     "type": "pop",
+     "t": "¿DÓNDE ES MÁS BARATO?",
+     "y": 900,
+     "size": 56,
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "say": "El precio oficial de la edición estándar es de setenta y nueve con noventa y nueve dólares.",
+   "els": [
+    {
+     "type": "text",
+     "t": "Precio oficial",
+     "y": 440,
+     "size": 64,
+     "font": "bold",
+     "color": "dim",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "edición estándar",
+     "y": 520,
+     "size": 64,
+     "font": "bold",
+     "color": "dim",
+     "at": 0.3
+    },
+    {
+     "type": "count",
+     "to": 79.99,
+     "dec": 2,
+     "prefix": "US$ ",
+     "y": 720,
+     "size": 160,
+     "color": "orange",
+     "at": 0.6,
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "say": "Pero en Corea del Sur sale unos cincuenta y ocho dólares. Y en Israel, unos ciento treinta y cuatro.",
+   "els": [
+    {
+     "type": "text",
+     "t": "PRECIO FINAL EN DÓLARES",
+     "y": 430,
+     "size": 72,
+     "at": 0.1
+    },
+    {
+     "type": "bar",
+     "label": "Corea del Sur",
+     "val": 58,
+     "max": 134,
+     "y": 560,
+     "color": "teal",
+     "prefix": "US$ ",
+     "at": 0.6
+    },
+    {
+     "type": "bar",
+     "label": "Estados Unidos (precio oficial)",
+     "val": 79.99,
+     "max": 134,
+     "dec": 2,
+     "y": 760,
+     "color": "orange",
+     "prefix": "US$ ",
+     "at": 1.6
+    },
+    {
+     "type": "bar",
+     "label": "Israel",
+     "val": 134,
+     "max": 134,
+     "y": 960,
+     "color": "pink",
+     "prefix": "US$ ",
+     "at": 3.2
+    }
+   ]
+  },
+  {
+   "say": "¿Y en Argentina? Con los impuestos termina en noventa y seis con setenta y nueve. Es el cuarto país más caro del mundo para comprarlo.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y ARGENTINA?",
+     "y": 440,
+     "size": 110,
+     "at": 0.1
+    },
+    {
+     "type": "count",
+     "to": 96.79,
+     "dec": 2,
+     "prefix": "US$ ",
+     "y": 640,
+     "size": 140,
+     "color": "orange",
+     "at": 0.8,
+     "dur": 2.0
+    },
+    {
+     "type": "text",
+     "t": "con impuestos, en PlayStation Store",
+     "y": 760,
+     "size": 50,
+     "font": "bold",
+     "color": "dim",
+     "at": 1.5
+    },
+    {
+     "type": "pop",
+     "t": "4.º MÁS CARO DEL MUNDO",
+     "y": 950,
+     "size": 60,
+     "at": 4.0
+    }
+   ]
+  },
+  {
+   "say": "¿Cuánto lo pagaste vos? Dejá tu país en los comentarios.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTO LO",
+     "y": 500,
+     "size": 110,
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "PAGASTE VOS?",
+     "y": 630,
+     "size": 120,
+     "color": "teal",
+     "at": 0.35
+    },
+    {
+     "type": "text",
+     "t": "Dejá tu país en los comentarios",
+     "y": 800,
+     "size": 58,
+     "font": "bold",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}

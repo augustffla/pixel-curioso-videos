@@ -1,0 +1,132 @@
+{
+ "slug": "pixel_curioso_rof_kraken",
+ "bg_tags": [
+  "agua",
+  "nadar",
+  "playa"
+ ],
+ "scenes": [
+  {
+   "say": "¿Real o falso? En el fondo del mar de GTA 6 hay un pulpo gigante.",
+   "noauto": true,
+   "clip": "c336.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 420,
+     "size": 100,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "UN PULPO",
+     "y": 590,
+     "size": 170,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "GIGANTE",
+     "y": 770,
+     "size": 150,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Real. Está abrazado a un barco hundido, en el mar de Váis Síti. Bajás buceando, y podés nadar por adentro de sus tentáculos.",
+   "noauto": true,
+   "clip": "c457.mp4",
+   "els": [
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 400,
+     "at": 0.1,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "t": "UN BARCO HUNDIDO",
+     "y": 600,
+     "size": 100,
+     "color": "white",
+     "at": 1.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Y SUS TENTÁCULOS",
+     "y": 770,
+     "size": 100,
+     "color": "orange",
+     "at": 4.2,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Y en el Caribe real hay uno parecido: un barco hundido a propósito, con un pulpo de metal de veinticuatro metros.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "EL PULPO",
+     "a": {
+      "label": "GTA 6",
+      "val": "Vice City",
+      "sub": "barco hundido"
+     },
+     "b": {
+      "label": "Caribe real",
+      "val": "24 m",
+      "sub": "pulpo de metal"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "¿Vos te animarías a bajar a verlo? Comentá.",
+   "noauto": true,
+   "clip": "c336.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿BAJARÍAS",
+     "y": 480,
+     "size": 140,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A VERLO?",
+     "y": 650,
+     "size": 140,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentá",
+     "y": 810,
+     "size": 70,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

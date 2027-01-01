@@ -1,0 +1,196 @@
+{
+ "slug": "pixel_curioso_33mil_personajes",
+ "bg_tags": [
+  "calle",
+  "caminar",
+  "barrio",
+  "negocios"
+ ],
+ "scenes": [
+  {
+   "say": "Si saludaras a un personaje distinto de GTA 6 por día, tardarías más de noventa años en conocerlos a todos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "1 PERSONAJE POR DÍA",
+     "y": 440,
+     "size": 92,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "TARDÁS",
+     "y": 590,
+     "size": 80,
+     "color": "teal",
+     "at": 0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "+90 AÑOS",
+     "y": 740,
+     "size": 150,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ],
+   "clip": "c551.mp4"
+  },
+  {
+   "say": "Porque GTA 6 tiene más de treinta y tres mil personajes únicos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "PERSONAJES ÚNICOS",
+     "y": 440,
+     "size": 88,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 33000,
+     "y": 630,
+     "at": 0.6,
+     "suffix": "",
+     "prefix": "+",
+     "size": 160,
+     "color": "orange",
+     "dur": 1.4
+    }
+   ],
+   "clip": "c734.mp4"
+  },
+  {
+   "say": "Y uno de sus creadores dijo esto: no hay personajes de fondo. Cada uno es el protagonista de su propia historia.",
+   "els": [
+    {
+     "type": "pop",
+     "t": "\"NO HAY PERSONAJES",
+     "y": 470,
+     "at": 0.3,
+     "size": 84
+    },
+    {
+     "type": "pop",
+     "t": "DE FONDO\"",
+     "y": 590,
+     "at": 0.9,
+     "size": 84
+    },
+    {
+     "type": "text",
+     "t": "cada uno tiene su propia historia",
+     "y": 760,
+     "size": 58,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Además, hay más de mil edificios en los que podés entrar, y más de cien bares.",
+   "els": [
+    {
+     "type": "count",
+     "to": 1000,
+     "y": 440,
+     "at": 0.4,
+     "suffix": " EDIFICIOS",
+     "prefix": "+",
+     "size": 110,
+     "color": "orange",
+     "dur": 1.4
+    },
+    {
+     "type": "text",
+     "t": "en los que podés entrar",
+     "y": 580,
+     "size": 62,
+     "color": "white",
+     "at": 1.6,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "+100 BARES",
+     "y": 730,
+     "size": 110,
+     "color": "teal",
+     "at": 3.4,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Si entraras a un edificio distinto por día, tardarías casi tres años.",
+   "els": [
+    {
+     "type": "text",
+     "t": "1 EDIFICIO POR DÍA",
+     "y": 450,
+     "size": 92,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "CASI 3 AÑOS",
+     "y": 640,
+     "size": 130,
+     "color": "orange",
+     "at": 1.6,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "¿Cuál es el personaje más raro que te cruzaste? Comentá.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y VOS?",
+     "y": 450,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿el personaje más raro",
+     "y": 610,
+     "size": 70,
+     "color": "white",
+     "at": 0.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "que te cruzaste?",
+     "y": 700,
+     "size": 70,
+     "color": "white",
+     "at": 0.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "comentá",
+     "y": 810,
+     "size": 62,
+     "color": "dim",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

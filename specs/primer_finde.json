@@ -1,0 +1,206 @@
+{
+ "slug": "pixel_curioso_primer_finde_record",
+ "bg_tags": [
+  "ciudad",
+  "skyline",
+  "autopista"
+ ],
+ "scenes": [
+  {
+   "say": "Si jugaste GTA 6 el primer fin de semana, sos parte de un récord.",
+   "els": [
+    {
+     "type": "text",
+     "t": "SI JUGASTE GTA 6",
+     "y": 440,
+     "size": 104,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el primer fin de semana",
+     "y": 590,
+     "size": 70,
+     "color": "white",
+     "at": 0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "SOS PARTE DE UN RÉCORD",
+     "y": 720,
+     "size": 84,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Solo en Pléistéishon cinco, jugaron más de treinta y nueve millones de personas.",
+   "els": [
+    {
+     "type": "text",
+     "t": "SOLO EN PS5",
+     "y": 440,
+     "size": 90,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 39,
+     "y": 620,
+     "at": 0.7,
+     "suffix": " MILLONES",
+     "prefix": "+",
+     "size": 130,
+     "color": "orange",
+     "dur": 1.4
+    },
+    {
+     "type": "text",
+     "t": "de jugadores",
+     "y": 770,
+     "size": 62,
+     "color": "white",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Es más gente que todo Perú.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MÁS QUE",
+     "y": 450,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "TODO PERÚ",
+     "y": 620,
+     "at": 0.5,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "Perú: ≈ 34 millones",
+     "y": 800,
+     "size": 58,
+     "color": "dim",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Entre todos, jugaron seiscientos ochenta y tres millones de horas. Eso es casi ochenta mil años.",
+   "els": [
+    {
+     "type": "count",
+     "to": 683,
+     "y": 450,
+     "at": 0.3,
+     "suffix": " M DE HORAS",
+     "prefix": "",
+     "size": 110,
+     "color": "orange",
+     "dur": 1.4
+    },
+    {
+     "type": "text",
+     "t": "= casi",
+     "y": 610,
+     "size": 66,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "80.000 AÑOS",
+     "y": 740,
+     "size": 130,
+     "color": "orange",
+     "at": 3.4,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "En promedio, cada jugador le dio más de diecisiete horas, en solo unos días.",
+   "els": [
+    {
+     "type": "text",
+     "t": "PROMEDIO POR JUGADOR",
+     "y": 440,
+     "size": 74,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 17,
+     "y": 620,
+     "at": 0.8,
+     "suffix": " HORAS",
+     "prefix": "+",
+     "size": 150,
+     "color": "orange",
+     "dur": 1.4
+    },
+    {
+     "type": "text",
+     "t": "en solo unos días",
+     "y": 780,
+     "size": 62,
+     "color": "white",
+     "at": 2.2,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "¿Y vos, cuántas horas le diste? Comentá.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y VOS?",
+     "y": 460,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántas horas le diste?",
+     "y": 630,
+     "size": 70,
+     "color": "white",
+     "at": 0.6,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "comentá",
+     "y": 740,
+     "size": 64,
+     "color": "dim",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

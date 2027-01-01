@@ -1,0 +1,131 @@
+{
+ "slug": "pixel_curioso_teaser_ps5",
+ "bg_tags": [
+  "deportivo",
+  "autopista"
+ ],
+ "scenes": [
+  {
+   "say": "¿Por qué la Pléistéishon cinco está más cara? Este dato tiene la respuesta.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿POR QUÉ LA PS5",
+     "y": 470,
+     "size": 100,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ESTÁ MÁS CARA?",
+     "y": 600,
+     "size": 76,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 800,
+     "at": 2.2,
+     "size": 62
+    }
+   ]
+  },
+  {
+   "say": "En dos mil veintiséis, Sony subió el precio de la Pléistéishon cinco por la falta de chips de memoria. ¿Real o falso? Pensalo.",
+   "min": 6.0,
+   "els": [
+    {
+     "type": "text",
+     "t": "Sony subió la PS5 por la",
+     "y": 540,
+     "size": 78,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "falta de chips de memoria",
+     "y": 650,
+     "size": 78,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿REAL O FALSO?",
+     "y": 840,
+     "at": 2.5,
+     "size": 62
+    }
+   ]
+  },
+  {
+   "say": "Real. Y la falta de chips también encareció celulares y computadoras.",
+   "els": [
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 450,
+     "at": 0.2,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "FALTAN CHIPS",
+     "y": 660,
+     "size": 84,
+     "color": "teal",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "también suben celulares y PC",
+     "y": 780,
+     "size": 58,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Este es uno de los dieciséis datos del video completo en el canal. ¿Te animás con los otros quince?",
+   "min": 5.0,
+   "els": [
+    {
+     "type": "text",
+     "t": "1 DE 16 DATOS",
+     "y": 470,
+     "size": 110,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el video completo está en el canal",
+     "y": 620,
+     "size": 58,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "¿TE ANIMÁS CON LOS OTROS 15?",
+     "y": 820,
+     "at": 4.0,
+     "size": 48
+    }
+   ]
+  }
+ ]
+}

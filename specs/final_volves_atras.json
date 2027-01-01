@@ -1,0 +1,131 @@
+{
+ "slug": "pixel_curioso_final_volves_atras",
+ "bg_tags": [
+  "playa",
+  "atardecer"
+ ],
+ "scenes": [
+  {
+   "say": "Si terminás GTA 6, el juego te manda para atrás.",
+   "noauto": true,
+   "clip": "c224.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "TERMINÁS",
+     "y": 430,
+     "size": 150,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Y VOLVÉS",
+     "y": 600,
+     "size": 150,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ATRÁS",
+     "y": 770,
+     "size": 150,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Volvés al momento justo antes de la última misión.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "timeline",
+     "items": [
+      [
+       "1",
+       "Empezás"
+      ],
+      [
+       "2",
+       "Antes del final"
+      ],
+      [
+       "3",
+       "Final"
+      ]
+     ],
+     "at": 0.2
+    },
+    {
+     "type": "pop",
+     "t": "VOLVÉS AL 2",
+     "y": 1380,
+     "at": 1.6,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "say": "Y te quedás con la plata, los autos y las armas. Pero ojo: no podés repetir las misiones.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "DESPUÉS DEL FINAL",
+     "a": {
+      "label": "Plata y autos",
+      "val": "SÍ",
+      "sub": "te los quedás"
+     },
+     "b": {
+      "label": "Repetir misiones",
+      "val": "NO",
+      "sub": "no hay menú"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "¿Ya lo terminaste, o lo estás estirando? Comentá.",
+   "noauto": true,
+   "clip": "c229.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿YA LO",
+     "y": 470,
+     "size": 140,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "TERMINASTE?",
+     "y": 640,
+     "size": 130,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentá",
+     "y": 800,
+     "size": 70,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

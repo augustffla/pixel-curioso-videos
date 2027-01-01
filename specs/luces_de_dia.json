@@ -1,0 +1,138 @@
+{
+ "slug": "pixel_curioso_luces_de_dia",
+ "bg_tags": [
+  "manejo",
+  "playa"
+ ],
+ "scenes": [
+  {
+   "say": "En la Florida de GTA 6, de día, podés manejar con las luces apagadas.",
+   "noauto": true,
+   "clip": "c230.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "LUCES",
+     "y": 440,
+     "size": 200,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "APAGADAS",
+     "y": 630,
+     "size": 160,
+     "color": "white",
+     "at": 0.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de día, en la Florida de GTA 6",
+     "y": 790,
+     "size": 62,
+     "color": "white",
+     "at": 0.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Solo las tenés que prender de noche, o si llueve o hay niebla.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "timeline",
+     "items": [
+      [
+       "1",
+       "Noche"
+      ],
+      [
+       "2",
+       "Lluvia"
+      ],
+      [
+       "3",
+       "Niebla"
+      ]
+     ],
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "En Uruguay, no: las luces bajas van prendidas siempre, de día y de noche. Y en Argentina, en las rutas nacionales.",
+   "noauto": true,
+   "clip": "c861.mp4",
+   "els": [
+    {
+     "type": "flag",
+     "codes": [
+      "uy",
+      "ar"
+     ],
+     "at": 0.3,
+     "x": 540,
+     "y": 430,
+     "w": 220
+    },
+    {
+     "type": "text",
+     "t": "SIEMPRE",
+     "y": 680,
+     "size": 150,
+     "color": "teal",
+     "at": 0.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "PRENDIDAS",
+     "y": 850,
+     "size": 120,
+     "color": "orange",
+     "at": 2.4,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "¿Y en tu país, van prendidas de día? Decime de dónde sos.",
+   "noauto": true,
+   "clip": "c293.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿DE DÍA?",
+     "y": 640,
+     "size": 140,
+     "color": "orange",
+     "at": 1.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

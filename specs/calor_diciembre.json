@@ -1,0 +1,181 @@
+{
+ "slug": "pixel_curioso_calor_diciembre",
+ "bg_tags": [
+  "playa",
+  "agua",
+  "atardecer"
+ ],
+ "scenes": [
+  {
+   "say": "En diciembre, Buenos Aires tiene más calor que la ciudad de GTA 6.",
+   "noauto": true,
+   "clip": "c226.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "BUENOS AIRES",
+     "y": 440,
+     "size": 110,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MÁS CALOR",
+     "y": 610,
+     "size": 160,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "QUE GTA 6",
+     "y": 780,
+     "size": 150,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "En Miami, el máximo promedio de diciembre es de veintiséis grados. En Buenos Aires y en Santiago, veintiocho.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "MÁXIMA DE DICIEMBRE",
+     "y": 400,
+     "size": 70,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "bar",
+     "label": "Miami (GTA 6)",
+     "val": 26,
+     "max": 30,
+     "y": 520,
+     "color": "orange",
+     "at": 0.3,
+     "suffix": "°",
+     "dur": 1.2
+    },
+    {
+     "type": "bar",
+     "label": "Buenos Aires",
+     "val": 28,
+     "max": 30,
+     "y": 760,
+     "color": "teal",
+     "at": 2.6,
+     "suffix": "°",
+     "dur": 1.2
+    },
+    {
+     "type": "bar",
+     "label": "Santiago",
+     "val": 28,
+     "max": 30,
+     "y": 1000,
+     "color": "teal",
+     "at": 3.8,
+     "suffix": "°",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "say": "Montevideo, veintisiete. En cambio, Lima y Bogotá son más frescas que Miami.",
+   "noauto": true,
+   "clip": "c775.mp4",
+   "els": [
+    {
+     "type": "flag",
+     "codes": [
+      "uy"
+     ],
+     "at": 0.1,
+     "until": 1.8,
+     "x": 540,
+     "y": 1330
+    },
+    {
+     "type": "text",
+     "t": "MONTEVIDEO 27°",
+     "y": 450,
+     "size": 110,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "flag",
+     "codes": [
+      "pe",
+      "co"
+     ],
+     "at": 1.9,
+     "x": 540,
+     "y": 1330
+    },
+    {
+     "type": "text",
+     "t": "LIMA 24°",
+     "y": 620,
+     "size": 110,
+     "color": "teal",
+     "at": 1.9,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "BOGOTÁ 20°",
+     "y": 780,
+     "size": 110,
+     "color": "orange",
+     "at": 2.6,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "¿Tu ciudad es más calurosa que GTA 6? Decime de dónde sos.",
+   "noauto": true,
+   "clip": "c685.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN",
+     "y": 450,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "TU CIUDAD?",
+     "y": 620,
+     "size": 150,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 790,
+     "size": 66,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

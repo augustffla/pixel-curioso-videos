@@ -1,0 +1,133 @@
+{
+ "slug": "pixel_curioso_tienda_cerrada",
+ "bg_tags": [
+  "ciudad",
+  "noche"
+ ],
+ "scenes": [
+  {
+   "say": "GTA 6 tiene una tienda de tatuajes. Pero vos capaz no podés entrar.",
+   "noauto": true,
+   "clip": "c351.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "GTA 6 TIENE",
+     "y": 440,
+     "size": 120,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "TATUAJES",
+     "y": 630,
+     "size": 180,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "PERO...",
+     "y": 810,
+     "size": 130,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Solo abre con la edición más cara, la de unos cien dólares. Con la normal, de ochenta, la puerta queda cerrada.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "LA TIENDA",
+     "a": {
+      "label": "Edición normal",
+      "val": "80",
+      "sub": "dólares: cerrada"
+     },
+     "b": {
+      "label": "Edición cara",
+      "val": "100",
+      "sub": "dólares: abierta"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Y no es el único local cerrado: hay más negocios que solo abren con esa edición.",
+   "noauto": true,
+   "clip": "c354.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "NO ES EL ÚNICO",
+     "y": 450,
+     "size": 115,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LOCAL",
+     "y": 620,
+     "size": 150,
+     "color": "teal",
+     "at": 1.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "CERRADO",
+     "y": 790,
+     "size": 150,
+     "color": "orange",
+     "at": 1.3,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "¿Vos cuál compraste, la normal o la cara? Comentá.",
+   "noauto": true,
+   "clip": "c348.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿LA NORMAL",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "O LA CARA?",
+     "y": 640,
+     "size": 130,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentá",
+     "y": 800,
+     "size": 70,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

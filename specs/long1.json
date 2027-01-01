@@ -1,0 +1,2400 @@
+{
+ "slug": "pixel_curioso_costo_gta6_latam",
+ "scenes": [
+  {
+   "say": "En Argentina, para jugar GTA 6 necesitás más de cuatro sueldos mínimos. En Estados Unidos, alcanza con medio.",
+   "els": [
+    {
+     "type": "text",
+     "t": "PARA JUGAR GTA 6",
+     "y": 200,
+     "size": 80,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ARGENTINA: 4 SUELDOS",
+     "y": 360,
+     "size": 130,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ESTADOS UNIDOS: MEDIO SUELDO",
+     "y": 520,
+     "size": 80,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 700,
+     "at": 4.2,
+     "size": 52
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Hoy vamos a hacer la cuenta completa, país por país. La consola, el juego, y cuántos sueldos te cuesta todo.",
+   "els": [
+    {
+     "type": "text",
+     "t": "LA CUENTA COMPLETA",
+     "y": 260,
+     "size": 110,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "consola + juego + sueldos",
+     "y": 420,
+     "size": 64,
+     "color": "teal",
+     "at": 1.2,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "país por país",
+     "y": 520,
+     "size": 56,
+     "color": "dim",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Y hay un país que te va a sorprender. Tiene uno de los sueldos más altos de la región, y aun así paga la consola más cara.",
+   "els": [
+    {
+     "type": "text",
+     "t": "UN PAÍS TE VA A SORPRENDER",
+     "y": 300,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "SUELDO ALTO · CONSOLA CARÍSIMA",
+     "y": 500,
+     "at": 3.0,
+     "size": 56
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Primero, las reglas. Comparamos seis países: Uruguay, Argentina, Chile, México, Colombia y Estados Unidos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LAS REGLAS",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "6 PAÍSES",
+     "y": 230,
+     "size": 110,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Uruguay · Argentina · Chile",
+     "y": 400,
+     "size": 72,
+     "color": "white",
+     "at": 1.6,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "México · Colombia · Estados Unidos",
+     "y": 500,
+     "size": 72,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Usamos la edición digital de la Pléistéishon cinco, que es la más barata, y la edición estándar del juego.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LAS REGLAS",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "PS5 EDICIÓN DIGITAL",
+     "y": 300,
+     "size": 110,
+     "color": "teal",
+     "at": 0.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "+",
+     "y": 420,
+     "size": 90,
+     "color": "white",
+     "at": 1.8,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 EDICIÓN ESTÁNDAR",
+     "y": 540,
+     "size": 110,
+     "color": "orange",
+     "at": 2.6,
+     "font": "black"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Todo está pasado a dólares, con precios aproximados de noviembre de dos mil veintiséis. Los precios cambian todo el tiempo, así que tomalos como referencia.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "LAS REGLAS",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "TODO EN DÓLARES",
+     "y": 300,
+     "size": 130,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "precios aproximados · noviembre 2026",
+     "y": 460,
+     "size": 60,
+     "color": "dim",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "TOMALOS COMO REFERENCIA",
+     "y": 640,
+     "at": 5.5,
+     "size": 52
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Parte uno. El juego.",
+   "min": 3.5,
+   "els": [
+    {
+     "type": "text",
+     "t": "PARTE 1",
+     "y": 330,
+     "size": 90,
+     "color": "dim",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL JUEGO",
+     "y": 470,
+     "size": 150,
+     "color": "orange",
+     "at": 0.4,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "El precio oficial de GTA 6 es de setenta y nueve con noventa y nueve dólares. Pero casi nadie en Latinoamérica paga exactamente eso.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 1 · EL JUEGO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Precio oficial",
+     "y": 230,
+     "size": 60,
+     "color": "dim",
+     "at": 0.1,
+     "font": "bold"
+    },
+    {
+     "type": "count",
+     "to": 79.99,
+     "y": 400,
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 2,
+     "at": 0.4,
+     "color": "orange",
+     "size": 170,
+     "dur": 1.8
+    },
+    {
+     "type": "pop",
+     "t": "CASI NADIE PAGA ESO",
+     "y": 620,
+     "at": 4.0,
+     "size": 52
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "En Uruguay queda en unos ochenta dólares. En Chile, unos ochenta y cuatro. En México y en Colombia, unos noventa y uno.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 1 · EL JUEGO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 · edición estándar",
+     "y": 170,
+     "size": 64,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "aproximado, en dólares",
+     "y": 230,
+     "size": 32,
+     "color": "dim",
+     "at": 0.3,
+     "font": "bold"
+    },
+    {
+     "type": "bar",
+     "label": "Uruguay",
+     "val": 80,
+     "max": 100,
+     "y": 290,
+     "color": "teal",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.4
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 84,
+     "max": 100,
+     "y": 382,
+     "color": "teal",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 2.6
+    },
+    {
+     "type": "bar",
+     "label": "México",
+     "val": 91,
+     "max": 100,
+     "y": 474,
+     "color": "orange",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 4.6
+    },
+    {
+     "type": "bar",
+     "label": "Colombia",
+     "val": 91,
+     "max": 100,
+     "y": 566,
+     "color": "orange",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 5.6
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "¿Y Argentina? Con los impuestos, la edición estándar termina en noventa y seis con setenta y nueve dólares.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 1 · EL JUEGO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿Y ARGENTINA?",
+     "y": 220,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 96.79,
+     "y": 420,
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 2,
+     "at": 1.4,
+     "color": "pink",
+     "size": 170,
+     "dur": 1.8
+    },
+    {
+     "type": "text",
+     "t": "con impuestos",
+     "y": 580,
+     "size": 56,
+     "color": "dim",
+     "at": 2.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Eso la deja entre los cuatro países más caros del mundo para comprar GTA 6. Más caro que en toda Europa occidental.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 1 · EL JUEGO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "ARGENTINA",
+     "y": 250,
+     "size": 90,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "TOP 4 MÁS CARO DEL MUNDO",
+     "y": 400,
+     "size": 100,
+     "color": "pink",
+     "at": 0.8,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "MÁS QUE TODA EUROPA OCCIDENTAL",
+     "y": 600,
+     "at": 4.2,
+     "size": 52
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "¿Por qué cambia tanto? Por dos cosas: los impuestos a las compras digitales, y el tipo de cambio que usa cada tienda.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 1 · EL JUEGO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿POR QUÉ CAMBIA TANTO?",
+     "y": 220,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "1 · IMPUESTOS DIGITALES",
+     "y": 400,
+     "size": 80,
+     "color": "orange",
+     "at": 2.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "2 · TIPO DE CAMBIO DE LA TIENDA",
+     "y": 530,
+     "size": 80,
+     "color": "teal",
+     "at": 4.4,
+     "font": "black"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "En México, por ejemplo, la tienda de Pléistéishon empezó a cobrar en pesos en agosto. El precio aparece sin el impuesto, y el impuesto se suma al pagar.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 1 · EL JUEGO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MÉXICO",
+     "y": 220,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "PlayStation Store en pesos desde agosto",
+     "y": 360,
+     "size": 56,
+     "color": "dim",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "$1.378",
+     "y": 500,
+     "size": 140,
+     "color": "orange",
+     "at": 4.2,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "+ IVA AL PAGAR",
+     "y": 680,
+     "at": 6.5,
+     "size": 52
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Y acá viene un dato útil: en México, la tienda de Équis Box lo tenía más barato. Mil cuatrocientos noventa y nueve pesos, contra casi mil seiscientos en Pléistéishon.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 1 · EL JUEGO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "México · GTA 6 estándar",
+     "y": 170,
+     "size": 64,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "pesos mexicanos, aproximado",
+     "y": 230,
+     "size": 32,
+     "color": "dim",
+     "at": 0.3,
+     "font": "bold"
+    },
+    {
+     "type": "bar",
+     "label": "Xbox",
+     "val": 1499,
+     "max": 1700,
+     "y": 380,
+     "color": "teal",
+     "prefix": "$",
+     "suffix": "",
+     "dec": 0,
+     "at": 4.0
+    },
+    {
+     "type": "bar",
+     "label": "PlayStation",
+     "val": 1599,
+     "max": 1700,
+     "y": 510,
+     "color": "pink",
+     "prefix": "$",
+     "suffix": "",
+     "dec": 0,
+     "at": 6.5
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "O sea: si tenés las dos consolas, compará antes de comprar. La misma edición puede salir distinto en cada tienda.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 1 · EL JUEGO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "COMPARÁ ANTES DE COMPRAR",
+     "y": 300,
+     "size": 110,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "misma edición, distinto precio",
+     "y": 460,
+     "size": 64,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "¿Y la edición más completa? Cuesta veinte dólares más en todo el mundo. En Colombia son ochenta y cinco mil pesos de diferencia, y en México, trescientos ochenta.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 1 · EL JUEGO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "ULTIMATE EDITION",
+     "y": 210,
+     "size": 90,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 20,
+     "y": 360,
+     "prefix": "+US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 1.6,
+     "color": "orange",
+     "size": 140,
+     "dur": 1.0
+    },
+    {
+     "type": "text",
+     "t": "Colombia: +$85.000",
+     "y": 520,
+     "size": 64,
+     "color": "teal",
+     "at": 5.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "México: +$380",
+     "y": 610,
+     "size": 64,
+     "color": "teal",
+     "at": 7.5,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Parte dos. La consola.",
+   "min": 3.5,
+   "els": [
+    {
+     "type": "text",
+     "t": "PARTE 2",
+     "y": 330,
+     "size": 90,
+     "color": "dim",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA CONSOLA",
+     "y": 470,
+     "size": 150,
+     "color": "orange",
+     "at": 0.4,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Acá es donde la cosa se pone cara. En dos mil veintiséis, Sony subió el precio de la Pléistéishon cinco en todo el mundo.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 2 · LA CONSOLA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "2026",
+     "y": 260,
+     "size": 150,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "SONY SUBIÓ EL PRECIO DE LA PS5",
+     "y": 440,
+     "size": 90,
+     "color": "white",
+     "at": 2.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en todo el mundo",
+     "y": 560,
+     "size": 60,
+     "color": "dim",
+     "at": 4.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "La razón: la falta de chips de memoria, que también está encareciendo celulares y computadoras.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 2 · LA CONSOLA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "LA RAZÓN",
+     "y": 230,
+     "size": 80,
+     "color": "dim",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "FALTAN CHIPS DE MEMORIA",
+     "y": 380,
+     "size": 110,
+     "color": "pink",
+     "at": 0.8,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "también suben celulares y computadoras",
+     "y": 530,
+     "size": 56,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "En Estados Unidos, la edición digital quedó en quinientos noventa y nueve dólares. Ese es nuestro punto de partida.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 2 · LA CONSOLA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Estados Unidos · PS5 digital",
+     "y": 230,
+     "size": 60,
+     "color": "dim",
+     "at": 0.1,
+     "font": "bold"
+    },
+    {
+     "type": "count",
+     "to": 599.99,
+     "y": 400,
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 2,
+     "at": 0.6,
+     "color": "teal",
+     "size": 170,
+     "dur": 1.8
+    },
+    {
+     "type": "pop",
+     "t": "PUNTO DE PARTIDA",
+     "y": 600,
+     "at": 4.0,
+     "size": 52
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "En México sale unos setecientos diez dólares. En Chile, unos setecientos noventa. En Colombia, unos ochocientos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 2 · LA CONSOLA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "PS5 digital",
+     "y": 170,
+     "size": 64,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "aproximado, en dólares",
+     "y": 230,
+     "size": 32,
+     "color": "dim",
+     "at": 0.3,
+     "font": "bold"
+    },
+    {
+     "type": "bar",
+     "label": "Estados Unidos",
+     "val": 600,
+     "max": 1000,
+     "y": 290,
+     "color": "teal",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.3
+    },
+    {
+     "type": "bar",
+     "label": "México",
+     "val": 710,
+     "max": 1000,
+     "y": 382,
+     "color": "teal",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.8
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 790,
+     "max": 1000,
+     "y": 474,
+     "color": "orange",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 2.8
+    },
+    {
+     "type": "bar",
+     "label": "Colombia",
+     "val": 800,
+     "max": 1000,
+     "y": 566,
+     "color": "orange",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 4.8
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "En Argentina, en Mercado Libre, ronda los novecientos dólares.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 2 · LA CONSOLA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "PS5 digital",
+     "y": 170,
+     "size": 64,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "aproximado, en dólares",
+     "y": 230,
+     "size": 32,
+     "color": "dim",
+     "at": 0.3,
+     "font": "bold"
+    },
+    {
+     "type": "bar",
+     "label": "Estados Unidos",
+     "val": 600,
+     "max": 1000,
+     "y": 290,
+     "color": "teal",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "México",
+     "val": 710,
+     "max": 1000,
+     "y": 382,
+     "color": "teal",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 790,
+     "max": 1000,
+     "y": 474,
+     "color": "orange",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Colombia",
+     "val": 800,
+     "max": 1000,
+     "y": 566,
+     "color": "orange",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Argentina",
+     "val": 900,
+     "max": 1000,
+     "y": 658,
+     "color": "pink",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.6
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "¿Y el país sorpresa? Uruguay. En las tiendas uruguayas, la edición digital con dos juegos de regalo ronda los novecientos setenta dólares.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 2 · LA CONSOLA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "EL PAÍS SORPRESA",
+     "y": 200,
+     "size": 70,
+     "color": "dim",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "URUGUAY",
+     "y": 340,
+     "size": 150,
+     "color": "orange",
+     "at": 1.6,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 970,
+     "y": 530,
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 5.5,
+     "color": "pink",
+     "size": 130,
+     "dur": 1.8
+    },
+    {
+     "type": "text",
+     "t": "PS5 digital + 2 juegos",
+     "y": 660,
+     "size": 52,
+     "color": "white",
+     "at": 6.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Es la consola más cara de toda la lista. Más de trescientos setenta dólares por encima de Estados Unidos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 2 · LA CONSOLA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "PS5 digital",
+     "y": 170,
+     "size": 64,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "bar",
+     "label": "Estados Unidos",
+     "val": 600,
+     "max": 1000,
+     "y": 290,
+     "color": "teal",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "México",
+     "val": 710,
+     "max": 1000,
+     "y": 382,
+     "color": "teal",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 790,
+     "max": 1000,
+     "y": 474,
+     "color": "orange",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Colombia",
+     "val": 800,
+     "max": 1000,
+     "y": 566,
+     "color": "orange",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Argentina",
+     "val": 900,
+     "max": 1000,
+     "y": 658,
+     "color": "pink",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Uruguay",
+     "val": 970,
+     "max": 1000,
+     "y": 750,
+     "color": "pink",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.5
+    },
+    {
+     "type": "pop",
+     "t": "+US$ 370 QUE EN EE.UU.",
+     "y": 830,
+     "at": 3.0,
+     "size": 44
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Es verdad que trae dos juegos de regalo. Pero si solo querés jugar GTA 6, esos juegos no te ahorran nada.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 2 · LA CONSOLA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "TRAE 2 JUEGOS…",
+     "y": 300,
+     "size": 110,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "pero no te ahorran nada si querés GTA 6",
+     "y": 460,
+     "size": 60,
+     "color": "dim",
+     "at": 2.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Parte tres. El combo.",
+   "min": 3.5,
+   "els": [
+    {
+     "type": "text",
+     "t": "PARTE 3",
+     "y": 330,
+     "size": 90,
+     "color": "dim",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL COMBO",
+     "y": 470,
+     "size": 150,
+     "color": "orange",
+     "at": 0.4,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Sumemos consola más juego. En Estados Unidos, el combo sale unos seiscientos ochenta dólares.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 3 · EL COMBO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "PS5 digital + GTA 6",
+     "y": 170,
+     "size": 64,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "aproximado, en dólares",
+     "y": 230,
+     "size": 32,
+     "color": "dim",
+     "at": 0.3,
+     "font": "bold"
+    },
+    {
+     "type": "bar",
+     "label": "Estados Unidos",
+     "val": 680,
+     "max": 1100,
+     "y": 290,
+     "color": "teal",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 2.6
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "México, unos ochocientos. Chile, ochocientos setenta y cuatro. Colombia, ochocientos noventa y uno.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 3 · EL COMBO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "PS5 digital + GTA 6",
+     "y": 170,
+     "size": 64,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "aproximado, en dólares",
+     "y": 230,
+     "size": 32,
+     "color": "dim",
+     "at": 0.3,
+     "font": "bold"
+    },
+    {
+     "type": "bar",
+     "label": "Estados Unidos",
+     "val": 680,
+     "max": 1100,
+     "y": 290,
+     "color": "teal",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "México",
+     "val": 801,
+     "max": 1100,
+     "y": 382,
+     "color": "teal",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.3
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 874,
+     "max": 1100,
+     "y": 474,
+     "color": "orange",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 1.8
+    },
+    {
+     "type": "bar",
+     "label": "Colombia",
+     "val": 891,
+     "max": 1100,
+     "y": 566,
+     "color": "orange",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 3.8
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Argentina, casi mil. Y Uruguay, más de mil cincuenta dólares.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 3 · EL COMBO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "PS5 digital + GTA 6",
+     "y": 170,
+     "size": 64,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "aproximado, en dólares",
+     "y": 230,
+     "size": 32,
+     "color": "dim",
+     "at": 0.3,
+     "font": "bold"
+    },
+    {
+     "type": "bar",
+     "label": "Estados Unidos",
+     "val": 680,
+     "max": 1100,
+     "y": 290,
+     "color": "teal",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "México",
+     "val": 801,
+     "max": 1100,
+     "y": 382,
+     "color": "teal",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 874,
+     "max": 1100,
+     "y": 474,
+     "color": "orange",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Colombia",
+     "val": 891,
+     "max": 1100,
+     "y": 566,
+     "color": "orange",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Argentina",
+     "val": 997,
+     "max": 1100,
+     "y": 658,
+     "color": "pink",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.3
+    },
+    {
+     "type": "bar",
+     "label": "Uruguay",
+     "val": 1055,
+     "max": 1100,
+     "y": 750,
+     "color": "pink",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 1.8
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Si te quedaras solo con este ranking, Uruguay sería el peor lugar para jugar GTA 6. Pero falta lo más importante.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 3 · EL COMBO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿URUGUAY, EL PEOR?",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "FALTA LO MÁS IMPORTANTE",
+     "y": 520,
+     "at": 4.0,
+     "size": 60
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Parte cuatro. En sueldos.",
+   "min": 3.5,
+   "els": [
+    {
+     "type": "text",
+     "t": "PARTE 4",
+     "y": 330,
+     "size": 90,
+     "color": "dim",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN SUELDOS",
+     "y": 470,
+     "size": 150,
+     "color": "orange",
+     "at": 0.4,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Un precio en dólares no dice mucho. Lo que importa es cuánto tenés que trabajar para pagarlo.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 4 · EN SUELDOS",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "US$ ≠ ESFUERZO",
+     "y": 280,
+     "size": 120,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuánto tenés que trabajar?",
+     "y": 450,
+     "size": 72,
+     "color": "teal",
+     "at": 2.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Por eso dividimos el combo por el salario mínimo mensual de cada país, también en dólares.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 4 · EN SUELDOS",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "COMBO",
+     "y": 260,
+     "size": 110,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "dividido",
+     "y": 380,
+     "size": 90,
+     "color": "white",
+     "at": 1.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "SALARIO MÍNIMO MENSUAL",
+     "y": 500,
+     "size": 100,
+     "color": "teal",
+     "at": 1.8,
+     "font": "black"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "En Estados Unidos, el salario mínimo federal, que es el más bajo del país, ronda los mil doscientos cincuenta dólares por mes, trabajando tiempo completo.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 4 · EN SUELDOS",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "EE.UU. · salario mínimo federal",
+     "y": 220,
+     "size": 60,
+     "color": "dim",
+     "at": 0.1,
+     "font": "bold"
+    },
+    {
+     "type": "count",
+     "to": 1250,
+     "y": 400,
+     "prefix": "≈ US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 1.5,
+     "color": "teal",
+     "size": 170,
+     "dur": 1.8
+    },
+    {
+     "type": "text",
+     "t": "por mes, tiempo completo",
+     "y": 560,
+     "size": 56,
+     "color": "white",
+     "at": 4.5,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Uruguay, unos seiscientos treinta. Chile, unos seiscientos. México, unos quinientos cuarenta.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 4 · EN SUELDOS",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Salario mínimo mensual",
+     "y": 170,
+     "size": 64,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "aproximado, en dólares",
+     "y": 230,
+     "size": 32,
+     "color": "dim",
+     "at": 0.3,
+     "font": "bold"
+    },
+    {
+     "type": "bar",
+     "label": "Estados Unidos",
+     "val": 1250,
+     "max": 1300,
+     "y": 290,
+     "color": "teal",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Uruguay",
+     "val": 630,
+     "max": 1300,
+     "y": 382,
+     "color": "teal",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.3
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 605,
+     "max": 1300,
+     "y": 474,
+     "color": "teal",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 1.8
+    },
+    {
+     "type": "bar",
+     "label": "México",
+     "val": 540,
+     "max": 1300,
+     "y": 566,
+     "color": "orange",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 3.4
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Colombia, unos cuatrocientos setenta, sin contar el auxilio de transporte. Y Argentina, unos doscientos cuarenta.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 4 · EN SUELDOS",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Salario mínimo mensual",
+     "y": 170,
+     "size": 64,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "aproximado, en dólares",
+     "y": 230,
+     "size": 32,
+     "color": "dim",
+     "at": 0.3,
+     "font": "bold"
+    },
+    {
+     "type": "bar",
+     "label": "Estados Unidos",
+     "val": 1250,
+     "max": 1300,
+     "y": 290,
+     "color": "teal",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Uruguay",
+     "val": 630,
+     "max": 1300,
+     "y": 382,
+     "color": "teal",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 605,
+     "max": 1300,
+     "y": 474,
+     "color": "teal",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "México",
+     "val": 540,
+     "max": 1300,
+     "y": 566,
+     "color": "orange",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Colombia",
+     "val": 470,
+     "max": 1300,
+     "y": 658,
+     "color": "orange",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 0.3
+    },
+    {
+     "type": "bar",
+     "label": "Argentina",
+     "val": 240,
+     "max": 1300,
+     "y": 750,
+     "color": "pink",
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 0,
+     "at": 4.2
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Ahora sí, el resultado. En Estados Unidos, el combo te cuesta medio sueldo mínimo.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 4 · EN SUELDOS",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "EL RESULTADO",
+     "y": 220,
+     "size": 80,
+     "color": "dim",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ESTADOS UNIDOS",
+     "y": 350,
+     "size": 90,
+     "color": "white",
+     "at": 1.6,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 0.5,
+     "y": 520,
+     "prefix": "",
+     "suffix": " SUELDO",
+     "dec": 1,
+     "at": 2.6,
+     "color": "teal",
+     "size": 150,
+     "dur": 1.2
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "En Chile y en México, casi un sueldo y medio.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 4 · EN SUELDOS",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Sueldos mínimos para el combo",
+     "y": 170,
+     "size": 64,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "bar",
+     "label": "Estados Unidos",
+     "val": 0.5,
+     "max": 4.5,
+     "y": 290,
+     "color": "teal",
+     "prefix": "",
+     "suffix": " sueldos",
+     "dec": 1,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 1.4,
+     "max": 4.5,
+     "y": 382,
+     "color": "teal",
+     "prefix": "",
+     "suffix": " sueldos",
+     "dec": 1,
+     "at": 0.4
+    },
+    {
+     "type": "bar",
+     "label": "México",
+     "val": 1.5,
+     "max": 4.5,
+     "y": 474,
+     "color": "teal",
+     "prefix": "",
+     "suffix": " sueldos",
+     "dec": 1,
+     "at": 0.9
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "En Uruguay, un sueldo y siete décimas. Y en Colombia, casi dos sueldos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 4 · EN SUELDOS",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Sueldos mínimos para el combo",
+     "y": 170,
+     "size": 64,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "bar",
+     "label": "Estados Unidos",
+     "val": 0.5,
+     "max": 4.5,
+     "y": 290,
+     "color": "teal",
+     "prefix": "",
+     "suffix": " sueldos",
+     "dec": 1,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 1.4,
+     "max": 4.5,
+     "y": 382,
+     "color": "teal",
+     "prefix": "",
+     "suffix": " sueldos",
+     "dec": 1,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "México",
+     "val": 1.5,
+     "max": 4.5,
+     "y": 474,
+     "color": "teal",
+     "prefix": "",
+     "suffix": " sueldos",
+     "dec": 1,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Uruguay",
+     "val": 1.7,
+     "max": 4.5,
+     "y": 566,
+     "color": "orange",
+     "prefix": "",
+     "suffix": " sueldos",
+     "dec": 1,
+     "at": 0.3
+    },
+    {
+     "type": "bar",
+     "label": "Colombia",
+     "val": 1.9,
+     "max": 4.5,
+     "y": 658,
+     "color": "orange",
+     "prefix": "",
+     "suffix": " sueldos",
+     "dec": 1,
+     "at": 2.4
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Y en Argentina: más de cuatro sueldos mínimos. Más de noventa días hábiles de trabajo para poder jugar.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 4 · EN SUELDOS",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Sueldos mínimos para el combo",
+     "y": 170,
+     "size": 64,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "bar",
+     "label": "Estados Unidos",
+     "val": 0.5,
+     "max": 4.5,
+     "y": 290,
+     "color": "teal",
+     "prefix": "",
+     "suffix": " sueldos",
+     "dec": 1,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 1.4,
+     "max": 4.5,
+     "y": 382,
+     "color": "teal",
+     "prefix": "",
+     "suffix": " sueldos",
+     "dec": 1,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "México",
+     "val": 1.5,
+     "max": 4.5,
+     "y": 474,
+     "color": "teal",
+     "prefix": "",
+     "suffix": " sueldos",
+     "dec": 1,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Uruguay",
+     "val": 1.7,
+     "max": 4.5,
+     "y": 566,
+     "color": "orange",
+     "prefix": "",
+     "suffix": " sueldos",
+     "dec": 1,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Colombia",
+     "val": 1.9,
+     "max": 4.5,
+     "y": 658,
+     "color": "orange",
+     "prefix": "",
+     "suffix": " sueldos",
+     "dec": 1,
+     "at": 0.0
+    },
+    {
+     "type": "bar",
+     "label": "Argentina",
+     "val": 4.2,
+     "max": 4.5,
+     "y": 750,
+     "color": "pink",
+     "prefix": "",
+     "suffix": " sueldos",
+     "dec": 1,
+     "at": 0.6
+    },
+    {
+     "type": "pop",
+     "t": "≈ 91 DÍAS HÁBILES DE TRABAJO",
+     "y": 830,
+     "at": 3.6,
+     "size": 44
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Si lo pasamos a días de trabajo: en Chile y en México, unos treinta y dos días. En Uruguay, treinta y siete. En Colombia, cuarenta y dos. Y en Estados Unidos, solo doce.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 4 · EN SUELDOS",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Días hábiles de trabajo",
+     "y": 170,
+     "size": 64,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "con salario mínimo, 22 días por mes",
+     "y": 230,
+     "size": 32,
+     "color": "dim",
+     "at": 0.3,
+     "font": "bold"
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 32,
+     "max": 100,
+     "y": 290,
+     "color": "teal",
+     "prefix": "",
+     "suffix": " días",
+     "dec": 0,
+     "at": 0.3
+    },
+    {
+     "type": "bar",
+     "label": "México",
+     "val": 33,
+     "max": 100,
+     "y": 382,
+     "color": "teal",
+     "prefix": "",
+     "suffix": " días",
+     "dec": 0,
+     "at": 0.3
+    },
+    {
+     "type": "bar",
+     "label": "Uruguay",
+     "val": 37,
+     "max": 100,
+     "y": 474,
+     "color": "orange",
+     "prefix": "",
+     "suffix": " días",
+     "dec": 0,
+     "at": 3.6
+    },
+    {
+     "type": "bar",
+     "label": "Colombia",
+     "val": 42,
+     "max": 100,
+     "y": 566,
+     "color": "orange",
+     "prefix": "",
+     "suffix": " días",
+     "dec": 0,
+     "at": 5.2
+    },
+    {
+     "type": "bar",
+     "label": "Estados Unidos",
+     "val": 12,
+     "max": 100,
+     "y": 658,
+     "color": "teal",
+     "prefix": "",
+     "suffix": " días",
+     "dec": 0,
+     "at": 7.4
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Así que Uruguay, que tenía el combo más caro en dólares, en sueldos queda en el medio de la tabla. Y Argentina, que no era la más cara, es por lejos la más difícil.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 4 · EN SUELDOS",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "URUGUAY: MITAD DE TABLA",
+     "y": 280,
+     "size": 100,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ARGENTINA: LA MÁS DIFÍCIL",
+     "y": 450,
+     "size": 100,
+     "color": "pink",
+     "at": 5.0,
+     "font": "black"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Parte cinco. Cómo pagar menos.",
+   "min": 3.5,
+   "els": [
+    {
+     "type": "text",
+     "t": "PARTE 5",
+     "y": 330,
+     "size": 90,
+     "color": "dim",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "CÓMO PAGAR MENOS",
+     "y": 470,
+     "size": 150,
+     "color": "orange",
+     "at": 0.4,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Primero: compará tiendas. Como vimos en México, la misma edición puede variar según la tienda.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 5 · CÓMO PAGAR MENOS",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "1",
+     "y": 230,
+     "size": 140,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "COMPARÁ TIENDAS",
+     "y": 420,
+     "size": 110,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Segundo: mirá la versión física. Cuando las tiendas digitales cobran con un tipo de cambio alto, la caja puede salir más barata.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 5 · CÓMO PAGAR MENOS",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "2",
+     "y": 230,
+     "size": 140,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MIRÁ LA VERSIÓN FÍSICA",
+     "y": 420,
+     "size": 110,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "a veces sale más barata que la digital",
+     "y": 560,
+     "size": 56,
+     "color": "dim",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Tercero: desconfiá de los códigos regalados. Un código de GTA 6 a un precio ridículo casi siempre es una estafa.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 5 · CÓMO PAGAR MENOS",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "3",
+     "y": 230,
+     "size": 140,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "OJO CON LOS CÓDIGOS BARATOS",
+     "y": 420,
+     "size": 100,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "CASI SIEMPRE ES ESTAFA",
+     "y": 600,
+     "at": 4.0,
+     "size": 52
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Y cuarto: no compres en la tienda de otro país para ahorrar. El ahorro no suele valer el riesgo de perder tu cuenta.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 5 · CÓMO PAGAR MENOS",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "4",
+     "y": 230,
+     "size": 140,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "NO COMPRES EN OTRA REGIÓN",
+     "y": 420,
+     "size": 100,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el ahorro no vale arriesgar tu cuenta",
+     "y": 560,
+     "size": 56,
+     "color": "dim",
+     "at": 3.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Y un último cálculo para consolarte. Si le dedicás cien horas, el juego te sale menos de un dólar por hora.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PARTE 5 · CÓMO PAGAR MENOS",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "100 HORAS DE JUEGO",
+     "y": 260,
+     "size": 100,
+     "color": "white",
+     "at": 1.6,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 0.97,
+     "y": 450,
+     "prefix": "≈ US$ ",
+     "suffix": " POR HORA",
+     "dec": 2,
+     "at": 4.0,
+     "color": "teal",
+     "size": 120,
+     "dur": 0.8
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Resumen rápido. En dólares, la consola más cara está en Uruguay. Pero en esfuerzo, nadie paga tanto como Argentina, con más de cuatro sueldos mínimos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "RESUMEN",
+     "y": 200,
+     "size": 70,
+     "color": "dim",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MÁS CARO EN DÓLARES: URUGUAY",
+     "y": 340,
+     "size": 90,
+     "color": "orange",
+     "at": 1.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MÁS CARO EN ESFUERZO: ARGENTINA",
+     "y": 480,
+     "size": 90,
+     "color": "pink",
+     "at": 5.5,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "+4 SUELDOS MÍNIMOS",
+     "y": 660,
+     "at": 8.5,
+     "size": 52
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Ese fue el costo real de jugar GTA 6 en Latinoamérica. Ahora contame vos: ¿de qué país sos, y cuántos sueldos te costó?",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿DE QUÉ PAÍS SOS?",
+     "y": 270,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántos sueldos te costó?",
+     "y": 430,
+     "size": 80,
+     "color": "white",
+     "at": 4.0,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "CONTAME EN LOS COMENTARIOS",
+     "y": 620,
+     "at": 5.5,
+     "size": 52
+    }
+   ],
+   "min": 5.0
+  },
+  {
+   "say": "Si te gustó, suscribite a Pixel Curioso. Todos los días subimos datos de GTA 6 que no vas a ver en otro lado.",
+   "els": [
+    {
+     "type": "text",
+     "t": "PIXEL CURIOSO",
+     "y": 300,
+     "size": 140,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "SUSCRIBITE",
+     "y": 500,
+     "at": 1.2,
+     "size": 64
+    },
+    {
+     "type": "text",
+     "t": "datos de GTA 6 todos los días",
+     "y": 650,
+     "size": 56,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0
+  }
+ ]
+}

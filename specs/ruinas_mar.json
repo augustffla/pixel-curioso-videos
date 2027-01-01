@@ -1,0 +1,165 @@
+{
+ "slug": "pixel_curioso_ruinas_mar",
+ "bg_tags": [
+  "agua",
+  "nadar",
+  "playa"
+ ],
+ "scenes": [
+  {
+   "say": "GTA 6 tiene unas ruinas bajo el mar. Pero no podés entrar.",
+   "noauto": true,
+   "one_clip": true,
+   "clip": "c336.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "RUINAS",
+     "y": 440,
+     "size": 190,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "BAJO EL MAR",
+     "y": 630,
+     "size": 140,
+     "color": "white",
+     "at": 0.15,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "PERO NO PODÉS ENTRAR...",
+     "y": 800,
+     "size": 68,
+     "color": "orange",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Bajás con equipo de buceo, cerca de un faro, y aparecen columnas y escaleras de piedra.",
+   "noauto": true,
+   "one_clip": true,
+   "clip": "c466.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "EQUIPO DE BUCEO",
+     "y": 450,
+     "size": 110,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "COLUMNAS",
+     "y": 630,
+     "size": 150,
+     "color": "teal",
+     "at": 2.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "y escaleras de piedra",
+     "y": 790,
+     "size": 70,
+     "color": "white",
+     "at": 3.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Hay una entrada, pero está derrumbada, y nadie pudo pasar todavía.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "timeline",
+     "items": [
+      [
+       "1",
+       "Faro"
+      ],
+      [
+       "2",
+       "Columnas"
+      ],
+      [
+       "3",
+       "Derrumbe"
+      ]
+     ],
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Los jugadores la llaman la Atlántida. Y Rockstar no dijo nada.",
+   "noauto": true,
+   "one_clip": true,
+   "clip": "c817.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿LA ATLÁNTIDA?",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Rockstar no dijo nada",
+     "y": 640,
+     "size": 70,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "¿Qué creés que hay del otro lado? Comentá.",
+   "noauto": true,
+   "clip": "c341.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿QUÉ HAY",
+     "y": 470,
+     "size": 150,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DEL OTRO LADO?",
+     "y": 640,
+     "size": 120,
+     "color": "orange",
+     "at": 0.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentá",
+     "y": 800,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

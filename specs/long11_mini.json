@@ -1,0 +1,4 @@
+{"bg_tags": ["deportivo", "atardecer", "playa"],
+ "A": {"lines": [["NO TE RECONOCEN", 180, "orange"]], "pills": [["PELO", "teal"], ["ROPA", "pink"], ["AUTO", "teal"]], "bottom": ["la policía de GTA 6", 100, "white"]},
+ "B": {"lines": [["10", 330, "orange"], ["SECRETOS ÚTILES", 120, "white"]], "pills": [], "bottom": ["¿cuántos sabías?", 100, "teal"]},
+ "C": {"lines": [["6 ESTRELLAS", 210, "pink"], ["y te escapás sin disparar", 90, "white"]], "pills": [], "bottom": ["¿cómo?", 120, "teal"]}}

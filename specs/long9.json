@@ -1,0 +1,1550 @@
+{
+ "slug": "pixel_curioso_10_cosas_raras",
+ "bg_tags": [
+  "ciudad",
+  "skyline",
+  "playa",
+  "agua"
+ ],
+ "scenes": [
+  {
+   "say": "Las diez cosas más raras que encontraron los jugadores en GTA 6, en su primer mes. Y la número uno necesita un truco de hace veinticuatro años.",
+   "els": [
+    {
+     "type": "text",
+     "t": "LAS 10 COSAS",
+     "y": 250,
+     "size": 150,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MÁS RARAS",
+     "y": 430,
+     "size": 170,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de GTA 6",
+     "y": 610,
+     "size": 90,
+     "color": "teal",
+     "at": 0.6,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "el #1: un truco de hace 24 años",
+     "y": 820,
+     "at": 4.0,
+     "size": 60
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Intro",
+   "clip": "h378.mp4"
+  },
+  {
+   "say": "Contá cuántas ya conocías. Al final te digo qué tan fan de GTA sos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTAS CONOCÍAS?",
+     "y": 330,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "anotá tu puntaje",
+     "y": 520,
+     "size": 80,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 4.5,
+   "clip": "h791.mp4"
+  },
+  {
+   "say": "Puesto diez. La radio.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#10",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA RADIO DE LOS 80",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#10 La radio de los 80",
+   "clip": "h174.mp4"
+  },
+  {
+   "say": "En GTA 6, prendés la radio de los ochenta, Váis Síti FM. ¿Quién la conduce?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 10",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUIÉN CONDUCE LA RADIO?",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Vice City FM · años 80",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h273.mp4"
+  },
+  {
+   "say": "Uird Al Iánkovic, el rey de las canciones en parodia. Él mismo lo confirmó: es uno de los conductores de la radio.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 10",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "\"WEIRD AL\" YANKOVIC",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el rey de la parodia",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "lo confirmó él mismo",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h751.mp4"
+  },
+  {
+   "say": "Un músico famoso por hacer versiones en broma de canciones de Michael Jackson y de Madonna, ahora te pone música mientras manejás por Váis Síti.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 10",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "DE PARODIAR A MICHAEL JACKSON",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "a conducir en Vice City",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h206.mp4"
+  },
+  {
+   "say": "Puesto nueve. La alcantarilla.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#9",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA ALCANTARILLA",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#9 La alcantarilla",
+   "clip": "h837.mp4"
+  },
+  {
+   "say": "En una alcantarilla hay un nido escondido. Cuatro tortuguitas, cajas de pizza, una sustancia verde que brilla... y una rata.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 9",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "4 TORTUGUITAS",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "pizza · sustancia verde · una rata",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "¿te suena?",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h118.mp4"
+  },
+  {
+   "say": "Sí: es un guiño a las Tortugas Ninja. Y si escaneás la sustancia verde con el celular del juego, queda guardada como sustancia intrigante.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 9",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "TORTUGAS NINJA",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "la sustancia: \"intrigante\"",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h229.mp4"
+  },
+  {
+   "say": "La publicación que mostró este hallazgo pasó los treinta mil me gusta.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 9",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "+30.000 ME GUSTA",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en una sola publicación",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h851.mp4"
+  },
+  {
+   "say": "Puesto ocho. Una misión para tirar la cadena.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#8",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "TIRAR LA CADENA",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#8 Tirar la cadena",
+   "clip": "h283.mp4"
+  },
+  {
+   "say": "Sí, leíste bien. El líder de un grupo que está en contra de tirar la cadena te manda a investigar una planta de tratamiento de agua.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "EL GRUPO DE LOS QUE",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "no tiran la cadena",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "una misión entera",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h483.mp4"
+  },
+  {
+   "say": "¿Y cómo termina esa misión?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿CÓMO TERMINA?",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h663.mp4"
+  },
+  {
+   "say": "Apretando un botón rojo gigante. Y el premio no es chiste: más resistencia para siempre.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN BOTÓN ROJO GIGANTE",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "premio: más resistencia",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "para siempre",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h661.mp4"
+  },
+  {
+   "say": "Puesto siete. La vaca.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#7",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA VACA QUE HABLA",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#7 La vaca que habla",
+   "clip": "h701.mp4"
+  },
+  {
+   "say": "En el campo de Leonida se escapó una vaca de concurso. Tiene una capa roja, un sombrero de flores, y se llama Túsi.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "TOOTSIE",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "capa roja · sombrero de flores",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "vaca de concurso",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h474.mp4"
+  },
+  {
+   "say": "Si la seguís por sus mugidos y la encontrás, te dice algo. ¿Qué te dice?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ TE DICE LA VACA?",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h519.mp4"
+  },
+  {
+   "say": "Salvame. En inglés, pero clarito. Y podés dejarla libre, para que se vaya corriendo hacia el atardecer.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "\"SAVE ME\"",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "\"salvame\"",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "y la dejás libre",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h278.mp4"
+  },
+  {
+   "say": "Puesto seis. La cámara prohibida.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#6",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA CÁMARA PROHIBIDA",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#6 La cámara prohibida",
+   "clip": "h341.mp4"
+  },
+  {
+   "say": "GTA 6 no trae vista en primera persona. Pero un jugador la encontró igual, gracias a un error.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "SIN PRIMERA PERSONA",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "pero un error la activa",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h233.mp4"
+  },
+  {
+   "say": "Guardás el celular, apretás varias veces el botón de la cámara, y de golpe estás viendo por los ojos del personaje.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "PRIMERA PERSONA",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "con un error del juego",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h388.mp4"
+  },
+  {
+   "say": "Tiene algunos errores visuales, y para salir tenés que volver a cargar la partida. Pero funciona bastante bien.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "FUNCIONA BASTANTE BIEN",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "para salir: recargar la partida",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h484.mp4"
+  },
+  {
+   "say": "Vamos por la mitad. ¿Cuántas conocías? Lo que viene es todavía más raro.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MITAD DEL CAMINO",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántas conocías?",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "clip": "h214.mp4"
+  },
+  {
+   "say": "Puesto cinco. El monstruo del pantano.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#5",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL MONSTRUO DEL PANTANO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#5 El monstruo del pantano",
+   "clip": "h513.mp4"
+  },
+  {
+   "say": "Leonida tiene su propio Pie Grande. Los vecinos le dicen Skánkeip: algo así como el mono zorrino.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "SKUNKAPE",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el \"mono zorrino\"",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "el Pie Grande de Leonida",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h096.mp4"
+  },
+  {
+   "say": "Hay carteles, sale en las noticias de la tele, y un experto te recluta para buscarlo. Pero ojo: solo con Yéison, y solo de noche.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "SOLO CON JASON",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "y solo de noche",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h175.mp4"
+  },
+  {
+   "say": "Y no lo inventó Rockstar: en los pantanos de la Florida real, hace años que hay gente que dice haber visto a un mono zorrino.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "TAMBIÉN EN FLORIDA",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "una leyenda de los pantanos reales",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h090.mp4"
+  },
+  {
+   "say": "Puesto cuatro. El rescate.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#4",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL RESCATE EN EL MAR",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#4 El rescate en el mar",
+   "clip": "h172.mp4"
+  },
+  {
+   "say": "Si nadás demasiado lejos, mar adentro, ¿quién te viene a buscar?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUIÉN TE RESCATA?",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "si nadás muy lejos",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h607.mp4"
+  },
+  {
+   "say": "Un perro. Con lentes de sol. Manejando una moto de agua.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN PERRO",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "con lentes de sol",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.2,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "en moto de agua",
+     "y": 640,
+     "at": 2.4,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h043.mp4"
+  },
+  {
+   "say": "Te lleva a su isla, donde podés jugar con sus amigos perros. Y si te portás bien, hasta te podés ganar sus lentes.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "SU PROPIA ISLA",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "y te ganás sus lentes",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h093.mp4"
+  },
+  {
+   "say": "Puesto tres. El ovni.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#3",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL OVNI DE LAS 2 AM",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#3 El ovni",
+   "clip": "h173.mp4"
+  },
+  {
+   "say": "A las dos de la mañana, cerca de un motel de ruta, te pueden secuestrar unos extraterrestres. Sí: una abducción.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "2:00 AM",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "cerca de un motel de ruta",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "abducción extraterrestre",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h610.mp4"
+  },
+  {
+   "say": "Y la cosa no termina ahí: podés rescatar a un alien. ¿Qué te da por rescatarlo?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ TE DA EL ALIEN?",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h463.mp4"
+  },
+  {
+   "say": "Mejoras para siempre: más salud, más resistencia y más concentración, para los dos protagonistas.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MEJORAS PARA SIEMPRE",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "salud · resistencia · concentración",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "para Jason y Lucía",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h742.mp4"
+  },
+  {
+   "say": "Y el trofeo se llama, justamente: la verdad está ahí afuera.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "\"LA VERDAD ESTÁ",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ahí afuera\"",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h806.mp4"
+  },
+  {
+   "say": "Puesto dos. La foto de dos mil veintiuno.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#2",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA FOTO DE 2021",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#2 La foto de 2021",
+   "clip": "h275.mp4"
+  },
+  {
+   "say": "En dos mil veintiuno, Rockstar sacó una versión renovada de GTA San Andreas. Y adentro había escondida la foto de una casa que nadie pudo ubicar.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA FOTO ESCONDIDA",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en San Andreas (2021)",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "nadie sabía de dónde era",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h521.mp4"
+  },
+  {
+   "say": "Durante cinco años, nadie supo de dónde era. Hasta que salió GTA 6, y la casa apareció en Leonida.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "5 AÑOS DESPUÉS",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "la casa está en GTA 6",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h502.mp4"
+  },
+  {
+   "say": "En el garaje vive un hombre convencido de que su vida es un videojuego. Tiene una nota que dice: es una simulación.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "\"IT'S A SIMULATION\"",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "\"es una simulación\"",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h555.mp4"
+  },
+  {
+   "say": "Y nombra a una jota y a una ele, como los únicos a los que no les aplican los límites. ¿Te suena? Yéison y Lucía.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "\"J\" Y \"L\"",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿Jason y Lucía?",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h175.mp4"
+  },
+  {
+   "say": "Y llegamos al número uno. El portal.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#1",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL PORTAL SECRETO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#1 El portal secreto",
+   "clip": "h396.mp4"
+  },
+  {
+   "say": "Un jugador descubrió un acertijo escondido por todo el mapa. Tenés que visitar doce subestaciones eléctricas, sin usar el viaje rápido.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "12 SUBESTACIONES",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "sin viaje rápido",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "un acertijo en todo el mapa",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h237.mp4"
+  },
+  {
+   "say": "¿Y qué forman, juntas, esas doce subestaciones?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ FORMAN LAS 12?",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h146.mp4"
+  },
+  {
+   "say": "Un truco del Váis Síti del año dos mil dos. Un código de hace veinticuatro años.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN TRUCO DE 2002",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de hace 24 años",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h378.mp4"
+  },
+  {
+   "say": "Después vas a una central eléctrica, entre las siete de la tarde y las seis de la mañana. Y se abre un portal.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "SE ABRE UN PORTAL",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de 19:00 a 06:00",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h791.mp4"
+  },
+  {
+   "say": "Del otro lado está el club Malibú, del Váis Síti original. Y te podés llevar la camisa y la moto de Tómi Verséti, el protagonista de aquel juego.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "VICE CITY 2002",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "la camisa y la moto de Tommy",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "del juego original",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h174.mp4"
+  },
+  {
+   "say": "Varios medios lo llaman el secreto más elaborado que se encontró hasta ahora en GTA 6.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "EL SECRETO MÁS ELABORADO",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de GTA 6, hasta ahora",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h273.mp4"
+  },
+  {
+   "say": "¿Cuántas conocías? De cero a tres, te falta explorar. De cuatro a siete, vas muy bien. Y de ocho a diez, conocés Leonida como nadie.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTAS CONOCÍAS?",
+     "y": 180,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "0 a 3 · te falta explorar",
+     "y": 360,
+     "size": 74,
+     "color": "dim",
+     "at": 2.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "4 a 7 · vas muy bien",
+     "y": 480,
+     "size": 74,
+     "color": "teal",
+     "at": 4.6,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "8 a 10 · EXPERTO EN LEONIDA",
+     "y": 610,
+     "size": 92,
+     "color": "orange",
+     "at": 6.5,
+     "font": "black"
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Tu puntaje",
+   "clip": "h751.mp4"
+  },
+  {
+   "say": "¿Cuál te pareció la más rara? ¿Y encontraste algo que no está en la lista? Contámelo en los comentarios, y suscribite a Píxel Curioso.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁL ES LA MÁS RARA?",
+     "y": 260,
+     "size": 110,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "contámelo en los comentarios",
+     "y": 460,
+     "at": 2.0,
+     "size": 66
+    },
+    {
+     "type": "text",
+     "t": "PIXEL CURIOSO · suscribite",
+     "y": 650,
+     "size": 68,
+     "color": "white",
+     "at": 6.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h206.mp4"
+  }
+ ]
+}

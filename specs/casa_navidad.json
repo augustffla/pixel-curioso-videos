@@ -1,0 +1,170 @@
+{
+ "slug": "pixel_curioso_casa_navidad",
+ "bg_tags": [
+  "casas",
+  "agua"
+ ],
+ "scenes": [
+  {
+   "say": "En GTA 6 hay una casa donde es Navidad todo el año.",
+   "noauto": true,
+   "clip": "c350.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "EN GTA 6",
+     "y": 440,
+     "size": 110,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "NAVIDAD",
+     "y": 620,
+     "size": 180,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "TODO EL AÑO",
+     "y": 800,
+     "size": 120,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Está en Key Lento, cerca de la casa de Jason. Tiene rayas rojas y blancas, y un Papá Noel en el techo.",
+   "noauto": true,
+   "clip": "c010.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "KEY LENTO",
+     "y": 450,
+     "size": 130,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ROJA Y BLANCA",
+     "y": 620,
+     "size": 110,
+     "color": "teal",
+     "at": 2.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "PAPÁ NOEL",
+     "y": 790,
+     "size": 130,
+     "color": "orange",
+     "at": 4.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Andá de noche: se prenden cientos de luces. Y afuera hay una lancha con nariz de reno.",
+   "noauto": true,
+   "clip": "c354.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "DE NOCHE",
+     "y": 450,
+     "size": 130,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "CIENTOS DE LUCES",
+     "y": 620,
+     "size": 100,
+     "color": "teal",
+     "at": 1.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "NARIZ DE RENO",
+     "y": 790,
+     "size": 110,
+     "color": "orange",
+     "at": 3.2,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Y hay un caniche navideño, que podés acariciar.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "timeline",
+     "items": [
+      [
+       "1",
+       "Casa"
+      ],
+      [
+       "2",
+       "Lancha"
+      ],
+      [
+       "3",
+       "Caniche"
+      ]
+     ],
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "¿La encontraste? Sí o no.",
+   "noauto": true,
+   "clip": "c349.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿YA LA",
+     "y": 470,
+     "size": 140,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ENCONTRASTE?",
+     "y": 640,
+     "size": 120,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "sí o no",
+     "y": 800,
+     "size": 70,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

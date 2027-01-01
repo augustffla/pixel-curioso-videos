@@ -1,0 +1,928 @@
+[
+ {
+  "slug": "pixel_curioso_13_anios_espera",
+  "spec": "specs/13anios.json",
+  "gancho": "Si naciste el día que salió GTA 5, hoy ya tenés trece años.",
+  "formato": "línea de tiempo"
+ },
+ {
+  "slug": "pixel_curioso_costo_gta6_latam",
+  "spec": "specs/long1.json",
+  "gancho": "En Argentina, para jugar GTA 6 necesitás más de cuatro sueldos mínimos. En Estados Unidos, alcanza con medio.",
+  "formato": "video largo países"
+ },
+ {
+  "slug": "pixel_curioso_gta6_precios_mundo",
+  "spec": "specs/precios.json",
+  "gancho": "El mismo GTA 6 puede costar más del doble según el país donde lo compres. ¿Dónde sale más barato?",
+  "formato": "países"
+ },
+ {
+  "slug": "pixel_curioso_gta6_presupuesto",
+  "spec": "specs/presupuesto.json",
+  "gancho": "GTA 6 sería el videojuego más caro de la historia. ¿Cuánto costó hacerlo?",
+  "formato": "escala absurda"
+ },
+ {
+  "slug": "pixel_curioso_gta6_real_o_falso_1",
+  "spec": "specs/realofalso1.json",
+  "gancho": "Tres datos de GTA 6. Dos son reales y uno es falso. ¿Lo adivinás?",
+  "formato": "real o falso"
+ },
+ {
+  "slug": "pixel_curioso_rof2",
+  "spec": "specs/rof2.json",
+  "gancho": "Te apuesto a que no adivinás cuál de estos tres datos de GTA 6 es mentira.",
+  "formato": "real o falso"
+ },
+ {
+  "slug": "pixel_curioso_rof3",
+  "spec": "specs/rof3.json",
+  "gancho": "Solo uno de estos datos es falso. Y te va a costar encontrarlo.",
+  "formato": "real o falso"
+ },
+ {
+  "slug": "pixel_curioso_rof4",
+  "spec": "specs/rof4.json",
+  "gancho": "Uno de estos datos de GTA 6 es mentira. ¿Lo detectás antes del final?",
+  "formato": "real o falso"
+ },
+ {
+  "slug": "pixel_curioso_gta6_dias_de_trabajo",
+  "spec": "specs/salario.json",
+  "gancho": "En Argentina hay que trabajar ocho días para pagar GTA 6. En Uruguay, menos de tres.",
+  "formato": "países"
+ },
+ {
+  "slug": "pixel_curioso_gta6_40mil_millones",
+  "spec": "specs/vistas.json",
+  "gancho": "Antes de salir, cada persona del planeta ya había visto GTA 6 cinco veces. En promedio.",
+  "formato": "escala absurda"
+ },
+ {
+  "slug": "pixel_curioso_real_o_falso_16",
+  "spec": "specs/long2.json",
+  "gancho": "16 datos de GTA 6: real o falso",
+  "formato": "video largo real o falso",
+  "fecha_publicacion": "2026-11-29 17:00",
+  "nota": "Usa 16 datos: tráiler 90M/24h, 2 protagonistas, Vice City/Leonida, caimanes, PC después, Miami, US$79,99, GTA5 > películas, tráiler dic 2023, GTA5 230M, 13 años, 40.000M vistas, Ultimate +US$20, Argentina US$96,79, PS5 por chips, presupuesto +US$1.000M"
+ },
+ {
+  "slug": "pixel_curioso_teaser_anios",
+  "spec": "specs/teaser1.json",
+  "gancho": "Este dato de GTA 6 parece obvio, pero ojo",
+  "formato": "adelanto real o falso",
+  "fecha_publicacion": "2026-11-30 18:00"
+ },
+ {
+  "slug": "pixel_curioso_teaser_ps5",
+  "spec": "specs/teaser2.json",
+  "gancho": "¿Por qué la PS5 está más cara?",
+  "formato": "adelanto real o falso",
+  "fecha_publicacion": "2026-12-01 18:00"
+ },
+ {
+  "slug": "pixel_curioso_teaser_protagonista",
+  "spec": "specs/teaser3.json",
+  "gancho": "A ver si sabés esto de GTA 6",
+  "formato": "adelanto real o falso",
+  "fecha_publicacion": "2026-12-02 18:00"
+ },
+ {
+  "slug": "pixel_curioso_gta6_primer_dia",
+  "spec": "specs/primerdia.json",
+  "gancho": "En un solo día, GTA 6 vendió tres mil setecientos noventa millones de dólares.",
+  "formato": "escala absurda",
+  "fecha_publicacion": "2026-11-30 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=4532998145827426299",
+  "nota": "US$3.790M primer día (oficial Take-Two), ~US$44.000/seg promedio, GTA 5 >US$800M primer día, más de 4 veces"
+ },
+ {
+  "slug": "pixel_curioso_rof5",
+  "spec": "specs/rof5.json",
+  "gancho": "Dos de estos datos de GTA 6 son reales y uno es mentira. ¿Cuál es?",
+  "formato": "real o falso",
+  "fecha_publicacion": "2026-11-30 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-3342639210156438171",
+  "nota": "Huracanes y tormentas tropicales (real), +170 especies de animales (real), 3M copias antes de salir (falso: 32,5M, récord)"
+ },
+ {
+  "slug": "pixel_curioso_gta6_semana_paises",
+  "spec": "specs/semana.json",
+  "gancho": "En una semana, GTA 6 vendió más copias que habitantes tiene Argentina.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-02 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=3742381083952500449",
+  "nota": "~53M copias 1ª semana (estimación Alinea), Argentina 46M (censo 2022), Chile 18,5M (censo 2024), Uruguay 3,4M (censo 2023), ~15 copias por uruguayo"
+ },
+ {
+  "slug": "pixel_curioso_rof6",
+  "spec": "specs/rof6.json",
+  "gancho": "Uno de estos tres datos de GTA 6 es falso. Y es más difícil de lo que parece.",
+  "formato": "real o falso",
+  "fecha_publicacion": "2026-12-02 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=8366963625082768398",
+  "nota": "Se atrasó dos veces (real), 3 de cada 4 copias en PS5 1ª semana (real, estimación Alinea ~76%), <1M jugadores con 50 h (falso: ~7M, estimación); extra 250.000 con +100 h"
+ },
+ {
+  "slug": "pixel_curioso_mas_o_menos_12",
+  "spec": "specs/long3.json",
+  "gancho": "Doce números de GTA 6. ¿Más o menos? El último casi nadie lo acierta.",
+  "formato": "video largo más o menos",
+  "fecha_publicacion": "2026-12-01T20:05",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-4801278531025091493"
+ },
+ {
+  "slug": "pixel_curioso_caimanes_montevideo",
+  "spec": "specs/caimanes.json",
+  "gancho": "En la Florida real, la que inspira GTA 6, hay casi tantos caimanes como gente en Montevideo.",
+  "formato": "real vs juego / países",
+  "fecha_publicacion": "2026-12-03 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=1663516960461964276",
+  "nota": "~1,3M caimanes en Florida (estimación FWC y UF/IFAS), en los 67 condados; Montevideo 1.302.954 hab. (censo 2023). 26,7 s"
+ },
+ {
+  "slug": "pixel_curioso_cuanto_sabes_saga",
+  "spec": "specs/long4.json",
+  "gancho": "¿Cuánto sabés de la saga GTA? Veinte preguntas, de fácil a imposible.",
+  "formato": "video largo quiz opción múltiple",
+  "fecha_publicacion": "2026-12-03 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=3009696988312128274",
+  "nota": "20 preguntas A/B/C de la saga (Liberty City=NY, Los Santos=LA, Las Venturas=Las Vegas, 3 protagonistas GTA5, vista desde arriba, GTA3 1º en 3D, GTA1 1997, Vice City 1986, San Andreas 1992, GTA4 2008, GTA Online 2013, GTA5 en 3 generaciones, San Andreas más vendido PS2 17,3M, Escocia/Dundee, ibas a ser policía, Race'n'Chase, London 1969, Chinatown Wars DS, US$1.000M en 3 días, 7 Guinness). 5,93 min. Títulos B/C y prompts en Drive 2026-12-03"
+ },
+ {
+  "slug": "pixel_curioso_rof_musica",
+  "spec": "specs/rof_musica.json",
+  "gancho": "¿Real o falso? GTA 6 saca un disco aparte con su música, y sale el once de diciembre.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-03 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=8135995516060254447",
+  "nota": "Original Score de Justice, 11/12/2026, 30 temas, streaming/CD/vinilo (anunciado por Rockstar 29/10). 22,8 s, cuenta 3-2-1"
+ },
+ {
+  "slug": "pixel_curioso_una_hora_por_dia",
+  "spec": "specs/una_hora.json",
+  "gancho": "Si jugás GTA 6 una hora por día, ¿cuándo terminás la historia?",
+  "formato": "si naciste / vos (personal)",
+  "fecha_publicacion": "2026-12-04 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-6319493212130164454",
+  "voz": "Gemini Orus"
+ },
+ {
+  "slug": "pixel_curioso_leonida_vs_florida",
+  "spec": "specs/long5.json",
+  "gancho": "Te muestro once lugares de GTA 6 y vos adivinás en qué lugar real se inspiran. Y la última pregunta tiene que ver con Uruguay.",
+  "formato": "video largo quiz real vs juego",
+  "fecha_publicacion": "2026-12-04 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-5110093208531875082",
+  "voz": "Gemini Orus",
+  "drive": "https://drive.google.com/file/d/18bkzFMlFQy5QKSxFYqwYBicChkEHr4iO/view"
+ },
+ {
+  "slug": "pixel_curioso_rof_caja_sin_disco",
+  "spec": "specs/rof_caja.json",
+  "gancho": "¿Real o falso? La caja de GTA 6 no trae disco.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-04 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-8272454791270154095",
+  "voz": "Gemini Orus"
+ },
+ {
+  "slug": "pixel_curioso_primer_finde_record",
+  "spec": "specs/primer_finde.json",
+  "gancho": "Si jugaste GTA 6 el primer fin de semana, sos parte de un récord.",
+  "formato": "si naciste / vos (personal)",
+  "fecha_publicacion": "2026-12-05 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=2808257435673448104",
+  "voz": "Gemini Orus"
+ },
+ {
+  "slug": "pixel_curioso_que_salio_primero",
+  "spec": "specs/long6.json",
+  "gancho": "¿Qué salió primero? ¿GTA, o Pokémon? Te hago catorce preguntas así. Y la última se define por diez días, y tiene que ver con Messi.",
+  "formato": "video largo quiz qué salió primero",
+  "fecha_publicacion": "2026-12-05 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-3224006939748055880",
+  "voz": "Gemini Orus"
+ },
+ {
+  "slug": "pixel_curioso_rof_cartas_panini",
+  "spec": "specs/rof_panini.json",
+  "gancho": "¿Real o falso? GTA 6 tiene sus propias cartas Panini.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-05 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=7771296589231378350",
+  "voz": "Gemini Orus"
+ },
+ {
+  "slug": "pixel_curioso_33mil_personajes",
+  "spec": "specs/personajes33mil.json",
+  "gancho": "Si saludaras a un personaje distinto de GTA 6 por día, tardarías más de noventa años en conocerlos a todos.",
+  "formato": "si naciste / vos (personal)",
+  "fecha_publicacion": "2026-12-06 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=5649601931631152602",
+  "voz": "Gemini Orus"
+ },
+ {
+  "slug": "pixel_curioso_noticias_real_o_falso",
+  "spec": "specs/long7.json",
+  "gancho": "Te traigo catorce noticias de GTA 6. Algunas son reales, y otras me las inventé. ¿Las detectás? Y la última es un récord que ningún videojuego había logrado en la historia.",
+  "formato": "video largo real o falso noticias",
+  "fecha_publicacion": "2026-12-06 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-5244268965280920617",
+  "voz": "Gemini Orus"
+ },
+ {
+  "slug": "pixel_curioso_rof_fuente_juventud",
+  "spec": "specs/rof_fuente.json",
+  "gancho": "¿Real o falso? En GTA 6 hay una Fuente de la Juventud.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-06 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=7118346530295858482",
+  "voz": "Gemini Orus"
+ },
+ {
+  "slug": "pixel_curioso_brian_15mil_frases",
+  "spec": "specs/brian15mil.json",
+  "gancho": "Si escucharas una frase por minuto de un solo personaje de GTA 6, sin dormir, tardarías más de diez días.",
+  "formato": "si naciste / vos (personal)",
+  "fecha_publicacion": "2026-12-07 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=36989813671151289"
+ },
+ {
+  "slug": "pixel_curioso_gta5_vs_gta6",
+  "spec": "specs/long8.json",
+  "gancho": "GTA cinco contra GTA 6. Te hago doce preguntas, y en cada una tenés que adivinar cuál gana. Y la última todavía no está decidida: se define este jueves.",
+  "formato": "video largo comparación GTA 5 vs GTA 6",
+  "fecha_publicacion": "2026-12-07 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-758963817462543011"
+ },
+ {
+  "slug": "pixel_curioso_rof_tenis",
+  "spec": "specs/rof_tenis.json",
+  "gancho": "¿Real o falso? En GTA 6 podés jugar al tenis.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-07 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=5062510014738415946"
+ },
+ {
+  "slug": "pixel_curioso_pc_574_dias",
+  "spec": "specs/pc574.json",
+  "gancho": "Si jugás en PC, GTA cinco te hizo esperar quinientos setenta y cuatro días.",
+  "formato": "si naciste / vos (personal)",
+  "fecha_publicacion": "2026-12-08 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=4813878631356909436",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ]
+ },
+ {
+  "slug": "pixel_curioso_tga_hora_pais",
+  "spec": "specs/tga_hora.json",
+  "gancho": "La música de GTA 6 va a sonar en vivo este jueves.",
+  "formato": "comparación países",
+  "fecha_publicacion": "2026-12-08 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-6689569569472361549",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ]
+ },
+ {
+  "slug": "pixel_curioso_rof_mapa",
+  "spec": "specs/rof_mapa.json",
+  "gancho": "¿Real o falso? El mapa de papel de GTA 6 se vende aparte.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-08 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=2829419276013880778",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ]
+ },
+ {
+  "slug": "pixel_curioso_rof_vaciar_lago",
+  "spec": "specs/rof_lago.json",
+  "gancho": "¿Real o falso? En GTA 6 podés vaciar un lago entero.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-09 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-3992962064689643355"
+ },
+ {
+  "slug": "pixel_curioso_10_cosas_raras",
+  "spec": "specs/long9.json",
+  "gancho": "Las diez cosas más raras que encontraron los jugadores en GTA 6, en su primer mes. Y la número uno necesita un truco de hace veinticuatro años.",
+  "formato": "video largo ranking",
+  "fecha_publicacion": "2026-12-09 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-4921174190528314716"
+ },
+ {
+  "slug": "pixel_curioso_descarga_pais",
+  "spec": "specs/descarga_pais.json",
+  "gancho": "GTA 6 pesa doscientos doce gigas. ¿Cuánto tarda en bajar en tu país?",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-09 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-9102208484696439836"
+ },
+ {
+  "slug": "pixel_curioso_rof_zelda_1998",
+  "spec": "specs/rof_zelda.json",
+  "gancho": "¿Real o falso? Esta noche, GTA 6 compite contra un juego de 1998.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-10 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-8828943600648566824",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ],
+  "voz": "Gemini Orus",
+  "duracion_s": 28.4
+ },
+ {
+  "slug": "pixel_curioso_reservas_paises",
+  "spec": "specs/reservas_paises.json",
+  "gancho": "Antes de salir, GTA 6 ya había vendido 32,5 millones de copias.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-10 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-3752107238924399078",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ],
+  "voz": "Gemini Orus",
+  "duracion_s": 24.1
+ },
+ {
+  "slug": "pixel_curioso_actriz_lucia",
+  "spec": "specs/actriz_lucia.json",
+  "gancho": "Rockstar nunca dijo quién hace de Lucía. Pero los premios la delataron.",
+  "formato": "secreto / premios",
+  "fecha_publicacion": "2026-12-10 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=557876443264860301",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ],
+  "voz": "Gemini Orus",
+  "duracion_s": 24.3
+ },
+ {
+  "slug": "pixel_curioso_miami_vs_tu_ciudad",
+  "spec": "specs/miami_ciudades.json",
+  "gancho": "La ciudad real de GTA 6 tiene menos gente que Montevideo.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-11 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=6856598043702019347",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ],
+  "voz": "Gemini Orus",
+  "duracion_s": 24.4
+ },
+ {
+  "slug": "pixel_curioso_trucos_real_o_falso",
+  "spec": "specs/long10.json",
+  "gancho": "Te traigo catorce cosas sobre los trucos de GTA 6. Algunas son reales, y otras me las inventé. ¿Las detectás? Y la última es el truco más difícil de conseguir de todo el juego.",
+  "formato": "video largo real o falso (trucos)",
+  "fecha_publicacion": "2026-12-11 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=8579642530911505300",
+  "redes": [
+   "youtube"
+  ],
+  "voz": "Gemini Orus",
+  "duracion_s": 356,
+  "titulo": "14 \"trucos\" de GTA 6… y 6 son mentira",
+  "miniatura": "A"
+ },
+ {
+  "slug": "pixel_curioso_rof_huevo_torre",
+  "spec": "specs/rof_huevo.json",
+  "gancho": "¿Real o falso? En GTA 6, desde la torre más alta, le tirás un huevo a un auto.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-11 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-6143709238238032287",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ],
+  "voz": "Gemini Orus",
+  "duracion_s": 22.9
+ },
+ {
+  "slug": "pixel_curioso_premios_zelda",
+  "spec": "specs/premios_zelda.json",
+  "gancho": "GTA 6 ganó el juego del año. Pero perdió contra Zelda.",
+  "formato": "frase sin terminar / premios",
+  "fecha_publicacion": "2026-12-12 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=2945810320149663300",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ],
+  "voz": "Gemini Orus",
+  "duracion_s": 20.1
+ },
+ {
+  "slug": "pixel_curioso_calor_diciembre",
+  "spec": "specs/calor_diciembre.json",
+  "gancho": "En diciembre, Buenos Aires tiene más calor que la ciudad de GTA 6.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-12 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-497820245546743383",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ],
+  "voz": "Gemini Orus",
+  "duracion_s": 26.0
+ },
+ {
+  "slug": "pixel_curioso_rof_postal_liberty",
+  "spec": "specs/rof_postal_liberty.json",
+  "gancho": "¿Real o falso? GTA 6 esconde una postal de la ciudad de GTA 4.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-12 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=6444406474195749466",
+  "redes": [
+   "youtube",
+   "tiktok"
+  ],
+  "voz": "Gemini Orus",
+  "duracion_s": 21.5
+ },
+ {
+  "slug": "pixel_curioso_rof_payaso_ascensor",
+  "spec": "specs/rof_payaso_ascensor.json",
+  "gancho": "¿Real o falso? En GTA 6, en un ascensor, te aparece un payaso.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-13 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-272128618213980954"
+ },
+ {
+  "slug": "pixel_curioso_floridas_por_pais",
+  "spec": "specs/floridas_por_pais.json",
+  "gancho": "Uruguay es más grande que la Florida, el estado que inspira GTA 6.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-13 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-5441934654594792043"
+ },
+ {
+  "slug": "pixel_curioso_nieve_escondida",
+  "spec": "specs/nieve_escondida.json",
+  "gancho": "GTA 6 tiene nieve. Pero vos no la podés ver.",
+  "formato": "frase sin terminar / secreto en archivos",
+  "fecha_publicacion": "2026-12-13 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-4195437236527939012"
+ },
+ {
+  "slug": "pixel_curioso_distancia_vice_city",
+  "spec": "specs/distancia_vice_city.json",
+  "gancho": "Madrid y Buenos Aires están a la misma distancia de la ciudad de GTA 6.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-14 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-2259263788140312523"
+ },
+ {
+  "slug": "pixel_curioso_10_cosas_que_nadie_sabe",
+  "spec": "specs/long11.json",
+  "gancho": "Diez cosas que podés hacer en GTA 6, y que casi nadie sabe. Y la número uno te sirve para escaparte de la policía, sin disparar ni una bala.",
+  "formato": "video largo ranking (mecánicas útiles)",
+  "fecha_publicacion": "2026-12-14 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=141553595148749630"
+ },
+ {
+  "slug": "pixel_curioso_rof_kraken",
+  "spec": "specs/rof_kraken.json",
+  "gancho": "¿Real o falso? En el fondo del mar de GTA 6 hay un pulpo gigante.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-14 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-8410615934457590155"
+ },
+ {
+  "slug": "pixel_curioso_florida_gente",
+  "spec": "specs/florida_gente.json",
+  "gancho": "Florida es más chica que Uruguay. Pero tiene casi siete veces más gente.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-15 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=788748292415047975"
+ },
+ {
+  "slug": "pixel_curioso_final_volves_atras",
+  "spec": "specs/final_volves_atras.json",
+  "gancho": "Si terminás GTA 6, el juego te manda para atrás.",
+  "formato": "vos / qué pasa después del final",
+  "fecha_publicacion": "2026-12-15 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-2651094426967847162"
+ },
+ {
+  "slug": "pixel_curioso_rof_cangrejo",
+  "spec": "specs/rof_cangrejo.json",
+  "gancho": "¿Real o falso? En un pantano de GTA 6 vive un cangrejo gigante.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-15 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=1133292583901873814"
+ },
+ {
+  "slug": "pixel_curioso_velocidad_maxima",
+  "spec": "specs/velocidad_maxima.json",
+  "gancho": "En Argentina podés manejar más rápido que en la Florida de GTA 6.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-16 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=1932562020747528362"
+ },
+ {
+  "slug": "pixel_curioso_10_peliculas_escondidas",
+  "spec": "specs/long12.json",
+  "gancho": "Diez películas y series que Rockstar escondió en GTA 6. A ver cuántas reconocés. Y la número uno es la película más famosa que pasa en Miami.",
+  "formato": "video largo ranking (películas escondidas)",
+  "fecha_publicacion": "2026-12-16 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-2670917654572216761"
+ },
+ {
+  "slug": "pixel_curioso_rof_llorona",
+  "spec": "specs/rof_llorona.json",
+  "gancho": "¿Real o falso? En GTA 6 te aparece La Llorona.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-16 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=2500078336564807572"
+ },
+ {
+  "slug": "pixel_curioso_edad_manejar",
+  "spec": "specs/edad_manejar.json",
+  "gancho": "En la Florida de GTA 6, a los quince años ya podés manejar.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-17 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=6824465794704492177"
+ },
+ {
+  "slug": "pixel_curioso_tienda_cerrada",
+  "spec": "specs/tienda_cerrada.json",
+  "gancho": "GTA 6 tiene una tienda de tatuajes. Pero vos capaz no podés entrar.",
+  "formato": "frase sin terminar / secreto",
+  "fecha_publicacion": "2026-12-17 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-3921167567085744951"
+ },
+ {
+  "slug": "pixel_curioso_rof_faro_fantasmas",
+  "spec": "specs/rof_faro_fantasmas.json",
+  "gancho": "¿Real o falso? En un faro de GTA 6, de noche, aparecen dos fantasmas.",
+  "formato": "real o falso de 1 dato",
+  "fecha_publicacion": "2026-12-17 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=8411100390167038871"
+ },
+ {
+  "slug": "pixel_curioso_florida_plana",
+  "spec": "specs/florida_plana.json",
+  "gancho": "La Florida de GTA 6 es más plana que Uruguay.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-18 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-2440180140417335082"
+ },
+ {
+  "slug": "pixel_curioso_10_guinos_rockstar",
+  "spec": "specs/long13.json",
+  "gancho": "Diez cosas de otros juegos de Rockstar que están escondidas en GTA 6. A ver cuántas reconocés. Y la número uno está en la casa de Jason, y casi nadie la vio.",
+  "formato": "video largo ranking (guiños a otros juegos de Rockstar)",
+  "fecha_publicacion": "2026-12-18 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=362652751032700274"
+ },
+ {
+  "slug": "pixel_curioso_pistola_lucia",
+  "spec": "specs/pistola_lucia.json",
+  "gancho": "Lucía tira un arma al principio de GTA 6. Y sigue ahí.",
+  "formato": "frase sin terminar / secreto",
+  "fecha_publicacion": "2026-12-18 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-5525779055546708183"
+ },
+ {
+  "slug": "pixel_curioso_alcohol_volante",
+  "spec": "specs/alcohol_volante.json",
+  "gancho": "La Florida de GTA 6 te deja manejar con algo de alcohol. Uruguay, no.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-19 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=777987830565457341"
+ },
+ {
+  "slug": "pixel_curioso_ovni_secuestro",
+  "spec": "specs/ovni_secuestro.json",
+  "gancho": "GTA 6 tiene un ovni. Pero primero te tiene que secuestrar.",
+  "formato": "frase sin terminar / secreto",
+  "fecha_publicacion": "2026-12-19 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=2777324371294637284"
+ },
+ {
+  "slug": "pixel_curioso_codigo_garaje",
+  "spec": "specs/codigo_garaje.json",
+  "gancho": "Anotá este número: cero nueve, dos tres, uno nueve. Abre un garaje en GTA 6.",
+  "formato": "vos / código para anotar",
+  "fecha_publicacion": "2026-12-19 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-2034627447833474235"
+ },
+ {
+  "slug": "pixel_curioso_edad_cerveza",
+  "spec": "specs/edad_cerveza.json",
+  "gancho": "En la Florida de GTA 6, hasta los veintiuno no te venden ni una cerveza.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-20 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-1918466136484067408"
+ },
+ {
+  "slug": "pixel_curioso_vecino_simulacion",
+  "spec": "specs/vecino_simulacion.json",
+  "gancho": "Un vecino de GTA 6 sabe que está en un videojuego.",
+  "formato": "frase sin terminar / secreto",
+  "fecha_publicacion": "2026-12-20 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=5442222759486115083"
+ },
+ {
+  "slug": "pixel_curioso_casa_navidad",
+  "spec": "specs/casa_navidad.json",
+  "gancho": "En GTA 6 hay una casa donde es Navidad todo el año.",
+  "formato": "vos / lugar de estación (Navidad)",
+  "fecha_publicacion": "2026-12-20 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-7083510346924407827"
+ },
+ {
+  "slug": "pixel_curioso_moto_sin_casco",
+  "spec": "specs/moto_sin_casco.json",
+  "gancho": "En la Florida de GTA 6, podés andar en moto sin casco.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-21 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-4079285991054293409"
+ },
+ {
+  "slug": "pixel_curioso_miami_vs_montevideo",
+  "spec": "specs/long14.json",
+  "gancho": "Váis Síti está inspirada en Miami. ¿Dónde es más caro vivir, en Miami o en Montevideo?",
+  "formato": "video largo quiz países (¿dónde es más caro?)",
+  "fecha_publicacion": "2026-12-21 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-104551663222569246",
+  "titulos": [
+   "La Vice City real contra Montevideo: 10 precios que no vas a creer",
+   "Uruguay le gana a Miami en lo caro: 10 precios de la Vice City real",
+   "¿Vivir en la Vice City real o en Uruguay? El resultado duele"
+  ],
+  "drive": "https://drive.google.com/drive/folders/190PO4EIlcBrpPUAn2b8f73nGQ6g_17VC"
+ },
+ {
+  "slug": "pixel_curioso_bloque_mario",
+  "spec": "specs/bloque_mario.json",
+  "gancho": "En GTA 6 hay un bloque de Mario escondido.",
+  "formato": "vos / secreto raro y visual",
+  "fecha_publicacion": "2026-12-21 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=4028402313784610511"
+ },
+ {
+  "slug": "pixel_curioso_cinturon_atras",
+  "spec": "specs/cinturon_atras.json",
+  "gancho": "En la Florida de GTA 6, si vas atrás, no tenés que usar cinturón.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-23 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=3577905691699137783"
+ },
+ {
+  "slug": "pixel_curioso_10_series_escondidas",
+  "spec": "specs/long15.json",
+  "gancho": "Diez series, películas y juegos que no son de Rockstar, y que están escondidos en GTA 6. A ver cuántos reconocés. Y el número uno es una de las escenas más famosas de la tele, y está arriba de un techo.",
+  "formato": "video largo ranking (series, películas y juegos no Rockstar)",
+  "fecha_publicacion": "2026-12-23 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-8299347175428043840"
+ },
+ {
+  "slug": "pixel_curioso_caja_4444",
+  "spec": "specs/caja_4444.json",
+  "gancho": "Anotá este número: cuatro, cuatro, cuatro, cuatro. Abre una caja fuerte en GTA 6.",
+  "formato": "vos / código para anotar",
+  "fecha_publicacion": "2026-12-23 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-1161514830619324954"
+ },
+ {
+  "slug": "pixel_curioso_celular_manejando",
+  "spec": "specs/celular_manejando.json",
+  "gancho": "En la Florida de GTA 6, podés manejar hablando por celular, con el celular en la mano.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-24 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=4579867899459619442"
+ },
+ {
+  "slug": "pixel_curioso_leviatan",
+  "spec": "specs/leviatan.json",
+  "gancho": "GTA 6 tiene un monstruo marino. Pero solo quedan sus huesos.",
+  "formato": "frase sin terminar / secreto",
+  "fecha_publicacion": "2026-12-24 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-7558348410804943270"
+ },
+ {
+  "slug": "pixel_curioso_bunker_010317",
+  "spec": "specs/bunker_010317.json",
+  "gancho": "Anotá este número: cero, uno, cero, tres, uno, siete. Abre un búnker secreto en GTA 6.",
+  "formato": "vos / código para anotar",
+  "fecha_publicacion": "2026-12-24 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-6077965611125223566"
+ },
+ {
+  "slug": "pixel_curioso_derecha_en_rojo",
+  "spec": "specs/derecha_en_rojo.json",
+  "gancho": "En la Florida de GTA 6, con el semáforo en rojo, podés doblar a la derecha.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-25 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=4316877832591527058"
+ },
+ {
+  "slug": "pixel_curioso_10_codigos_secretos",
+  "spec": "specs/long16.json",
+  "gancho": "Diez códigos secretos de GTA 6, y lo que abren. Anotalos, porque al final te pregunto uno. Y el número uno es una palabra en inglés que, en una calculadora, te da un tanque.",
+  "formato": "video largo ranking (códigos, ¿dónde está la clave?)",
+  "fecha_publicacion": "2026-12-25 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=6859201277471769374"
+ },
+ {
+  "slug": "pixel_curioso_torre_quemada",
+  "spec": "specs/torre_quemada.json",
+  "gancho": "GTA 6 tiene una torre quemada. Y de noche, su radio hace ruidos.",
+  "formato": "frase sin terminar / misterio",
+  "fecha_publicacion": "2026-12-25 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-7383213445446743913"
+ },
+ {
+  "slug": "pixel_curioso_luces_de_dia",
+  "spec": "specs/luces_de_dia.json",
+  "gancho": "En la Florida de GTA 6, de día, podés manejar con las luces apagadas.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-26 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=4943983759564031414"
+ },
+ {
+  "slug": "pixel_curioso_carteles_consume",
+  "spec": "specs/carteles_consume.json",
+  "gancho": "Los carteles de Vice City esconden una palabra. Y es una orden.",
+  "formato": "frase sin terminar / secreto visual",
+  "fecha_publicacion": "2026-12-26 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=4180711544502567509"
+ },
+ {
+  "slug": "pixel_curioso_caja_23554",
+  "spec": "specs/caja_23554.json",
+  "gancho": "Anotá este número: dos, tres, cinco, cinco, cuatro. Abre una caja fuerte en GTA 6.",
+  "formato": "vos / código para anotar",
+  "fecha_publicacion": "2026-12-27 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=1258952340383418445"
+ },
+ {
+  "slug": "pixel_curioso_faro_animado",
+  "spec": "motor/animados/faro/faro.py",
+  "gancho": "No subas a este faro de GTA 6 de noche.",
+  "formato": "animado",
+  "fecha_publicacion": "2026-12-26 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-4770838895348989609"
+ },
+ {
+  "slug": "pixel_curioso_matricula_adelante",
+  "spec": "specs/matricula_adelante.json",
+  "gancho": "En la Florida de GTA 6, los autos no llevan matrícula adelante.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-27 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=8730628977726146441"
+ },
+ {
+  "slug": "pixel_curioso_lago_animado",
+  "spec": "motor/animados/lago/lago.py",
+  "gancho": "En GTA 6 podés vaciar un lago entero.",
+  "formato": "animado",
+  "secreto_n": 1,
+  "fecha_publicacion": "2026-12-27 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=1881274964167442820"
+ },
+ {
+  "slug": "pixel_curioso_caja_camioneta",
+  "spec": "specs/caja_camioneta.json",
+  "gancho": "En la Florida de GTA 6, podés viajar en la caja de una camioneta.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-28 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-5919590191225290389"
+ },
+ {
+  "slug": "pixel_curioso_8_secretos_messi",
+  "spec": "specs/long17.json",
+  "gancho": "Ocho secretos de GTA 6 que casi nadie encontró. En el número dos aparece Messi. Y el número uno es un videojuego entero, escondido adentro de GTA 6.",
+  "formato": "video largo ranking (secretos, ¿cuántos conocías?)",
+  "fecha_publicacion": "2026-12-28 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=4327141002862478237"
+ },
+ {
+  "slug": "pixel_curioso_ovni_animado",
+  "spec": "motor/animados/ovni/ovni.py",
+  "gancho": "En GTA 6, un ovni te puede secuestrar.",
+  "formato": "animado",
+  "secreto_n": 2,
+  "fecha_publicacion": "2026-12-28 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=7985667555677979145"
+ },
+ {
+  "slug": "pixel_curioso_velocidad_minima",
+  "spec": "specs/velocidad_minima.json",
+  "gancho": "En la Florida de GTA 6, en la autopista te multan por ir despacio.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-29 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=8924443061340096659"
+ },
+ {
+  "slug": "pixel_curioso_ruinas_mar",
+  "spec": "specs/ruinas_mar.json",
+  "gancho": "GTA 6 tiene unas ruinas bajo el mar. Pero no podés entrar.",
+  "formato": "frase sin terminar / secreto visual",
+  "fecha_publicacion": "2026-12-29 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=7755648673388971808"
+ },
+ {
+  "slug": "pixel_curioso_cangrejo_animado",
+  "spec": "motor/animados/cangrejo/cangrejo.py",
+  "gancho": "En GTA 6 vive un cangrejo gigante.",
+  "formato": "animado",
+  "secreto_n": 3,
+  "fecha_publicacion": "2026-12-29 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-7167227296178094058"
+ },
+ {
+  "slug": "pixel_curioso_nene_adelante",
+  "spec": "specs/nene_adelante.json",
+  "gancho": "En la Florida de GTA 6, un nene puede ir en el asiento de adelante.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-30 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=7737895338749152532"
+ },
+ {
+  "slug": "pixel_curioso_9_famosos_volver_al_futuro",
+  "spec": "specs/long18.json",
+  "gancho": "Nueve películas y juegos famosos escondidos en GTA 6. Uno es la casa de Barbie. Y el número uno es el auto más famoso del cine. Pero no es el que pensás.",
+  "formato": "video largo ranking (¿de qué es?, películas y juegos famosos)",
+  "titulo": "Encontré la casa de Barbie y el auto de Volver al Futuro en GTA 6",
+  "fecha_publicacion": "2026-12-30 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-8612023810326180718"
+ },
+ {
+  "slug": "pixel_curioso_perro_animado",
+  "spec": "motor/animados/perro/perro.py",
+  "gancho": "En GTA 6, un perro te puede rescatar del mar.",
+  "formato": "animado",
+  "secreto_n": 4,
+  "fecha_publicacion": "2026-12-30 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-3330938240748994095"
+ },
+ {
+  "slug": "pixel_curioso_fuegos_hoy",
+  "spec": "specs/fuegos_hoy.json",
+  "gancho": "Hoy, en la Florida de GTA 6, tirar fuegos artificiales es legal.",
+  "formato": "países",
+  "fecha_publicacion": "2026-12-31 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=6789175869502541476",
+  "secreto_n": null
+ },
+ {
+  "slug": "pixel_curioso_nieve_miami",
+  "spec": "specs/nieve_miami.json",
+  "gancho": "En Miami nevó una sola vez desde que hay registros.",
+  "formato": "frase sin terminar / secreto visual",
+  "fecha_publicacion": "2026-12-31 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=6356338451486755943",
+  "secreto_n": null
+ },
+ {
+  "slug": "pixel_curioso_pulpo_animado",
+  "spec": "motor/animados/pulpo/pulpo.py",
+  "gancho": "En GTA 6 hay un pulpo gigante bajo el mar.",
+  "formato": "animado",
+  "fecha_publicacion": "2026-12-31 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-9068733246333564856",
+  "secreto_n": 5
+ },
+ {
+  "slug": "pixel_curioso_auto_playa",
+  "spec": "specs/auto_playa.json",
+  "gancho": "En la Florida de GTA 6, podés manejar por la playa.",
+  "formato": "países",
+  "fecha_publicacion": "2027-01-01 12:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-6092212251980117900",
+  "secreto_n": null
+ },
+ {
+  "slug": "pixel_curioso_7_secretos_mas_fuerte",
+  "spec": "specs/long19.json",
+  "gancho": "Siete secretos de GTA 6 que te hacen más fuerte para siempre. Uno es pelear contra el diablo. Y el número uno es el único que te sube todo de una.",
+  "formato": "video largo ranking (¿qué te sube?, mejoras permanentes)",
+  "titulo": "Un ovni, el diablo y un baño: cómo hacerte más fuerte en GTA 6",
+  "fecha_publicacion": "2027-01-01 17:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=-2884761480654208548"
+ },
+ {
+  "slug": "pixel_curioso_garaje_animado",
+  "spec": "motor/animados/garaje/garaje.py",
+  "gancho": "Anotá este número: cero nueve, dos tres, uno nueve.",
+  "formato": "animado",
+  "secreto_n": 6,
+  "fecha_publicacion": "2027-01-01 20:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=7858639678616389025"
+ }
+]

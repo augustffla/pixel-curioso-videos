@@ -1,0 +1,1297 @@
+{
+ "slug": "pixel_curioso_mas_o_menos_12",
+ "bg_tags": [
+  "manejo",
+  "playa",
+  "skyline",
+  "atardecer",
+  "autopista",
+  "deportivo",
+  "agua",
+  "ciudad"
+ ],
+ "scenes": [
+  {
+   "say": "Doce números de GTA 6. En cada uno te doy una pista, y vos decís si es más o menos. El último casi nadie lo acierta.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿MÁS O MENOS?",
+     "y": 250,
+     "size": 150,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "12 números de GTA 6",
+     "y": 420,
+     "size": 90,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "EL ÚLTIMO CASI NADIE LO ACIERTA",
+     "y": 640,
+     "at": 4.3,
+     "size": 60
+    }
+   ],
+   "min": 5.0,
+   "chapter": "Intro"
+  },
+  {
+   "say": "Tenés tres segundos para cada una. Anotá tus aciertos, que al final te digo qué nivel tenés.",
+   "els": [
+    {
+     "type": "text",
+     "t": "3 SEGUNDOS POR RONDA",
+     "y": 300,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "anotá tus aciertos",
+     "y": 460,
+     "size": 80,
+     "color": "teal",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0
+  },
+  {
+   "say": "Nivel fácil.",
+   "els": [
+    {
+     "type": "text",
+     "t": "NIVEL FÁCIL",
+     "y": 360,
+     "size": 160,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ],
+   "min": 2.2,
+   "chapter": "Nivel fácil"
+  },
+  {
+   "say": "Entre GTA 5 y GTA 6, ¿pasaron más o menos de diez años?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 1 DE 12 · NIVEL FÁCIL",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Espera entre GTA 5 y GTA 6",
+     "y": 230,
+     "size": 76,
+     "color": "dim",
+     "at": 0.2,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "10 AÑOS",
+     "y": 400,
+     "size": 140,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿MÁS O MENOS?",
+     "y": 620,
+     "at": 1.5,
+     "size": 70
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Más. Pasaron trece años y dos meses. De septiembre de dos mil trece a noviembre de dos mil veintiséis.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 1 DE 12 · NIVEL FÁCIL",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "MÁS",
+     "y": 190,
+     "at": 0.1,
+     "size": 130
+    },
+    {
+     "type": "bar",
+     "label": "Referencia",
+     "val": 10,
+     "max": 14.256,
+     "y": 430,
+     "color": "dim",
+     "at": 0.9,
+     "prefix": "",
+     "suffix": " años",
+     "dec": 1,
+     "dur": 1.4
+    },
+    {
+     "type": "bar",
+     "label": "La espera",
+     "val": 13.2,
+     "max": 14.256,
+     "y": 560,
+     "color": "teal",
+     "at": 1.6,
+     "prefix": "",
+     "suffix": " años",
+     "dec": 1,
+     "dur": 1.4
+    },
+    {
+     "type": "text",
+     "t": "sept. 2013 → nov. 2026",
+     "y": 760,
+     "size": 66,
+     "color": "white",
+     "at": 3.2,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0
+  },
+  {
+   "say": "El primer tráiler de GTA 6, en sus primeras veinticuatro horas, ¿tuvo más o menos de cincuenta millones de vistas?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 2 DE 12 · NIVEL FÁCIL",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Vistas del 1.er tráiler en 24 horas",
+     "y": 230,
+     "size": 76,
+     "color": "dim",
+     "at": 0.2,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "50 MILLONES",
+     "y": 400,
+     "size": 140,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿MÁS O MENOS?",
+     "y": 620,
+     "at": 1.5,
+     "size": 70
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Más. Superó los noventa millones en un día, y se llevó el récord Guinness.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 2 DE 12 · NIVEL FÁCIL",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "MÁS",
+     "y": 190,
+     "at": 0.1,
+     "size": 130
+    },
+    {
+     "type": "bar",
+     "label": "Referencia",
+     "val": 50,
+     "max": 97.2,
+     "y": 430,
+     "color": "dim",
+     "at": 0.9,
+     "prefix": "+",
+     "suffix": " M",
+     "dec": 0,
+     "dur": 1.4
+    },
+    {
+     "type": "bar",
+     "label": "El tráiler",
+     "val": 90,
+     "max": 97.2,
+     "y": 560,
+     "color": "teal",
+     "at": 1.6,
+     "prefix": "+",
+     "suffix": " M",
+     "dec": 0,
+     "dur": 1.4
+    },
+    {
+     "type": "text",
+     "t": "Récord Guinness",
+     "y": 760,
+     "size": 66,
+     "color": "white",
+     "at": 3.2,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0
+  },
+  {
+   "say": "¿GTA 6 tiene más o menos de cien especies de animales?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 3 DE 12 · NIVEL FÁCIL",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Especies de animales en GTA 6",
+     "y": 230,
+     "size": 76,
+     "color": "dim",
+     "at": 0.2,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "100 ESPECIES",
+     "y": 400,
+     "size": 140,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿MÁS O MENOS?",
+     "y": 620,
+     "at": 1.5,
+     "size": 70
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Más. Tiene más de ciento setenta especies. Caimanes incluidos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 3 DE 12 · NIVEL FÁCIL",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "MÁS",
+     "y": 190,
+     "at": 0.1,
+     "size": 130
+    },
+    {
+     "type": "bar",
+     "label": "Referencia",
+     "val": 100,
+     "max": 183.60000000000002,
+     "y": 430,
+     "color": "dim",
+     "at": 0.9,
+     "prefix": "+",
+     "suffix": "",
+     "dec": 0,
+     "dur": 1.4
+    },
+    {
+     "type": "bar",
+     "label": "GTA 6",
+     "val": 170,
+     "max": 183.60000000000002,
+     "y": 560,
+     "color": "teal",
+     "at": 1.6,
+     "prefix": "+",
+     "suffix": "",
+     "dec": 0,
+     "dur": 1.4
+    },
+    {
+     "type": "text",
+     "t": "caimanes incluidos",
+     "y": 760,
+     "size": 66,
+     "color": "white",
+     "at": 3.2,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0
+  },
+  {
+   "say": "En Argentina, con impuestos, ¿la edición estándar de GTA 6 cuesta más o menos de cien dólares?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 4 DE 12 · NIVEL FÁCIL",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 en Argentina, con impuestos",
+     "y": 230,
+     "size": 76,
+     "color": "dim",
+     "at": 0.2,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "US$ 100",
+     "y": 400,
+     "size": 140,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿MÁS O MENOS?",
+     "y": 620,
+     "at": 1.5,
+     "size": 70
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Menos. Pero por muy poco: noventa y seis con setenta y nueve dólares. Uno de los precios más caros del mundo.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 4 DE 12 · NIVEL FÁCIL",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "MENOS",
+     "y": 190,
+     "at": 0.1,
+     "size": 130
+    },
+    {
+     "type": "bar",
+     "label": "Referencia",
+     "val": 100,
+     "max": 108.0,
+     "y": 430,
+     "color": "dim",
+     "at": 0.9,
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 2,
+     "dur": 1.4
+    },
+    {
+     "type": "bar",
+     "label": "Argentina",
+     "val": 96.79,
+     "max": 108.0,
+     "y": 560,
+     "color": "orange",
+     "at": 1.6,
+     "prefix": "US$ ",
+     "suffix": "",
+     "dec": 2,
+     "dur": 1.4
+    },
+    {
+     "type": "text",
+     "t": "de los más caros del mundo",
+     "y": 760,
+     "size": 66,
+     "color": "white",
+     "at": 3.2,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0
+  },
+  {
+   "say": "Nivel medio.",
+   "els": [
+    {
+     "type": "text",
+     "t": "NIVEL MEDIO",
+     "y": 360,
+     "size": 160,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ],
+   "min": 2.2,
+   "chapter": "Nivel medio"
+  },
+  {
+   "say": "Antes de salir, ¿GTA 6 ya había vendido más o menos de diez millones de copias?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 5 DE 12 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Copias vendidas ANTES de salir",
+     "y": 230,
+     "size": 76,
+     "color": "dim",
+     "at": 0.2,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "10 MILLONES",
+     "y": 400,
+     "size": 140,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿MÁS O MENOS?",
+     "y": 620,
+     "at": 1.5,
+     "size": 70
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Más. Treinta y dos millones y medio de copias, antes del lanzamiento. Un récord.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 5 DE 12 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "MÁS",
+     "y": 190,
+     "at": 0.1,
+     "size": 130
+    },
+    {
+     "type": "bar",
+     "label": "Referencia",
+     "val": 10,
+     "max": 35.1,
+     "y": 430,
+     "color": "dim",
+     "at": 0.9,
+     "prefix": "",
+     "suffix": " M",
+     "dec": 1,
+     "dur": 1.4
+    },
+    {
+     "type": "bar",
+     "label": "Preventa",
+     "val": 32.5,
+     "max": 35.1,
+     "y": 560,
+     "color": "teal",
+     "at": 1.6,
+     "prefix": "",
+     "suffix": " M",
+     "dec": 1,
+     "dur": 1.4
+    },
+    {
+     "type": "text",
+     "t": "récord de preventa",
+     "y": 760,
+     "size": 66,
+     "color": "white",
+     "at": 3.2,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0
+  },
+  {
+   "say": "Y GTA 5, en su primer día, en dos mil trece, ¿vendió más o menos de mil millones de dólares?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 6 DE 12 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "GTA 5 en su primer día (2013)",
+     "y": 230,
+     "size": 76,
+     "color": "dim",
+     "at": 0.2,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "US$ 1.000 MILLONES",
+     "y": 400,
+     "size": 140,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿MÁS O MENOS?",
+     "y": 620,
+     "at": 1.5,
+     "size": 70
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Menos. Vendió un poco más de ochocientos millones. Para su época, una locura.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 6 DE 12 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "MENOS",
+     "y": 190,
+     "at": 0.1,
+     "size": 130
+    },
+    {
+     "type": "bar",
+     "label": "Referencia",
+     "val": 1000,
+     "max": 1080.0,
+     "y": 430,
+     "color": "dim",
+     "at": 0.9,
+     "prefix": "US$ ",
+     "suffix": " M",
+     "dec": 0,
+     "dur": 1.4
+    },
+    {
+     "type": "bar",
+     "label": "GTA 5",
+     "val": 800,
+     "max": 1080.0,
+     "y": 560,
+     "color": "orange",
+     "at": 1.6,
+     "prefix": "US$ ",
+     "suffix": " M",
+     "dec": 0,
+     "dur": 1.4
+    },
+    {
+     "type": "text",
+     "t": "un poco más de 800 millones",
+     "y": 760,
+     "size": 66,
+     "color": "white",
+     "at": 3.2,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0
+  },
+  {
+   "say": "Vamos por la mitad. ¿Cuántas llevás? Lo que viene es más difícil.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MITAD DEL CAMINO",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántas llevás?",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    }
+   ],
+   "min": 3.5
+  },
+  {
+   "say": "El estreno de Avengers Endgame recaudó unos mil doscientos millones de dólares en su primer fin de semana en todo el mundo. GTA 6, en su primer día, ¿vendió más o menos que eso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 7 DE 12 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Avengers: Endgame en su estreno",
+     "y": 230,
+     "size": 76,
+     "color": "dim",
+     "at": 0.2,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "US$ 1.200 MILLONES",
+     "y": 400,
+     "size": 140,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿MÁS O MENOS?",
+     "y": 620,
+     "at": 1.5,
+     "size": 70
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Más. Tres mil setecientos noventa millones de dólares en un solo día. Más del triple.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 7 DE 12 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "MÁS",
+     "y": 190,
+     "at": 0.1,
+     "size": 130
+    },
+    {
+     "type": "bar",
+     "label": "Endgame",
+     "val": 1200,
+     "max": 4093.2000000000003,
+     "y": 430,
+     "color": "dim",
+     "at": 0.9,
+     "prefix": "US$ ",
+     "suffix": " M",
+     "dec": 0,
+     "dur": 1.4
+    },
+    {
+     "type": "bar",
+     "label": "GTA 6",
+     "val": 3790,
+     "max": 4093.2000000000003,
+     "y": 560,
+     "color": "teal",
+     "at": 1.6,
+     "prefix": "US$ ",
+     "suffix": " M",
+     "dec": 0,
+     "dur": 1.4
+    },
+    {
+     "type": "text",
+     "t": "más del triple, en UN día",
+     "y": 760,
+     "size": 66,
+     "color": "white",
+     "at": 3.2,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0
+  },
+  {
+   "say": "Si repartís esas ventas en veinticuatro horas, ¿da más o menos de cien mil dólares por segundo?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 8 DE 12 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Ventas del 1.er día, por segundo",
+     "y": 230,
+     "size": 76,
+     "color": "dim",
+     "at": 0.2,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "US$ 100.000 / seg",
+     "y": 400,
+     "size": 140,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿MÁS O MENOS?",
+     "y": 620,
+     "at": 1.5,
+     "size": 70
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Menos. Da unos cuarenta y cuatro mil dólares por segundo. En promedio. Igual, nada mal.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 8 DE 12 · NIVEL MEDIO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "MENOS",
+     "y": 190,
+     "at": 0.1,
+     "size": 130
+    },
+    {
+     "type": "bar",
+     "label": "Referencia",
+     "val": 100,
+     "max": 108.0,
+     "y": 430,
+     "color": "dim",
+     "at": 0.9,
+     "prefix": "US$ ",
+     "suffix": " mil",
+     "dec": 0,
+     "dur": 1.4
+    },
+    {
+     "type": "bar",
+     "label": "GTA 6",
+     "val": 44,
+     "max": 108.0,
+     "y": 560,
+     "color": "orange",
+     "at": 1.6,
+     "prefix": "US$ ",
+     "suffix": " mil",
+     "dec": 0,
+     "dur": 1.4
+    },
+    {
+     "type": "text",
+     "t": "≈ US$ 44.000 por segundo",
+     "y": 760,
+     "size": 66,
+     "color": "white",
+     "at": 3.2,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0
+  },
+  {
+   "say": "Nivel experto.",
+   "els": [
+    {
+     "type": "text",
+     "t": "NIVEL EXPERTO",
+     "y": 360,
+     "size": 160,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ],
+   "min": 2.2,
+   "chapter": "Nivel experto"
+  },
+  {
+   "say": "Argentina tiene unos cuarenta y seis millones de habitantes. En su primera semana, ¿GTA 6 vendió más o menos copias que eso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 9 DE 12 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Habitantes de Argentina",
+     "y": 230,
+     "size": 76,
+     "color": "dim",
+     "at": 0.2,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "46 MILLONES",
+     "y": 400,
+     "size": 140,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿MÁS O MENOS?",
+     "y": 620,
+     "at": 1.5,
+     "size": 70
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Más. Según estimaciones del mercado, unos cincuenta y tres millones de copias en siete días.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 9 DE 12 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "MÁS",
+     "y": 190,
+     "at": 0.1,
+     "size": 130
+    },
+    {
+     "type": "bar",
+     "label": "Argentina",
+     "val": 46,
+     "max": 57.24,
+     "y": 430,
+     "color": "dim",
+     "at": 0.9,
+     "prefix": "",
+     "suffix": " M",
+     "dec": 0,
+     "dur": 1.4
+    },
+    {
+     "type": "bar",
+     "label": "GTA 6 (est.)",
+     "val": 53,
+     "max": 57.24,
+     "y": 560,
+     "color": "teal",
+     "at": 1.6,
+     "prefix": "",
+     "suffix": " M",
+     "dec": 0,
+     "dur": 1.4
+    },
+    {
+     "type": "text",
+     "t": "estimación del mercado",
+     "y": 760,
+     "size": 66,
+     "color": "white",
+     "at": 3.2,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0
+  },
+  {
+   "say": "Sumando todos los juegos de la saga, ¿GTA vendió más o menos de quinientos millones de copias?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 10 DE 12 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Toda la saga GTA",
+     "y": 230,
+     "size": 76,
+     "color": "dim",
+     "at": 0.2,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "500 MILLONES",
+     "y": 400,
+     "size": 140,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿MÁS O MENOS?",
+     "y": 620,
+     "at": 1.5,
+     "size": 70
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Menos. Casi cuatrocientos setenta y cinco millones. Igual, es una de las sagas más vendidas de la historia.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 10 DE 12 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "MENOS",
+     "y": 190,
+     "at": 0.1,
+     "size": 130
+    },
+    {
+     "type": "bar",
+     "label": "Referencia",
+     "val": 500,
+     "max": 540.0,
+     "y": 430,
+     "color": "dim",
+     "at": 0.9,
+     "prefix": "",
+     "suffix": " M",
+     "dec": 0,
+     "dur": 1.4
+    },
+    {
+     "type": "bar",
+     "label": "Saga GTA",
+     "val": 475,
+     "max": 540.0,
+     "y": 560,
+     "color": "orange",
+     "at": 1.6,
+     "prefix": "",
+     "suffix": " M",
+     "dec": 0,
+     "dur": 1.4
+    },
+    {
+     "type": "text",
+     "t": "de las sagas más vendidas",
+     "y": 760,
+     "size": 66,
+     "color": "white",
+     "at": 3.2,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0
+  },
+  {
+   "say": "GTA 5 costó unos doscientos sesenta y cinco millones de dólares. Por tres, da casi ochocientos millones. ¿GTA 6 costó más o menos que eso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 11 DE 12 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Lo que costó hacer GTA 5 × 3",
+     "y": 230,
+     "size": 76,
+     "color": "dim",
+     "at": 0.2,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "US$ 795 MILLONES",
+     "y": 400,
+     "size": 140,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿MÁS O MENOS?",
+     "y": 620,
+     "at": 1.5,
+     "size": 70
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Más, según los analistas: entre mil y mil quinientos millones de dólares. Rockstar nunca confirmó la cifra.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 11 DE 12 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "MÁS",
+     "y": 190,
+     "at": 0.1,
+     "size": 130
+    },
+    {
+     "type": "bar",
+     "label": "GTA 5 × 3",
+     "val": 795,
+     "max": 1080.0,
+     "y": 430,
+     "color": "dim",
+     "at": 0.9,
+     "prefix": "US$ ",
+     "suffix": "+ M",
+     "dec": 0,
+     "dur": 1.4
+    },
+    {
+     "type": "bar",
+     "label": "GTA 6 (est.)",
+     "val": 1000,
+     "max": 1080.0,
+     "y": 560,
+     "color": "teal",
+     "at": 1.6,
+     "prefix": "US$ ",
+     "suffix": "+ M",
+     "dec": 0,
+     "dur": 1.4
+    },
+    {
+     "type": "text",
+     "t": "estimación: 1.000 a 1.500 millones",
+     "y": 760,
+     "size": 66,
+     "color": "white",
+     "at": 3.2,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0
+  },
+  {
+   "say": "Última, y es la más difícil. Brasil tiene unos doscientos trece millones de habitantes. ¿GTA 5 vendió más o menos copias que habitantes tiene Brasil?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 12 DE 12 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "Habitantes de Brasil",
+     "y": 230,
+     "size": 76,
+     "color": "dim",
+     "at": 0.2,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "213 MILLONES",
+     "y": 400,
+     "size": 140,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "¿MÁS O MENOS?",
+     "y": 620,
+     "at": 1.5,
+     "size": 70
+    }
+   ],
+   "min": 4.0,
+   "cd": true
+  },
+  {
+   "say": "Más. Más de doscientos treinta millones de copias. Una para cada brasileño, y todavía sobran.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 12 DE 12 · NIVEL EXPERTO",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "MÁS",
+     "y": 190,
+     "at": 0.1,
+     "size": 130
+    },
+    {
+     "type": "bar",
+     "label": "Brasil",
+     "val": 213,
+     "max": 248.4,
+     "y": 430,
+     "color": "dim",
+     "at": 0.9,
+     "prefix": "",
+     "suffix": "+ M",
+     "dec": 0,
+     "dur": 1.4
+    },
+    {
+     "type": "bar",
+     "label": "GTA 5",
+     "val": 230,
+     "max": 248.4,
+     "y": 560,
+     "color": "teal",
+     "at": 1.6,
+     "prefix": "",
+     "suffix": "+ M",
+     "dec": 0,
+     "dur": 1.4
+    },
+    {
+     "type": "text",
+     "t": "una por brasileño, y sobran",
+     "y": 760,
+     "size": 66,
+     "color": "white",
+     "at": 3.2,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0
+  },
+  {
+   "say": "Terminamos. Si acertaste menos de cinco, te falta jugar. De cinco a nueve, sabés bastante. Y de diez a doce, sos un experto en GTA 6.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTAS ACERTASTE?",
+     "y": 180,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "0 a 4 · te falta jugar",
+     "y": 360,
+     "size": 74,
+     "color": "dim",
+     "at": 2.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "5 a 9 · sabés bastante",
+     "y": 480,
+     "size": 74,
+     "color": "teal",
+     "at": 4.8,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "10 a 12 · EXPERTO",
+     "y": 610,
+     "size": 100,
+     "color": "orange",
+     "at": 7.0,
+     "font": "black"
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Resultado"
+  },
+  {
+   "say": "Dejá tu puntaje en los comentarios. Y suscribite a Pixel Curioso: todos los días hay datos nuevos de GTA 6.",
+   "els": [
+    {
+     "type": "text",
+     "t": "DEJÁ TU PUNTAJE",
+     "y": 260,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "EN LOS COMENTARIOS",
+     "y": 460,
+     "at": 1.5,
+     "size": 70
+    },
+    {
+     "type": "text",
+     "t": "PIXEL CURIOSO · suscribite",
+     "y": 650,
+     "size": 68,
+     "color": "white",
+     "at": 4.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "slug": "pixel_curioso_premios_zelda",
+ "bg_tags": [
+  "avion",
+  "atardecer",
+  "skyline"
+ ],
+ "scenes": [
+  {
+   "say": "GTA 6 ganó el juego del año. Pero perdió contra Zelda.",
+   "noauto": true,
+   "clip": "c343.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "GANÓ CASI TODO",
+     "y": 470,
+     "size": 130,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MENOS",
+     "y": 650,
+     "size": 150,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ESTO",
+     "y": 810,
+     "size": 170,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "El premio a mejor dirección de arte se lo llevó el Zelda de la ocarina.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "Premios",
+     "a": {
+      "label": "GTA VI",
+      "val": "Juego del año",
+      "sub": "ganó"
+     },
+     "b": {
+      "label": "Zelda",
+      "val": "Arte",
+      "sub": "le ganó"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Es la versión nueva de un juego que salió en mil novecientos noventa y ocho.",
+   "noauto": true,
+   "clip": "c336.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "VERSIÓN NUEVA",
+     "y": 460,
+     "size": 110,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DE UN JUEGO",
+     "y": 610,
+     "size": 110,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DE 1998",
+     "y": 790,
+     "size": 170,
+     "color": "orange",
+     "at": 0.8,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "¿Para vos, cuál se ve mejor? Comentá: ¿GTA o Zelda?",
+   "noauto": true,
+   "clip": "c349.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁL SE VE",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MEJOR?",
+     "y": 640,
+     "size": 160,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "GTA o Zelda",
+     "y": 800,
+     "size": 70,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

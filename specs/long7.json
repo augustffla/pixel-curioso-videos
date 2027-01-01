@@ -1,0 +1,1516 @@
+{
+ "slug": "pixel_curioso_noticias_real_o_falso",
+ "bg_tags": [
+  "ciudad",
+  "skyline",
+  "playa",
+  "puente",
+  "autopista",
+  "atardecer",
+  "agua",
+  "muelle"
+ ],
+ "scenes": [
+  {
+   "say": "Te traigo catorce noticias de GTA 6. Algunas son reales, y otras me las inventé. ¿Las detectás? Y la última es un récord que ningún videojuego había logrado en la historia.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 250,
+     "size": 140,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "14 noticias de GTA 6",
+     "y": 420,
+     "size": 80,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "LA ÚLTIMA: UN RÉCORD HISTÓRICO",
+     "y": 640,
+     "at": 6.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "chapter": "Intro",
+   "clip": "h463.mp4"
+  },
+  {
+   "say": "Tenés tres segundos para cada una. Anotá cuántas acertás, y al final te digo qué tan informado estás.",
+   "els": [
+    {
+     "type": "text",
+     "t": "3 SEGUNDOS CADA UNA",
+     "y": 300,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "anotá tus aciertos",
+     "y": 460,
+     "size": 80,
+     "color": "teal",
+     "at": 2.4,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "clip": "h742.mp4"
+  },
+  {
+   "say": "Arrancamos fácil. GTA 6 ya tiene fecha oficial para su modo online. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 1 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 YA TIENE FECHA",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "para su modo online",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "chapter": "Fácil",
+   "clip": "h806.mp4"
+  },
+  {
+   "say": "Falso. Rockstar no anunció ninguna fecha. Es más: todavía ni siquiera presentó oficialmente el modo online.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 1 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 YA TIENE FECHA",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "sin fecha · ni anuncio oficial",
+     "y": 640,
+     "size": 74,
+     "color": "teal",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h275.mp4"
+  },
+  {
+   "say": "GTA 6 también salió para la Nintendo Switch dos. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 2 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 SALIÓ",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "también en Nintendo Switch 2",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h521.mp4"
+  },
+  {
+   "say": "Falso. Por ahora, GTA 6 está solo en Pléistéishon cinco y en Équis Box Series. No hay ninguna versión anunciada para Nintendo.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 2 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 SALIÓ",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "solo PS5 y Xbox Series",
+     "y": 640,
+     "size": 74,
+     "color": "teal",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h502.mp4"
+  },
+  {
+   "say": "Las críticas le dieron a GTA 6 un noventa y nueve sobre cien. Y con eso, pasó a ser el juego mejor puntuado de la historia, solo, sin empate. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 3 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "99 SOBRE 100",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el mejor puntuado, sin empate",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h555.mp4"
+  },
+  {
+   "say": "Falso, pero por poco. Tiene noventa y nueve, sí. Pero empata con un clásico: el Zelda de la Nintendo sesenta y cuatro, de mil novecientos noventa y ocho.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 3 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "99 SOBRE 100",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "99 · empata con Zelda (1998)",
+     "y": 640,
+     "size": 74,
+     "color": "teal",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h013.mp4"
+  },
+  {
+   "say": "Pensalo: tuvieron que pasar veintiocho años para que otro juego llegara a esa nota. Y no lo superó, lo igualó.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "28 AÑOS DESPUÉS",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "otro juego llega a 99",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "EMPATE, NO RÉCORD",
+     "y": 640,
+     "at": 4.5,
+     "size": 62
+    }
+   ],
+   "min": 6.0,
+   "clip": "h396.mp4"
+  },
+  {
+   "say": "La revista que todos los años elige a la persona del año, eligió a GTA 6 como el mejor videojuego de dos mil veintiséis. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 4 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA REVISTA DE LA",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "\"persona del año\" lo eligió el mejor de 2026",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h237.mp4"
+  },
+  {
+   "say": "Real. Lo puso en el puesto número uno de su lista de los diez mejores juegos del año, que salió el primero de diciembre.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 4 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "LA REVISTA DE LA",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "número 1 del año",
+     "y": 640,
+     "size": 74,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h146.mp4"
+  },
+  {
+   "say": "Ahora se pone más difícil. En Japón, la semana que salió GTA 6, se vendieron más Pléistéishon cinco que Nintendo Switch dos. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 5 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN JAPÓN",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "más PS5 que Switch 2 esa semana",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "chapter": "Medio",
+   "clip": "h378.mp4"
+  },
+  {
+   "say": "Real. Unas cuarenta y un mil Pléistéishon cinco contra unas treinta y seis mil Switch dos. En Japón, eso casi nunca pasa.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 5 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "EN JAPÓN",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "PS5 41.472 · Switch 2 36.817",
+     "y": 640,
+     "size": 74,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h791.mp4"
+  },
+  {
+   "say": "Y en esa misma semana, en Japón, GTA 6 vendió más de un millón de copias en caja. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 6 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN JAPÓN, EN CAJA",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "más de 1 millón la primera semana",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h357.mp4"
+  },
+  {
+   "say": "Falso. Vendió unas doscientas mil copias en caja. Igual quedó primero, lejos de todos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 6 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "EN JAPÓN, EN CAJA",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "≈ 200.000 copias · nº 1",
+     "y": 640,
+     "size": 74,
+     "color": "teal",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h273.mp4"
+  },
+  {
+   "say": "El treinta de noviembre salió un parche que arregló más de cien errores de una sola vez. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 7 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "UN SOLO PARCHE",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "arregló más de 100 errores",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h751.mp4"
+  },
+  {
+   "say": "Real. Fueron unos ciento diecisiete arreglos. Y en Pléistéishon cinco pesaba poco más de un giga.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 7 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "UN SOLO PARCHE",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "≈ 117 arreglos",
+     "y": 640,
+     "size": 74,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h206.mp4"
+  },
+  {
+   "say": "Pero hay un truco de plata que no arreglaron: el del bolso. Los jugadores lo siguen usando para llenarse de dinero sin hacer nada.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "LO QUE NO ARREGLARON",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "el truco del bolso de plata",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "SIGUE FUNCIONANDO",
+     "y": 640,
+     "at": 4.5,
+     "size": 62
+    }
+   ],
+   "min": 6.0,
+   "clip": "h837.mp4"
+  },
+  {
+   "say": "Vamos por la mitad. ¿Cuántas llevás? Las que vienen son más difíciles.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MITAD DEL CAMINO",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántas llevás?",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    }
+   ],
+   "min": 3.5,
+   "clip": "h118.mp4"
+  },
+  {
+   "say": "En GTA 6 podés sacar el efecto de bordes oscuros que tiene la pantalla. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 8 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "PODÉS SACAR",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "los bordes oscuros de la pantalla",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h229.mp4"
+  },
+  {
+   "say": "Falso. Rockstar dice que es una decisión artística, y por ahora no hay ninguna opción para sacarlo.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 8 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "FALSO",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "PODÉS SACAR",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decisión artística · sin opción",
+     "y": 640,
+     "size": 74,
+     "color": "teal",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h851.mp4"
+  },
+  {
+   "say": "El mapa de papel, que en los GTA viejos venía gratis en la caja, ahora se vende aparte. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 9 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL MAPA DE PAPEL",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ahora se vende aparte",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h283.mp4"
+  },
+  {
+   "say": "Real. No viene en la caja. En la tienda de Rockstar sale noventa y nueve centavos de dólar, o te lo regalan si comprás otra cosa.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 9 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "EL MAPA DE PAPEL",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "US$ 0,99 en la tienda",
+     "y": 640,
+     "size": 74,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h483.mp4"
+  },
+  {
+   "say": "Las cinco más difíciles. Rockstar hizo borrar de internet miles de proyectos que intentaban pasar GTA 6 a computadora. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 10 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MILES DE PROYECTOS",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "borrados de internet",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "chapter": "Difícil",
+   "clip": "h663.mp4"
+  },
+  {
+   "say": "Real. Primero fueron unos tres mil. Y en diciembre, en una segunda tanda, unos siete mil ochocientos más.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 10 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "MILES DE PROYECTOS",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "≈ 3.000 + ≈ 7.800",
+     "y": 640,
+     "size": 74,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h661.mp4"
+  },
+  {
+   "say": "Y ojo: GTA 6 todavía no tiene versión oficial para computadora. Ni fecha, ni requisitos. Nada anunciado.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿Y LA VERSIÓN PARA PC?",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "sin fecha · sin requisitos",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "NADA ANUNCIADO",
+     "y": 640,
+     "at": 4.5,
+     "size": 62
+    }
+   ],
+   "min": 6.0,
+   "clip": "h701.mp4"
+  },
+  {
+   "say": "Según una estimación, desde que salió GTA 6, la gente juega mucho menos a los otros juegos de Pléistéishon. Casi cuatro de cada diez jugadores menos. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 11 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LOS OTROS JUEGOS",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "casi 4 de cada 10 jugadores menos",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h474.mp4"
+  },
+  {
+   "say": "Real, según esa estimación. Los demás juegos de Pléistéishon perdieron cerca de un treinta y ocho por ciento de jugadores por día. En Équis Box, un veinticinco.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 11 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "LOS OTROS JUEGOS",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "PS ≈ -38% · Xbox ≈ -25%",
+     "y": 640,
+     "size": 74,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h519.mp4"
+  },
+  {
+   "say": "Y según esa misma estimación, GTA 6 ya habría juntado unos cuatro mil ochocientos millones de dólares, contando las reservas. Es una estimación, no un número oficial.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "ESTIMACIÓN, NO OFICIAL",
+     "y": 250,
+     "size": 80,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "count",
+     "to": 4.8,
+     "y": 430,
+     "at": 1.2,
+     "suffix": " MIL MILLONES",
+     "prefix": "≈ US$ ",
+     "dec": 1,
+     "size": 120,
+     "color": "orange",
+     "dur": 1.8
+    }
+   ],
+   "min": 6.0,
+   "clip": "h278.mp4"
+  },
+  {
+   "say": "Al principio, Rockstar pensó en hacer GTA 6 con tres protagonistas. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 12 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "AL PRINCIPIO",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "GTA 6 iba a tener 3 protagonistas",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h341.mp4"
+  },
+  {
+   "say": "Real. Uno de sus creadores contó que primero pensaron en tres, después en uno solo, y al final se quedaron con la pareja: Yéison y Lucía.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 12 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "AL PRINCIPIO",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "3 → 1 → Jason y Lucía",
+     "y": 640,
+     "size": 74,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h233.mp4"
+  },
+  {
+   "say": "Y en otra entrevista, meses antes, Rockstar había contado que hasta llegó a pensar en cuatro protagonistas. Pero le preocupaba que cada uno tuviera muy poco tiempo de juego.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿Y CUATRO?",
+     "y": 260,
+     "size": 96,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "también lo pensaron",
+     "y": 430,
+     "size": 70,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "MUY POCO TIEMPO PARA CADA UNO",
+     "y": 640,
+     "at": 4.5,
+     "size": 62
+    }
+   ],
+   "min": 6.0,
+   "clip": "h388.mp4"
+  },
+  {
+   "say": "La música de GTA 6 se va a tocar en vivo en la entrega de premios más grande de los videojuegos. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 13 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA MÚSICA DE GTA 6",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en vivo en los premios del año",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h484.mp4"
+  },
+  {
+   "say": "Real. Es el diez de diciembre. Y GTA 6 llega como el juego con más nominaciones: ocho.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 13 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "LA MÚSICA DE GTA 6",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "10 de diciembre · 8 nominaciones",
+     "y": 640,
+     "size": 74,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h214.mp4"
+  },
+  {
+   "say": "Compite en juego del año, dirección, historia, dirección de arte, música, sonido, actuación, y acción y aventura. Ocho premios posibles en una sola noche.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "count",
+     "to": 8,
+     "y": 260,
+     "at": 0.5,
+     "suffix": " NOMINACIONES",
+     "prefix": "",
+     "dec": 0,
+     "size": 110,
+     "color": "orange",
+     "dur": 1.8
+    },
+    {
+     "type": "text",
+     "t": "juego del año · historia · música · arte…",
+     "y": 430,
+     "size": 62,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "¿CUÁNTOS GANA?",
+     "y": 640,
+     "at": 6.0,
+     "size": 64
+    }
+   ],
+   "min": 6.0,
+   "clip": "h513.mp4"
+  },
+  {
+   "say": "Y la última, el récord que ningún videojuego había logrado. El disco con la música de GTA 6 llegó al número uno del ranking de álbumes de Estados Unidos. Por encima de todos los cantantes. ¿Real o falso?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 14 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 230,
+     "size": 90,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL DISCO DE GTA 6",
+     "y": 420,
+     "size": 96,
+     "color": "white",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "nº 1 de álbumes en EE. UU.",
+     "y": 560,
+     "size": 68,
+     "color": "teal",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h039.mp4"
+  },
+  {
+   "say": "Real. Es el primer disco de un videojuego en la historia que llega al número uno de ese ranking.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "NOTICIA 14 DE 14",
+     "at": 0.1
+    },
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 260,
+     "at": 0.1,
+     "size": 110
+    },
+    {
+     "type": "text",
+     "t": "EL DISCO DE GTA 6",
+     "y": 470,
+     "size": 70,
+     "color": "dim",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "primer juego en la historia",
+     "y": 640,
+     "size": 74,
+     "color": "orange",
+     "at": 1.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h606.mp4"
+  },
+  {
+   "say": "Vendió ciento sesenta y cinco mil unidades en su primera semana. Y cincuenta y siete mil fueron en vinilo. Hasta ahí, el mejor puesto de un disco de videojuego había sido el veintiséis.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "DATO EXTRA",
+     "at": 0.1
+    },
+    {
+     "type": "count",
+     "to": 165000,
+     "y": 270,
+     "at": 0.8,
+     "suffix": " UNIDADES",
+     "prefix": "",
+     "dec": 0,
+     "size": 120,
+     "color": "orange",
+     "dur": 1.8
+    },
+    {
+     "type": "text",
+     "t": "57.000 en vinilo",
+     "y": 440,
+     "size": 80,
+     "color": "teal",
+     "at": 4.0,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "RÉCORD ANTERIOR: PUESTO 26",
+     "y": 640,
+     "at": 7.0,
+     "size": 62
+    }
+   ],
+   "min": 7.0,
+   "clip": "h090.mp4"
+  },
+  {
+   "say": "Terminamos. Si acertaste menos de cinco, no te creas todo lo que leés. De cinco a diez, estás bastante informado. Y de once a catorce, sos un experto en GTA 6.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTAS ACERTASTE?",
+     "y": 180,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "0 a 4 · ojo con lo que leés",
+     "y": 360,
+     "size": 74,
+     "color": "dim",
+     "at": 2.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "5 a 10 · bastante informado",
+     "y": 480,
+     "size": 74,
+     "color": "teal",
+     "at": 4.8,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "11 a 14 · EXPERTO EN GTA 6",
+     "y": 610,
+     "size": 96,
+     "color": "orange",
+     "at": 7.0,
+     "font": "black"
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Resultado",
+   "clip": "h172.mp4"
+  },
+  {
+   "say": "Dejá tu puntaje en los comentarios, y contame qué noticia te sorprendió más. Suscribite a Píxel Curioso: todos los días hay datos nuevos de GTA.",
+   "els": [
+    {
+     "type": "text",
+     "t": "DEJÁ TU PUNTAJE",
+     "y": 260,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "EN LOS COMENTARIOS",
+     "y": 460,
+     "at": 1.5,
+     "size": 70
+    },
+    {
+     "type": "text",
+     "t": "PIXEL CURIOSO · suscribite",
+     "y": 650,
+     "size": 68,
+     "color": "white",
+     "at": 6.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h607.mp4"
+  }
+ ]
+}

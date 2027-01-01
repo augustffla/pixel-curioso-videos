@@ -1,0 +1,143 @@
+{
+ "slug": "pixel_curioso_rof_faro_fantasmas",
+ "bg_tags": [
+  "agua",
+  "atardecer"
+ ],
+ "scenes": [
+  {
+   "say": "¿Real o falso? En un faro de GTA 6, de noche, aparecen dos fantasmas.",
+   "noauto": true,
+   "clip": "c341.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 420,
+     "size": 100,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "2 FANTASMAS",
+     "y": 590,
+     "size": 150,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN UN FARO",
+     "y": 770,
+     "size": 130,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Real. Son los dos guardianes del faro. Discuten, se pelean, y uno tira al otro por el balcón.",
+   "noauto": true,
+   "clip": "c817.mp4",
+   "els": [
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 400,
+     "at": 0.1,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "t": "LOS GUARDIANES",
+     "y": 600,
+     "size": 100,
+     "color": "white",
+     "at": 1.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "SE PELEAN",
+     "y": 760,
+     "size": 120,
+     "color": "teal",
+     "at": 3.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Y UNO CAE",
+     "y": 920,
+     "size": 120,
+     "color": "orange",
+     "at": 4.6,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Después buscás un cuchillo maldito en el fondo del mar. Y desde el faro, con binoculares, ves un barco fantasma.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "timeline",
+     "items": [
+      [
+       "1",
+       "Fantasmas"
+      ],
+      [
+       "2",
+       "Cuchillo"
+      ],
+      [
+       "3",
+       "Barco"
+      ]
+     ],
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "¿Vos subirías a ese faro de noche? Comentá.",
+   "noauto": true,
+   "clip": "c349.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿SUBIRÍAS",
+     "y": 470,
+     "size": 140,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DE NOCHE?",
+     "y": 640,
+     "size": 140,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentá",
+     "y": 800,
+     "size": 70,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

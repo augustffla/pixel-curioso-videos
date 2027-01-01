@@ -1,0 +1,4 @@
+{"bg_tags": ["deportivo", "playa", "muelle"],
+ "A": {"lines": [["GUIÑOS OCULTOS", 170, "orange"]], "pills": [["GTA 5", "teal"], ["OESTE", "pink"]], "bottom": ["¿los viste?", 100, "white"]},
+ "B": {"lines": [["10", 330, "orange"], ["SECRETOS", 150, "white"]], "pills": [], "bottom": ["de otros juegos", 100, "teal"]},
+ "C": {"lines": [["EL BARCO", 200, "pink"], ["de Michael", 110, "white"]], "pills": [], "bottom": ["¿lo encontraste?", 110, "teal"]}}

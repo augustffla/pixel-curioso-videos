@@ -1,0 +1,1508 @@
+{
+ "slug": "pixel_curioso_10_cosas_que_nadie_sabe",
+ "bg_tags": [
+  "ciudad",
+  "manejo",
+  "playa",
+  "agua"
+ ],
+ "scenes": [
+  {
+   "say": "Diez cosas que podés hacer en GTA 6, y que casi nadie sabe. Y la número uno te sirve para escaparte de la policía, sin disparar ni una bala.",
+   "els": [
+    {
+     "type": "text",
+     "t": "10 COSAS",
+     "y": 250,
+     "size": 160,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "QUE CASI NADIE SABE",
+     "y": 430,
+     "size": 110,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de GTA 6",
+     "y": 590,
+     "size": 90,
+     "color": "teal",
+     "at": 0.6,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "el #1: escapar sin disparar",
+     "y": 800,
+     "at": 5.0,
+     "size": 60
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Intro",
+   "clip": "h214.mp4"
+  },
+  {
+   "say": "Contá cuántas ya sabías. Al final te digo qué tan experto sos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTAS SABÍAS?",
+     "y": 330,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "anotá tu puntaje",
+     "y": 520,
+     "size": 80,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 4.5,
+   "clip": "h513.mp4"
+  },
+  {
+   "say": "Puesto diez. El grito.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#10",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL GRITO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#10 El grito",
+   "clip": "h096.mp4"
+  },
+  {
+   "say": "Chocás con otro auto. ¿Qué podés hacer, sin bajarte?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 10",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "CHOCÁS CON OTRO AUTO",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿qué hacés sin bajarte?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h090.mp4"
+  },
+  {
+   "say": "Le gritás. Apretás un botón, y tu personaje le grita de todo al otro conductor. Sirve tanto si te chocaron, como si chocaste vos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 10",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "LE GRITÁS",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "apretando R3",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "sin bajarte del auto",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h172.mp4"
+  },
+  {
+   "say": "Puesto nueve. El portazo.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#9",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL PORTAZO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#9 El portazo",
+   "clip": "h607.mp4"
+  },
+  {
+   "say": "Mientras manejás, podés abrir la puerta de golpe. Y si alguien pasa justo al lado, lo tirás.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 9",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "LA PUERTA DE GOLPE",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "mientras manejás (CUADRADO)",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "y tirás al que pasa",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h043.mp4"
+  },
+  {
+   "say": "¿Y para qué más sirve el portazo? Pensalo.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 9",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿PARA QUÉ MÁS SIRVE?",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h093.mp4"
+  },
+  {
+   "say": "Para sacarte de encima a un policía que te quiere bajar del auto. Un portazo, y sigue la persecución.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 9",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "PARA EL POLICÍA",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "que te quiere bajar del auto",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h173.mp4"
+  },
+  {
+   "say": "Puesto ocho. El motor encendido.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#8",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL MOTOR ENCENDIDO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#8 El motor encendido",
+   "clip": "h610.mp4"
+  },
+  {
+   "say": "Si apretás dos veces rápido el botón para bajarte, salís del auto y el motor queda andando.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "BAJARTE SIN APAGAR",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "2 toques rápidos a TRIÁNGULO",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "el motor queda encendido",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h463.mp4"
+  },
+  {
+   "say": "Eso te da uno o dos segundos de ventaja cuando escapás de la policía. Y si el auto venía rápido, sigue andando solo después de que te bajás.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "1 O 2 SEGUNDOS",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de ventaja al escapar",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "y el auto sigue solo",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h742.mp4"
+  },
+  {
+   "say": "Y otra que casi nadie usa: el auto tiene guiños. Tocás la flecha izquierda o la derecha, y pone el guiño de ese lado.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "EL AUTO TIENE GUIÑOS",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "flecha izquierda o derecha",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "como en la vida real",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h806.mp4"
+  },
+  {
+   "say": "Y cada auto tiene su propio menú: desde ahí prendés las balizas, abrís el baúl, o bajás las ventanillas.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "EL MENÚ DEL AUTO",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "balizas · baúl · ventanillas",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h275.mp4"
+  },
+  {
+   "say": "Puesto siete. El escondite.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#7",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL ESCONDITE",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#7 El escondite",
+   "clip": "h521.mp4"
+  },
+  {
+   "say": "La policía te busca, y estás adentro de un auto. ¿Qué podés hacer?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "TE BUSCA LA POLICÍA",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "y estás en el auto",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h502.mp4"
+  },
+  {
+   "say": "Agacharte. Si mantenés apretado un botón, tu personaje se tira abajo del volante y se esconde.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "TE AGACHÁS",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "mantené CÍRCULO apretado",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "abajo del volante",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h555.mp4"
+  },
+  {
+   "say": "Y no solo sirve para que no te vean: también te cubre de los disparos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "TAMBIÉN TE CUBRE",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "de los disparos",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h175.mp4"
+  },
+  {
+   "say": "Vamos por la mitad. ¿Cuántas sabías? Las que vienen son más difíciles.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MITAD DEL CAMINO",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántas llevás?",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "clip": "h396.mp4"
+  },
+  {
+   "say": "Puesto seis. El auto dado vuelta.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#6",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL AUTO DADO VUELTA",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#6 El auto dado vuelta",
+   "clip": "h237.mp4"
+  },
+  {
+   "say": "Volcaste. El auto quedó patas para arriba. ¿Lo podés enderezar vos solo?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿LO ENDEREZÁS",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "vos solo?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h146.mp4"
+  },
+  {
+   "say": "Sí. Te parás al lado, lo empujás, y lo das vuelta con las manos. Así no tenés que pagar para que te traigan otro.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "SÍ, CON LAS MANOS",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "mantené L3 y después CUADRADO",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "sin pagar grúa",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h378.mp4"
+  },
+  {
+   "say": "Pero ojo: si el auto es muy pesado, si te quedás sin energía, o si estás en una bajada, no lo vas a poder dar vuelta. Y también sirve para una moto de agua que quedó trancada en la arena.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "OJO",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "muy pesado · sin energía · en bajada",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "y sirve para motos de agua",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h791.mp4"
+  },
+  {
+   "say": "Puesto cinco. El piloto automático.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#5",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL PILOTO AUTOMÁTICO",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#5 El piloto automático",
+   "clip": "h174.mp4"
+  },
+  {
+   "say": "Marcás un destino en el mapa, ponés la cámara de película, y aparece la opción de manejo automático. El auto te lleva solo.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "EL AUTO MANEJA SOLO",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "marcá un destino + cámara de cine",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "y activá el manejo automático",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h273.mp4"
+  },
+  {
+   "say": "¿Funciona también en barcos y en aviones?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿BARCOS Y AVIONES?",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h751.mp4"
+  },
+  {
+   "say": "En barcos, sí. En aviones, no. Y para volver a manejar vos, lo apagás con el mismo botón.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "BARCOS: SÍ",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "aviones: no",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h206.mp4"
+  },
+  {
+   "say": "Puesto cuatro. El escáner.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#4",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL ESCÁNER",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#4 El escáner",
+   "clip": "h837.mp4"
+  },
+  {
+   "say": "Antes de robar un auto estacionado, ¿podés saber si tiene alarma?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿TIENE ALARMA?",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "antes de robarlo",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h118.mp4"
+  },
+  {
+   "say": "Sí. Con una aplicación del celular del juego, apuntás al auto, y te muestra todo: si está abierto, si tiene alarma, si tiene rastreador, y cuánto lo podés vender.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA APP DEL CELULAR",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "alarma · rastreador · precio de venta",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "antes de tocarlo",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h229.mp4"
+  },
+  {
+   "say": "Y los autos más caros, los que arrancan sin llave, no los podés robar hasta conseguir un aparato que copia la llave.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "LOS AUTOS SIN LLAVE",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "necesitan un copiador de llaves",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h851.mp4"
+  },
+  {
+   "say": "Puesto tres. Los auriculares.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#3",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LOS AURICULARES",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#3 Los auriculares",
+   "clip": "h283.mp4"
+  },
+  {
+   "say": "En GTA 6 la radio no es solo para el auto. Comprás unos auriculares en una tienda de aparatos, y escuchás la radio caminando.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "LA RADIO CAMINANDO",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "con auriculares",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "se compran en una tienda",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h483.mp4"
+  },
+  {
+   "say": "Y no solo música: también podés escuchar los programas de charla de las radios, mientras paseás por Váis Síti.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MÚSICA Y PROGRAMAS",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "mientras caminás por Vice City",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h663.mp4"
+  },
+  {
+   "say": "Puesto dos. Los billetes marcados.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#2",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LOS BILLETES MARCADOS",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#2 Los billetes marcados",
+   "clip": "h661.mp4"
+  },
+  {
+   "say": "Robaste plata, y te alejás corriendo. ¿Qué puede pasar con los billetes?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ LE PASA",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "a la plata robada?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h701.mp4"
+  },
+  {
+   "say": "Pueden explotar. Algunos fajos traen una bolsita de tinta escondida, y si te alejás demasiado del lugar del robo, revienta.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "EXPLOTA LA TINTA",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "si te alejás del robo",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "y la plata queda manchada",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h474.mp4"
+  },
+  {
+   "say": "Para evitarlo, hay un aparato que la bloquea. Y otro detalle: si te matan o te atrapan, perdés la plata que llevabas encima. La del banco no.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "SI TE ATRAPAN",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "perdés la plata que llevás",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "la del banco, no",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h519.mp4"
+  },
+  {
+   "say": "Y el puesto uno. Escapar sin disparar.",
+   "els": [
+    {
+     "type": "text",
+     "t": "#1",
+     "y": 300,
+     "size": 260,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ESCAPAR SIN DISPARAR",
+     "y": 560,
+     "size": 92,
+     "color": "white",
+     "at": 0.6,
+     "font": "black"
+    }
+   ],
+   "min": 4.5,
+   "chapter": "#1 Escapar sin disparar",
+   "clip": "h278.mp4"
+  },
+  {
+   "say": "En GTA 6, la policía se acuerda de cómo sos. Tu cara, tu ropa, tu auto. Y abajo de las estrellas te muestra qué sabe de vos, con unos iconos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "LA POLICÍA SE ACUERDA",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "tu cara · tu ropa · tu auto",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "lo ves abajo de las estrellas",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h341.mp4"
+  },
+  {
+   "say": "Si la policía conoce tu cara, ¿cómo hacés para que no te reconozca?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿CÓMO TE ESCONDÉS",
+     "y": 300,
+     "size": 92,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "si conocen tu cara?",
+     "y": 460,
+     "size": 74,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    }
+   ],
+   "min": 4.0,
+   "cd": true,
+   "clip": "h233.mp4"
+  },
+  {
+   "say": "Te cortás el pelo, o te ponés una máscara o un casco. Si conocen tu ropa, te cambiás de ropa. Y si conocen tu auto, lo cambiás, o lo llevás a pintar.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "PELO · ROPA · AUTO",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "cambiá lo que conocen",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "máscara o casco también sirven",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h388.mp4"
+  },
+  {
+   "say": "Y hay más: si te vieron con tu pareja, se separan. Si te grabó una cámara, borrás la grabación. Y si te vieron un arma, la guardás.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "PAREJA · CÁMARAS · ARMA",
+     "y": 280,
+     "size": 104,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "separarse · borrar · guardar",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "clip": "h484.mp4"
+  },
+  {
+   "say": "Otro detalle: si nadie te ve, el delito ni siquiera se denuncia. Y para que dejen de buscarte, tenés que salir de la zona roja que aparece en el mapa.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "SI NADIE TE VE",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ni siquiera te denuncian",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "salí de la zona roja",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h214.mp4"
+  },
+  {
+   "say": "Así, sin disparar ni una bala, la policía te puede pasar al lado y no darse cuenta de que sos vos. Y ojo: las estrellas ahora llegan hasta seis.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "PUESTO 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "TE PASAN AL LADO",
+     "y": 280,
+     "size": 104,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "y no te reconocen",
+     "y": 450,
+     "size": 70,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "las estrellas llegan a 6",
+     "y": 640,
+     "at": 3.5,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "clip": "h513.mp4"
+  },
+  {
+   "say": "Terminamos. Si sabías menos de cuatro, te falta jugar. De cuatro a siete, sabés bastante. Y de ocho a diez, sos un experto en GTA 6.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTAS SABÍAS?",
+     "y": 180,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "0 a 3 · te falta jugar",
+     "y": 360,
+     "size": 74,
+     "color": "dim",
+     "at": 2.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "4 a 7 · sabés bastante",
+     "y": 480,
+     "size": 74,
+     "color": "teal",
+     "at": 4.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "8 a 10 · EXPERTO EN GTA 6",
+     "y": 610,
+     "size": 96,
+     "color": "orange",
+     "at": 6.5,
+     "font": "black"
+    }
+   ],
+   "min": 6.0,
+   "chapter": "Resultado",
+   "clip": "h096.mp4"
+  },
+  {
+   "say": "Dejá tu puntaje en los comentarios, y contame cuál te sirvió más. Suscribite a Píxel Curioso: todos los días hay datos nuevos de GTA.",
+   "els": [
+    {
+     "type": "text",
+     "t": "DEJÁ TU PUNTAJE",
+     "y": 260,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "EN LOS COMENTARIOS",
+     "y": 460,
+     "at": 1.5,
+     "size": 70
+    },
+    {
+     "type": "text",
+     "t": "PIXEL CURIOSO · suscribite",
+     "y": 650,
+     "size": 68,
+     "color": "white",
+     "at": 6.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "clip": "h090.mp4"
+  }
+ ]
+}

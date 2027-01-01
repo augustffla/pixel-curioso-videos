@@ -1,0 +1,197 @@
+{
+ "slug": "pixel_curioso_velocidad_maxima",
+ "bg_tags": [
+  "deportivo",
+  "playa"
+ ],
+ "scenes": [
+  {
+   "say": "En Argentina podés manejar más rápido que en la Florida de GTA 6.",
+   "noauto": true,
+   "clip": "c225.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "ARGENTINA",
+     "y": 420,
+     "size": 160,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MÁS RÁPIDO",
+     "y": 590,
+     "size": 140,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "QUE GTA 6",
+     "y": 750,
+     "size": 130,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "flag",
+     "codes": [
+      "ar"
+     ],
+     "at": 1.2,
+     "x": 540,
+     "y": 1000,
+     "w": 260
+    }
+   ]
+  },
+  {
+   "say": "En las autopistas de Florida, la máxima es de unos ciento trece kilómetros por hora. En Argentina, ciento treinta.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "MÁXIMA EN AUTOPISTA",
+     "a": {
+      "label": "Florida",
+      "val": "113",
+      "sub": "km/h (70 millas)"
+     },
+     "b": {
+      "label": "Argentina",
+      "val": "130",
+      "sub": "km/h"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "España y Chile, ciento veinte. Uruguay y México, ciento diez: ahí se maneja más lento que en Florida.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "MÁXIMA EN AUTOPISTA",
+     "y": 380,
+     "size": 70,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "bar",
+     "label": "Argentina",
+     "val": 130,
+     "max": 140,
+     "y": 470,
+     "color": "teal",
+     "at": 0.1,
+     "suffix": " km/h",
+     "dec": 0,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "España",
+     "val": 120,
+     "max": 140,
+     "y": 630,
+     "color": "teal",
+     "at": 0.3,
+     "suffix": " km/h",
+     "dec": 0,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 120,
+     "max": 140,
+     "y": 790,
+     "color": "teal",
+     "at": 0.6,
+     "suffix": " km/h",
+     "dec": 0,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Florida",
+     "val": 113,
+     "max": 140,
+     "y": 950,
+     "color": "orange",
+     "at": 0.9,
+     "suffix": " km/h",
+     "dec": 0,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "México",
+     "val": 110,
+     "max": 140,
+     "y": 1110,
+     "color": "teal",
+     "at": 2.6,
+     "suffix": " km/h",
+     "dec": 0,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Uruguay",
+     "val": 110,
+     "max": 140,
+     "y": 1270,
+     "color": "teal",
+     "at": 2.9,
+     "suffix": " km/h",
+     "dec": 0,
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "say": "¿Y en tu país, cuál es la máxima? Decime de dónde sos.",
+   "noauto": true,
+   "clip": "c224.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿CUÁNTO?",
+     "y": 640,
+     "size": 120,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

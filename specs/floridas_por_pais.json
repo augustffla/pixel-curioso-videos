@@ -1,0 +1,161 @@
+{
+ "slug": "pixel_curioso_floridas_por_pais",
+ "bg_tags": [
+  "avion",
+  "playa",
+  "skyline"
+ ],
+ "scenes": [
+  {
+   "say": "Uruguay es más grande que la Florida, el estado que inspira GTA 6.",
+   "noauto": true,
+   "clip": "c345.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "URUGUAY",
+     "y": 440,
+     "size": 150,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MÁS GRANDE",
+     "y": 610,
+     "size": 140,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "QUE FLORIDA",
+     "y": 780,
+     "size": 140,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Florida, contando el agua, ocupa el noventa y siete por ciento de Uruguay.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "FLORIDA ENTRA EN",
+     "y": 380,
+     "size": 80,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "flagfill",
+     "flag": "uy",
+     "pct": 97,
+     "label": "del tamaño de Uruguay",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "say": "¿Cuántas Floridas entran en cada país? En España, casi tres. En Chile, más de cuatro. En México, más de once. Y en Argentina, más de dieciséis.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTAS FLORIDAS?",
+     "y": 380,
+     "size": 76,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "bar",
+     "label": "España",
+     "val": 3,
+     "max": 17,
+     "y": 500,
+     "color": "teal",
+     "at": 2.4,
+     "suffix": "",
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 4,
+     "max": 17,
+     "y": 720,
+     "color": "teal",
+     "at": 3.6,
+     "suffix": "",
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "México",
+     "val": 11,
+     "max": 17,
+     "y": 940,
+     "color": "orange",
+     "at": 4.9,
+     "suffix": "",
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Argentina",
+     "val": 16,
+     "max": 17,
+     "y": 1160,
+     "color": "orange",
+     "at": 6.2,
+     "suffix": "",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "say": "¿Y en tu país, cuántas entran? Decime de dónde sos.",
+   "noauto": true,
+   "clip": "c778.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN",
+     "y": 450,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "TU PAÍS?",
+     "y": 620,
+     "size": 150,
+     "color": "orange",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 790,
+     "size": 66,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

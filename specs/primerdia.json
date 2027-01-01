@@ -1,0 +1,220 @@
+{
+ "slug": "pixel_curioso_gta6_primer_dia",
+ "bg_tags": [
+  "skyline",
+  "negocios",
+  "ciudad"
+ ],
+ "scenes": [
+  {
+   "say": "En un solo día, GTA 6 vendió tres mil setecientos noventa millones de dólares.",
+   "els": [
+    {
+     "type": "text",
+     "t": "EN UN SOLO DÍA",
+     "y": 440,
+     "size": 104,
+     "at": 0.0
+    },
+    {
+     "type": "text",
+     "t": "US$ 3.790 M",
+     "y": 600,
+     "size": 140,
+     "color": "orange",
+     "at": 0.0
+    },
+    {
+     "type": "text",
+     "t": "en ventas de GTA 6",
+     "y": 740,
+     "size": 68,
+     "font": "bold",
+     "at": 0.0
+    },
+    {
+     "type": "pop",
+     "t": "CIFRA OFICIAL",
+     "y": 920,
+     "size": 60,
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "say": "Es la cifra oficial de su primer día. Y la presentaron como el mayor estreno de entretenimiento de la historia.",
+   "els": [
+    {
+     "type": "text",
+     "t": "EL MAYOR ESTRENO",
+     "y": 460,
+     "size": 100,
+     "color": "teal",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "de entretenimiento",
+     "y": 590,
+     "size": 72,
+     "font": "bold",
+     "at": 1.6
+    },
+    {
+     "type": "text",
+     "t": "DE LA HISTORIA",
+     "y": 720,
+     "size": 110,
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "say": "Repartido en veinticuatro horas, da unos cuarenta y cuatro mil dólares por segundo. En promedio.",
+   "els": [
+    {
+     "type": "text",
+     "t": "Repartido en 24 horas",
+     "y": 440,
+     "size": 64,
+     "font": "bold",
+     "color": "dim",
+     "at": 0.1
+    },
+    {
+     "type": "count",
+     "to": 44000,
+     "prefix": "US$ ",
+     "y": 620,
+     "size": 130,
+     "color": "orange",
+     "at": 0.8,
+     "dur": 2.2
+    },
+    {
+     "type": "text",
+     "t": "POR SEGUNDO",
+     "y": 770,
+     "size": 100,
+     "at": 2.6
+    },
+    {
+     "type": "text",
+     "t": "(promedio aproximado)",
+     "y": 880,
+     "size": 50,
+     "font": "bold",
+     "color": "dim",
+     "at": 3.2
+    }
+   ]
+  },
+  {
+   "say": "¿Y GTA 5? En su primer día, en dos mil trece, había vendido un poco más de ochocientos millones.",
+   "els": [
+    {
+     "type": "text",
+     "t": "PRIMER DÍA",
+     "y": 420,
+     "size": 96,
+     "at": 0.1
+    },
+    {
+     "type": "bar",
+     "label": "GTA 5 (2013)",
+     "val": 800,
+     "max": 3800,
+     "suffix": " M",
+     "y": 560,
+     "color": "teal",
+     "at": 0.6
+    },
+    {
+     "type": "bar",
+     "label": "GTA 6 (2026)",
+     "val": 3790,
+     "max": 3800,
+     "suffix": " M",
+     "y": 760,
+     "color": "orange",
+     "at": 2.4
+    },
+    {
+     "type": "text",
+     "t": "millones de dólares",
+     "y": 980,
+     "size": 50,
+     "font": "bold",
+     "color": "dim",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "say": "O sea: GTA 6 vendió más de cuatro veces más en su primer día.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MÁS DE",
+     "y": 460,
+     "size": 100,
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "4 VECES MÁS",
+     "y": 620,
+     "size": 140,
+     "color": "orange",
+     "at": 0.6
+    },
+    {
+     "type": "text",
+     "t": "que GTA 5 en su primer día",
+     "y": 770,
+     "size": 60,
+     "font": "bold",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "say": "¿Vos lo compraste el primer día o todavía estás esperando? Contalo en los comentarios.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y VOS?",
+     "y": 460,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "¿Lo compraste el primer día",
+     "y": 620,
+     "size": 64,
+     "font": "bold",
+     "at": 0.8
+    },
+    {
+     "type": "text",
+     "t": "o todavía estás esperando?",
+     "y": 710,
+     "size": 64,
+     "font": "bold",
+     "at": 0.8
+    },
+    {
+     "type": "text",
+     "t": "Contalo en los comentarios",
+     "y": 860,
+     "size": 56,
+     "font": "bold",
+     "color": "dim",
+     "at": 1.8
+    }
+   ]
+  }
+ ]
+}

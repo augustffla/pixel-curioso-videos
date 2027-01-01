@@ -1,0 +1,4 @@
+{"bg_tags": ["playa", "agua", "ciudad"],
+ "A": {"lines": [["PELIS ESCONDIDAS", 170, "orange"]], "pills": [["CINE", "teal"], ["SERIES", "pink"]], "bottom": ["¿cuántas viste?", 100, "white"]},
+ "B": {"lines": [["10", 330, "orange"], ["PELÍCULAS", 130, "white"]], "pills": [], "bottom": ["escondidas en GTA 6", 100, "teal"]},
+ "C": {"lines": [["¿LA VISTE?", 200, "pink"], ["la #1 pasa en Miami", 100, "white"]], "pills": [], "bottom": ["adiviná cuál es", 110, "teal"]}}

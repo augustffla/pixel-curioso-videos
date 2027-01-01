@@ -1,0 +1,1653 @@
+{
+ "slug": "pixel_curioso_miami_vs_montevideo",
+ "bg_tags": [
+  "ciudad",
+  "playa",
+  "noche",
+  "skyline"
+ ],
+ "scenes": [
+  {
+   "say": "Váis Síti está inspirada en Miami. Y yo, que soy uruguayo, quise saber: ¿dónde es más caro vivir, en Miami o en Montevideo? Y el último resultado, te aviso, duele.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MIAMI",
+     "y": 230,
+     "size": 170,
+     "color": "pink",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "vs MONTEVIDEO",
+     "y": 420,
+     "size": 140,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿dónde es más caro vivir?",
+     "y": 590,
+     "size": 80,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "el último resultado duele",
+     "y": 790,
+     "at": 7.0,
+     "size": 60
+    }
+   ],
+   "min": 6.0,
+   "noauto": true,
+   "chapter": "Intro",
+   "clip": "h273.mp4"
+  },
+  {
+   "say": "Son diez rondas. En cada una te digo algo que comprás todos los días, y vos adivinás dónde sale más caro: en la Váis Síti real, o en Uruguay. Anotá cuántas acertás.",
+   "els": [
+    {
+     "type": "text",
+     "t": "10 RONDAS",
+     "y": 280,
+     "size": 150,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿MIAMI O MONTEVIDEO?",
+     "y": 460,
+     "size": 90,
+     "color": "white",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "anotá tu puntaje",
+     "y": 660,
+     "at": 6.0,
+     "size": 60
+    }
+   ],
+   "min": 5.0,
+   "noauto": true,
+   "clip": "h751.mp4"
+  },
+  {
+   "say": "Ojo: son precios aproximados, en dólares, de este año. Pueden cambiar un poco según dónde compres.",
+   "els": [
+    {
+     "type": "text",
+     "t": "PRECIOS APROXIMADOS",
+     "y": 320,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en dólares · 2026",
+     "y": 490,
+     "size": 80,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ],
+   "min": 4.5,
+   "noauto": true,
+   "clip": "h206.mp4"
+  },
+  {
+   "say": "Ronda uno. La hamburguesa.",
+   "els": [
+    {
+     "type": "text",
+     "t": "RONDA 1",
+     "y": 300,
+     "size": 150,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA HAMBURGUESA",
+     "y": 520,
+     "size": 110,
+     "color": "white",
+     "at": 0.5,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "noauto": true,
+   "chapter": "Ronda 1: La hamburguesa",
+   "clip": "h837.mp4"
+  },
+  {
+   "say": "Una Big Mac, la hamburguesa de McDonald's. ¿Dónde sale más cara: en Estados Unidos, o en Uruguay?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA BIG MAC",
+     "y": 280,
+     "size": 120,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿EE. UU. O URUGUAY?",
+     "y": 450,
+     "size": 84,
+     "color": "teal",
+     "at": 0.9,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "noauto": true,
+   "cd": true,
+   "clip": "h118.mp4"
+  },
+  {
+   "say": "En Uruguay. Según el índice Big Mac de este año, en Uruguay sale unos ocho dólares con noventa. En Estados Unidos, unos seis con veinte.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MÁS CARO EN",
+     "y": 220,
+     "size": 64,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "URUGUAY",
+     "y": 360,
+     "size": 160,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EE. UU. ≈ US$ 6,20",
+     "y": 560,
+     "size": 84,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "Uruguay ≈ US$ 8,90",
+     "y": 680,
+     "size": 84,
+     "color": "teal",
+     "at": 3.0,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5,
+   "noauto": true,
+   "clip": "h229.mp4"
+  },
+  {
+   "say": "Y no es por poco: es una de las más caras del mundo. En México sale casi lo mismo que en Estados Unidos, y en Argentina, un poco menos: unos cinco con noventa.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 1",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "DE LAS MÁS CARAS",
+     "y": 320,
+     "size": 110,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "México ≈ US$ 6,30 · Argentina ≈ US$ 5,90",
+     "y": 490,
+     "size": 76,
+     "color": "white",
+     "at": 3.0,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "del mundo",
+     "y": 680,
+     "at": 1.6,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "noauto": true,
+   "clip": "h851.mp4"
+  },
+  {
+   "say": "Ronda dos. El alquiler.",
+   "els": [
+    {
+     "type": "text",
+     "t": "RONDA 2",
+     "y": 300,
+     "size": 150,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL ALQUILER",
+     "y": 520,
+     "size": 110,
+     "color": "white",
+     "at": 0.5,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "noauto": true,
+   "chapter": "Ronda 2: El alquiler",
+   "clip": "h283.mp4"
+  },
+  {
+   "say": "Alquilar un departamento de un dormitorio, en el centro de la ciudad. ¿Dónde pagás más?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN DEPARTAMENTO",
+     "y": 280,
+     "size": 104,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿MIAMI O MONTEVIDEO?",
+     "y": 450,
+     "size": 84,
+     "color": "teal",
+     "at": 0.9,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "noauto": true,
+   "cd": true,
+   "clip": "h483.mp4"
+  },
+  {
+   "say": "En Miami, y por goleada. En el centro de Miami pagás unos dos mil cuatrocientos dólares por mes, o más. En Montevideo, unos setecientos.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MÁS CARO EN",
+     "y": 220,
+     "size": 64,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "MIAMI",
+     "y": 360,
+     "size": 160,
+     "color": "pink",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Miami ≈ US$ 2.400",
+     "y": 560,
+     "size": 84,
+     "color": "white",
+     "at": 1.6,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "Montevideo ≈ US$ 700",
+     "y": 680,
+     "size": 84,
+     "color": "teal",
+     "at": 2.6,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "por mes",
+     "y": 860,
+     "at": 4.5,
+     "size": 62
+    }
+   ],
+   "min": 5.5,
+   "noauto": true,
+   "clip": "h663.mp4"
+  },
+  {
+   "say": "O sea: con lo que pagás un mes en Miami, en Montevideo pagás más de tres meses de alquiler.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 2",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "1 MES EN MIAMI",
+     "y": 320,
+     "size": 110,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "= más de 3 meses en Montevideo",
+     "y": 490,
+     "size": 76,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "noauto": true,
+   "clip": "h661.mp4"
+  },
+  {
+   "say": "Ronda tres. La nafta.",
+   "els": [
+    {
+     "type": "text",
+     "t": "RONDA 3",
+     "y": 300,
+     "size": 150,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA NAFTA",
+     "y": 520,
+     "size": 110,
+     "color": "white",
+     "at": 0.5,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "noauto": true,
+   "chapter": "Ronda 3: La nafta",
+   "clip": "h701.mp4"
+  },
+  {
+   "say": "Un litro de nafta para el auto. ¿Dónde sale más caro llenar el tanque?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN LITRO DE NAFTA",
+     "y": 280,
+     "size": 104,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿MIAMI O MONTEVIDEO?",
+     "y": 450,
+     "size": 84,
+     "color": "teal",
+     "at": 0.9,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "noauto": true,
+   "cd": true,
+   "clip": "h474.mp4"
+  },
+  {
+   "say": "En Uruguay, y por mucho. En Florida, el litro sale menos de un dólar. En Uruguay, el litro de súper anda en ochenta y siete pesos: unos dos dólares.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MÁS CARO EN",
+     "y": 220,
+     "size": 64,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "URUGUAY",
+     "y": 360,
+     "size": 160,
+     "color": "pink",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Miami ≈ US$ 0,90",
+     "y": 560,
+     "size": 84,
+     "color": "white",
+     "at": 1.6,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "Montevideo ≈ US$ 2,10",
+     "y": 680,
+     "size": 84,
+     "color": "teal",
+     "at": 2.6,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "el litro",
+     "y": 860,
+     "at": 4.5,
+     "size": 62
+    }
+   ],
+   "min": 5.5,
+   "noauto": true,
+   "clip": "h519.mp4"
+  },
+  {
+   "say": "Más del doble. Llenar un tanque de cincuenta litros en Uruguay te sale más de cien dólares. En Florida, menos de cincuenta.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 3",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MÁS DEL DOBLE",
+     "y": 320,
+     "size": 110,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "tanque de 50 litros",
+     "y": 490,
+     "size": 76,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "Uruguay +US$ 100 · Florida -US$ 50",
+     "y": 680,
+     "at": 3.6,
+     "size": 62
+    }
+   ],
+   "min": 5.0,
+   "noauto": true,
+   "clip": "h278.mp4"
+  },
+  {
+   "say": "Ronda cuatro. La cerveza.",
+   "els": [
+    {
+     "type": "text",
+     "t": "RONDA 4",
+     "y": 300,
+     "size": 150,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LA CERVEZA",
+     "y": 520,
+     "size": 110,
+     "color": "white",
+     "at": 0.5,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "noauto": true,
+   "chapter": "Ronda 4: La cerveza",
+   "clip": "h341.mp4"
+  },
+  {
+   "say": "Una cerveza de medio litro, en un bar. ¿Miami o Montevideo?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA CERVEZA EN UN BAR",
+     "y": 280,
+     "size": 104,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿MIAMI O MONTEVIDEO?",
+     "y": 450,
+     "size": 84,
+     "color": "teal",
+     "at": 0.9,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "noauto": true,
+   "cd": true,
+   "clip": "h233.mp4"
+  },
+  {
+   "say": "En Miami. Allá te cobran unos ocho dólares. En Montevideo, menos de cinco.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 4",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MÁS CARO EN",
+     "y": 220,
+     "size": 64,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "MIAMI",
+     "y": 360,
+     "size": 160,
+     "color": "pink",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Miami ≈ US$ 8",
+     "y": 560,
+     "size": 84,
+     "color": "white",
+     "at": 1.6,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "Montevideo menos de US$ 5",
+     "y": 680,
+     "size": 84,
+     "color": "teal",
+     "at": 2.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5,
+   "noauto": true,
+   "clip": "h388.mp4"
+  },
+  {
+   "say": "Ronda cinco. Los jeans.",
+   "els": [
+    {
+     "type": "text",
+     "t": "RONDA 5",
+     "y": 300,
+     "size": 150,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LOS JEANS",
+     "y": 520,
+     "size": 110,
+     "color": "white",
+     "at": 0.5,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "noauto": true,
+   "chapter": "Ronda 5: Los jeans",
+   "clip": "h484.mp4"
+  },
+  {
+   "say": "Unos jeans de marca. ¿Dónde los pagás más caros?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNOS JEANS DE MARCA",
+     "y": 280,
+     "size": 104,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿MIAMI O MONTEVIDEO?",
+     "y": 450,
+     "size": 84,
+     "color": "teal",
+     "at": 0.9,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "noauto": true,
+   "cd": true,
+   "clip": "h214.mp4"
+  },
+  {
+   "say": "En Montevideo. Unos jeans de marca salen unos noventa dólares en Uruguay. En Miami, unos cincuenta.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MÁS CARO EN",
+     "y": 220,
+     "size": 64,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "MONTEVIDEO",
+     "y": 360,
+     "size": 160,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Miami ≈ US$ 50",
+     "y": 560,
+     "size": 84,
+     "color": "white",
+     "at": 1.6,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "Montevideo ≈ US$ 90",
+     "y": 680,
+     "size": 84,
+     "color": "teal",
+     "at": 2.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5,
+   "noauto": true,
+   "clip": "h513.mp4"
+  },
+  {
+   "say": "Casi el doble. Ahora entendés por qué la valija siempre vuelve de Miami más llena de lo que fue.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 5",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "CASI EL DOBLE",
+     "y": 320,
+     "size": 110,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "por eso la valija vuelve llena",
+     "y": 490,
+     "size": 76,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "noauto": true,
+   "clip": "h096.mp4"
+  },
+  {
+   "say": "Vamos por la mitad. ¿Cuántas llevás? Por ahora, en lo caro, Uruguay le gana a Miami tres a dos. Y lo que viene es más parejo.",
+   "els": [
+    {
+     "type": "text",
+     "t": "MITAD DEL CAMINO",
+     "y": 260,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿cuántas llevás?",
+     "y": 420,
+     "size": 84,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "URUGUAY 3 · MIAMI 2",
+     "y": 600,
+     "size": 100,
+     "color": "teal",
+     "at": 4.0,
+     "font": "black"
+    }
+   ],
+   "min": 5.0,
+   "noauto": true,
+   "clip": "h090.mp4"
+  },
+  {
+   "say": "Ronda seis. El cine.",
+   "els": [
+    {
+     "type": "text",
+     "t": "RONDA 6",
+     "y": 300,
+     "size": 150,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL CINE",
+     "y": 520,
+     "size": 110,
+     "color": "white",
+     "at": 0.5,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "noauto": true,
+   "chapter": "Ronda 6: El cine",
+   "clip": "h172.mp4"
+  },
+  {
+   "say": "Una entrada de cine, para una persona. ¿Dónde sale más?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA ENTRADA DE CINE",
+     "y": 280,
+     "size": 104,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿MIAMI O MONTEVIDEO?",
+     "y": 450,
+     "size": 84,
+     "color": "teal",
+     "at": 0.9,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "noauto": true,
+   "cd": true,
+   "clip": "h607.mp4"
+  },
+  {
+   "say": "En Miami: unos dieciocho dólares. En Montevideo, unos doce.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 6",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MÁS CARO EN",
+     "y": 220,
+     "size": 64,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "MIAMI",
+     "y": 360,
+     "size": 160,
+     "color": "pink",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Miami ≈ US$ 18",
+     "y": 560,
+     "size": 84,
+     "color": "white",
+     "at": 1.6,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "Montevideo ≈ US$ 12",
+     "y": 680,
+     "size": 84,
+     "color": "teal",
+     "at": 2.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5,
+   "noauto": true,
+   "clip": "h043.mp4"
+  },
+  {
+   "say": "Ronda siete. El refresco.",
+   "els": [
+    {
+     "type": "text",
+     "t": "RONDA 7",
+     "y": 300,
+     "size": 150,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL REFRESCO",
+     "y": 520,
+     "size": 110,
+     "color": "white",
+     "at": 0.5,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "noauto": true,
+   "chapter": "Ronda 7: El refresco",
+   "clip": "h093.mp4"
+  },
+  {
+   "say": "Una Coca-Cola de dos litros, en el supermercado. ¿Miami o Montevideo?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UNA COCA DE 2 LITROS",
+     "y": 280,
+     "size": 104,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿MIAMI O MONTEVIDEO?",
+     "y": 450,
+     "size": 84,
+     "color": "teal",
+     "at": 0.9,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "noauto": true,
+   "cd": true,
+   "clip": "h173.mp4"
+  },
+  {
+   "say": "En Montevideo: unos cuatro dólares. En Miami, unos tres con veinte. Sí: el refresco sale más caro en Uruguay.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 7",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MÁS CARO EN",
+     "y": 220,
+     "size": 64,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "MONTEVIDEO",
+     "y": 360,
+     "size": 160,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Miami ≈ US$ 3,20",
+     "y": 560,
+     "size": 84,
+     "color": "white",
+     "at": 1.6,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "Montevideo ≈ US$ 4,10",
+     "y": 680,
+     "size": 84,
+     "color": "teal",
+     "at": 2.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5,
+   "noauto": true,
+   "clip": "h610.mp4"
+  },
+  {
+   "say": "Ronda ocho. El gimnasio.",
+   "els": [
+    {
+     "type": "text",
+     "t": "RONDA 8",
+     "y": 300,
+     "size": 150,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL GIMNASIO",
+     "y": 520,
+     "size": 110,
+     "color": "white",
+     "at": 0.5,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "noauto": true,
+   "chapter": "Ronda 8: El gimnasio",
+   "clip": "h463.mp4"
+  },
+  {
+   "say": "Un mes de gimnasio. ¿Dónde pagás más?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN MES DE GIMNASIO",
+     "y": 280,
+     "size": 104,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿MIAMI O MONTEVIDEO?",
+     "y": 450,
+     "size": 84,
+     "color": "teal",
+     "at": 0.9,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "noauto": true,
+   "cd": true,
+   "clip": "h742.mp4"
+  },
+  {
+   "say": "En Miami: unos ochenta dólares por mes. En Montevideo, menos de cincuenta.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 8",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MÁS CARO EN",
+     "y": 220,
+     "size": 64,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "MIAMI",
+     "y": 360,
+     "size": 160,
+     "color": "pink",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Miami ≈ US$ 80",
+     "y": 560,
+     "size": 84,
+     "color": "white",
+     "at": 1.6,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "Montevideo menos de US$ 50",
+     "y": 680,
+     "size": 84,
+     "color": "teal",
+     "at": 2.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5,
+   "noauto": true,
+   "clip": "h806.mp4"
+  },
+  {
+   "say": "Ojo, que las dos últimas son las más difíciles. Y después viene el resultado que te prometí, el que duele.",
+   "els": [
+    {
+     "type": "text",
+     "t": "LAS MÁS DIFÍCILES",
+     "y": 300,
+     "size": 120,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "y después, el que duele",
+     "y": 470,
+     "size": 84,
+     "color": "white",
+     "at": 2.5,
+     "font": "bold"
+    }
+   ],
+   "min": 4.5,
+   "noauto": true,
+   "clip": "h275.mp4"
+  },
+  {
+   "say": "Ronda nueve. El combo.",
+   "els": [
+    {
+     "type": "text",
+     "t": "RONDA 9",
+     "y": 300,
+     "size": 150,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL COMBO",
+     "y": 520,
+     "size": 110,
+     "color": "white",
+     "at": 0.5,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "noauto": true,
+   "chapter": "Ronda 9: El combo",
+   "clip": "h521.mp4"
+  },
+  {
+   "say": "Un combo de comida rápida, con hamburguesa, papas y refresco. ¿Dónde sale más caro?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 9",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "UN COMBO DE COMIDA RÁPIDA",
+     "y": 280,
+     "size": 104,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿MIAMI O MONTEVIDEO?",
+     "y": 450,
+     "size": 84,
+     "color": "teal",
+     "at": 0.9,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "noauto": true,
+   "cd": true,
+   "clip": "h502.mp4"
+  },
+  {
+   "say": "Casi empate. Pero gana Montevideo, por poquito: unos catorce dólares y medio, contra casi catorce en Miami.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 9",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MÁS CARO EN",
+     "y": 220,
+     "size": 64,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "MONTEVIDEO",
+     "y": 360,
+     "size": 160,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Miami ≈ US$ 14",
+     "y": 560,
+     "size": 84,
+     "color": "white",
+     "at": 1.6,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "Montevideo ≈ US$ 14,50",
+     "y": 680,
+     "size": 84,
+     "color": "teal",
+     "at": 2.6,
+     "font": "bold"
+    },
+    {
+     "type": "pop",
+     "t": "por poquito",
+     "y": 860,
+     "at": 4.5,
+     "size": 62
+    }
+   ],
+   "min": 5.5,
+   "noauto": true,
+   "clip": "h555.mp4"
+  },
+  {
+   "say": "Sí: comer rápido sale más caro en Uruguay.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 9",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MÁS CARO EN URUGUAY",
+     "y": 320,
+     "size": 110,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "que en Miami, la Vice City real",
+     "y": 490,
+     "size": 76,
+     "color": "white",
+     "at": 1.5,
+     "font": "bold"
+    }
+   ],
+   "min": 5.0,
+   "noauto": true,
+   "clip": "h175.mp4"
+  },
+  {
+   "say": "Ronda diez. Las zapatillas.",
+   "els": [
+    {
+     "type": "text",
+     "t": "RONDA 10",
+     "y": 300,
+     "size": 150,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "LAS ZAPATILLAS",
+     "y": 520,
+     "size": 110,
+     "color": "white",
+     "at": 0.5,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "noauto": true,
+   "chapter": "Ronda 10: Las zapatillas",
+   "clip": "h396.mp4"
+  },
+  {
+   "say": "Y la última: unas zapatillas deportivas de marca. ¿Miami o Montevideo?",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 10",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "ZAPATILLAS DE MARCA",
+     "y": 280,
+     "size": 104,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿MIAMI O MONTEVIDEO?",
+     "y": 450,
+     "size": 84,
+     "color": "teal",
+     "at": 0.9,
+     "font": "black"
+    }
+   ],
+   "min": 4.0,
+   "noauto": true,
+   "cd": true,
+   "clip": "h237.mp4"
+  },
+  {
+   "say": "En Montevideo: unos ciento treinta dólares. En Miami, unos ciento cinco.",
+   "els": [
+    {
+     "type": "tag",
+     "t": "RONDA 10",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "t": "MÁS CARO EN",
+     "y": 220,
+     "size": 64,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "MONTEVIDEO",
+     "y": 360,
+     "size": 160,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Miami ≈ US$ 105",
+     "y": 560,
+     "size": 84,
+     "color": "white",
+     "at": 1.6,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "Montevideo ≈ US$ 130",
+     "y": 680,
+     "size": 84,
+     "color": "teal",
+     "at": 2.6,
+     "font": "bold"
+    }
+   ],
+   "min": 5.5,
+   "noauto": true,
+   "clip": "h146.mp4"
+  },
+  {
+   "say": "Resultado final: de diez cosas, seis salen más caras en Uruguay. Miami gana solo en el alquiler, la cerveza, el cine y el gimnasio.",
+   "els": [
+    {
+     "type": "text",
+     "t": "RESULTADO FINAL",
+     "y": 220,
+     "size": 110,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "URUGUAY 6",
+     "y": 400,
+     "size": 150,
+     "color": "orange",
+     "at": 1.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "MIAMI 4",
+     "y": 570,
+     "size": 130,
+     "color": "pink",
+     "at": 2.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "alquiler · cerveza · cine · gimnasio",
+     "y": 730,
+     "size": 64,
+     "color": "white",
+     "at": 4.5,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "noauto": true,
+   "chapter": "Resultado",
+   "clip": "h378.mp4"
+  },
+  {
+   "say": "Y ahora, lo que duele: el sueldo. En Miami, el sueldo promedio, ya sin impuestos, ronda los cuatro mil doscientos dólares por mes. En Montevideo, entre mil cien y mil trescientos.",
+   "els": [
+    {
+     "type": "text",
+     "t": "LO QUE DUELE",
+     "y": 220,
+     "size": 110,
+     "color": "pink",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL SUELDO",
+     "y": 380,
+     "size": 150,
+     "color": "orange",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Miami ≈ US$ 4.200",
+     "y": 560,
+     "size": 84,
+     "color": "white",
+     "at": 5.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "Montevideo ≈ US$ 1.100 a 1.300",
+     "y": 680,
+     "size": 84,
+     "color": "teal",
+     "at": 8.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "noauto": true,
+   "clip": "h791.mp4"
+  },
+  {
+   "say": "Entonces, esas zapatillas en Miami son menos del tres por ciento del sueldo. En Montevideo, el diez por ciento o más. Unas cuatro veces más de tu sueldo, por las mismas zapatillas.",
+   "els": [
+    {
+     "type": "text",
+     "t": "LAS MISMAS ZAPATILLAS",
+     "y": 220,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Miami: menos del 3 %",
+     "y": 400,
+     "size": 96,
+     "color": "pink",
+     "at": 2.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Montevideo: 10 % o más",
+     "y": 560,
+     "size": 96,
+     "color": "orange",
+     "at": 4.5,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "4 veces más de tu sueldo",
+     "y": 760,
+     "at": 8.0,
+     "size": 64
+    }
+   ],
+   "min": 6.0,
+   "noauto": true,
+   "clip": "h174.mp4"
+  },
+  {
+   "say": "¿Cuántas acertaste? De cero a tres, nunca fuiste a Miami. De cuatro a siete, vas bien. Y de ocho a diez, sos un experto en precios.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿CUÁNTAS ACERTASTE?",
+     "y": 180,
+     "size": 100,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "0 a 3 · nunca fuiste a Miami",
+     "y": 360,
+     "size": 74,
+     "color": "dim",
+     "at": 2.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "4 a 7 · vas bien",
+     "y": 480,
+     "size": 74,
+     "color": "teal",
+     "at": 4.5,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "8 a 10 · EXPERTO EN PRECIOS",
+     "y": 610,
+     "size": 96,
+     "color": "orange",
+     "at": 6.0,
+     "font": "black"
+    }
+   ],
+   "min": 6.0,
+   "noauto": true,
+   "chapter": "Tu puntaje",
+   "clip": "h273.mp4"
+  },
+  {
+   "say": "Dejá tu puntaje en los comentarios, y contame: ¿en tu país qué sale más caro que en Miami? Decime de dónde sos. Suscribite a Píxel Curioso: todos los días hay datos nuevos de GTA.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 260,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "pop",
+     "t": "DECIME DE DÓNDE SOS",
+     "y": 460,
+     "at": 2.5,
+     "size": 70
+    },
+    {
+     "type": "text",
+     "t": "PIXEL CURIOSO · suscribite",
+     "y": 650,
+     "size": 68,
+     "color": "white",
+     "at": 7.0,
+     "font": "bold"
+    }
+   ],
+   "min": 6.0,
+   "noauto": true,
+   "clip": "h751.mp4"
+  }
+ ]
+}

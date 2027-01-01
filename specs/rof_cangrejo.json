@@ -1,0 +1,132 @@
+{
+ "slug": "pixel_curioso_rof_cangrejo",
+ "bg_tags": [
+  "naturaleza",
+  "agua",
+  "nadar"
+ ],
+ "scenes": [
+  {
+   "say": "¿Real o falso? En un pantano de GTA 6 vive un cangrejo gigante.",
+   "noauto": true,
+   "clip": "c455.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 420,
+     "size": 100,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "UN CANGREJO",
+     "y": 590,
+     "size": 150,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "GIGANTE",
+     "y": 770,
+     "size": 150,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Real. Hay una cabaña en medio del pantano. Adivinás la clave de una computadora, y cuando salís, se te tira encima.",
+   "noauto": true,
+   "clip": "c465.mp4",
+   "els": [
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 400,
+     "at": 0.1,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "t": "UNA CABAÑA",
+     "y": 600,
+     "size": 110,
+     "color": "white",
+     "at": 1.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "UNA CLAVE",
+     "y": 760,
+     "size": 110,
+     "color": "teal",
+     "at": 3.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¡TE ATACA!",
+     "y": 930,
+     "size": 130,
+     "color": "orange",
+     "at": 5.2,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Después se escapa. Y en la cabaña te deja plata escondida, y un arma que no está en ningún otro lado.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "EN LA CABAÑA",
+     "a": {
+      "label": "Escondida",
+      "val": "PLATA",
+      "sub": "en la cabaña"
+     },
+     "b": {
+      "label": "Un arma",
+      "val": "ÚNICA",
+      "sub": "solo está ahí"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "¿Vos entrarías a esa cabaña? Comentá.",
+   "noauto": true,
+   "clip": "c457.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿ENTRARÍAS?",
+     "y": 520,
+     "size": 140,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentá",
+     "y": 700,
+     "size": 70,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

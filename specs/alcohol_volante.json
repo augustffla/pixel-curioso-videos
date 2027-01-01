@@ -1,0 +1,175 @@
+{
+ "slug": "pixel_curioso_alcohol_volante",
+ "bg_tags": [
+  "playa",
+  "deportivo"
+ ],
+ "scenes": [
+  {
+   "say": "La Florida de GTA 6 te deja manejar con algo de alcohol. Uruguay, no.",
+   "noauto": true,
+   "clip": "c227.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "FLORIDA: SÍ",
+     "y": 440,
+     "size": 140,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "URUGUAY: CERO",
+     "y": 620,
+     "size": 130,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "alcohol al volante",
+     "y": 790,
+     "size": 70,
+     "color": "white",
+     "at": 0.2,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "En Florida, el límite es cero coma ocho gramos por litro de sangre. En Uruguay, cero.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "ALCOHOL AL VOLANTE",
+     "a": {
+      "label": "Florida",
+      "val": "0,8",
+      "sub": "gramos por litro"
+     },
+     "b": {
+      "label": "Uruguay",
+      "val": "0",
+      "sub": "tolerancia cero"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "En España, cero coma cinco. En Chile, cero coma tres. Y en Argentina, cero en las rutas nacionales.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "LÍMITE DE ALCOHOL",
+     "y": 380,
+     "size": 70,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "bar",
+     "label": "Florida",
+     "val": 0.8,
+     "max": 0.8,
+     "y": 500,
+     "color": "orange",
+     "at": 0.0,
+     "suffix": " g/l",
+     "dec": 1,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "España",
+     "val": 0.5,
+     "max": 0.8,
+     "y": 660,
+     "color": "teal",
+     "at": 0.2,
+     "suffix": " g/l",
+     "dec": 1,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Chile",
+     "val": 0.3,
+     "max": 0.8,
+     "y": 820,
+     "color": "teal",
+     "at": 1.6,
+     "suffix": " g/l",
+     "dec": 1,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Argentina",
+     "val": 0.0,
+     "max": 0.8,
+     "y": 980,
+     "color": "teal",
+     "at": 3.0,
+     "suffix": " g/l",
+     "dec": 1,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Uruguay",
+     "val": 0.0,
+     "max": 0.8,
+     "y": 1140,
+     "color": "teal",
+     "at": 3.2,
+     "suffix": " g/l",
+     "dec": 1,
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "say": "Ojo: si tomás, no manejes. ¿Y en tu país, cuánto se permite? Decime de dónde sos.",
+   "noauto": true,
+   "clip": "c226.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿CUÁNTO?",
+     "y": 640,
+     "size": 140,
+     "color": "orange",
+     "at": 1.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

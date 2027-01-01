@@ -1,0 +1,167 @@
+{
+ "slug": "pixel_curioso_bloque_mario",
+ "bg_tags": [
+  "naturaleza",
+  "agua"
+ ],
+ "scenes": [
+  {
+   "say": "En GTA 6 hay un bloque de Mario escondido.",
+   "noauto": true,
+   "clip": "c470.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "UN BLOQUE",
+     "y": 440,
+     "size": 150,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DE MARIO",
+     "y": 620,
+     "size": 170,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "escondido en GTA 6",
+     "y": 790,
+     "size": 70,
+     "color": "white",
+     "at": 0.3,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Está arriba de unas ruinas, en un bosque al norte de Váis Síti. Y es casi invisible.",
+   "noauto": true,
+   "clip": "c482.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "UNAS RUINAS",
+     "y": 450,
+     "size": 130,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN EL BOSQUE",
+     "y": 620,
+     "size": 120,
+     "color": "teal",
+     "at": 1.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "CASI INVISIBLE",
+     "y": 790,
+     "size": 110,
+     "color": "orange",
+     "at": 3.6,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Saltás, le pegás desde abajo, y se rompe. Como en Mario.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "SALTÁS",
+     "y": 440,
+     "size": 150,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¡PUM!",
+     "y": 650,
+     "size": 220,
+     "color": "orange",
+     "at": 1.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "como en Mario",
+     "y": 860,
+     "size": 80,
+     "color": "teal",
+     "at": 2.6,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Y caen dos gorras: una con la jota, para Jason, y otra con la ele, para Lucía.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "DOS GORRAS",
+     "a": {
+      "label": "Jason",
+      "val": "J",
+      "sub": "gorra"
+     },
+     "b": {
+      "label": "Lucía",
+      "val": "L",
+      "sub": "gorra"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "¿Te animás a buscarlo? Sí o no.",
+   "noauto": true,
+   "clip": "c465.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿TE ANIMÁS",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "A BUSCARLO?",
+     "y": 640,
+     "size": 130,
+     "color": "orange",
+     "at": 0.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "sí o no",
+     "y": 800,
+     "size": 80,
+     "color": "white",
+     "at": 1.2,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

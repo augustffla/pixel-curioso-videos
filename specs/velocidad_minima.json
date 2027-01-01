@@ -1,0 +1,187 @@
+{
+ "slug": "pixel_curioso_velocidad_minima",
+ "bg_tags": [
+  "autopista",
+  "manejo"
+ ],
+ "scenes": [
+  {
+   "say": "En la Florida de GTA 6, en la autopista te multan por ir despacio.",
+   "noauto": true,
+   "one_clip": true,
+   "clip": "c230.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "TE MULTAN",
+     "y": 440,
+     "size": 160,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "POR IR LENTO",
+     "y": 620,
+     "size": 140,
+     "color": "orange",
+     "at": 0.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en la Florida de GTA 6",
+     "y": 790,
+     "size": 62,
+     "color": "white",
+     "at": 0.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Si la máxima es ciento trece por hora, no podés ir a menos de ochenta.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "versus",
+     "title": "AUTOPISTA EN FLORIDA",
+     "a": {
+      "label": "Máxima",
+      "val": "113",
+      "sub": "km/h"
+     },
+     "b": {
+      "label": "Mínima",
+      "val": "80",
+      "sub": "km/h"
+     },
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "En Argentina, la mínima en autopista es sesenta y cinco, y en España, sesenta.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "VELOCIDAD MÍNIMA",
+     "y": 380,
+     "size": 70,
+     "color": "white",
+     "at": 0.0,
+     "font": "bold"
+    },
+    {
+     "type": "bar",
+     "label": "Florida",
+     "val": 80,
+     "max": 90,
+     "y": 520,
+     "color": "orange",
+     "at": 0.0,
+     "suffix": " km/h",
+     "dec": 0,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "Argentina",
+     "val": 65,
+     "max": 90,
+     "y": 720,
+     "color": "teal",
+     "at": 0.4,
+     "suffix": " km/h",
+     "dec": 0,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "label": "España",
+     "val": 60,
+     "max": 90,
+     "y": 920,
+     "color": "teal",
+     "at": 2.2,
+     "suffix": " km/h",
+     "dec": 0,
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "say": "Y en Uruguay no hay un número: solo no podés trabar el tránsito.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "flag",
+     "codes": [
+      "uy"
+     ],
+     "at": 0.3,
+     "x": 540,
+     "y": 470,
+     "w": 240
+    },
+    {
+     "type": "text",
+     "t": "SIN NÚMERO",
+     "y": 720,
+     "size": 140,
+     "color": "orange",
+     "at": 0.9,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "no trabes el tránsito",
+     "y": 880,
+     "size": 70,
+     "color": "white",
+     "at": 2.0,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "¿Y en tu país, hay velocidad mínima? Decime de dónde sos.",
+   "noauto": true,
+   "clip": "c861.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿HAY MÍNIMA?",
+     "y": 640,
+     "size": 140,
+     "color": "orange",
+     "at": 0.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

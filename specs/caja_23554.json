@@ -1,0 +1,145 @@
+{
+ "slug": "pixel_curioso_caja_23554",
+ "bg_tags": [
+  "casas",
+  "barrio"
+ ],
+ "scenes": [
+  {
+   "say": "Anotá este número: dos, tres, cinco, cinco, cuatro. Abre una caja fuerte en GTA 6.",
+   "noauto": true,
+   "clip": "c345.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "ANOTÁ ESTO",
+     "y": 440,
+     "size": 120,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "23554",
+     "y": 640,
+     "size": 210,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ABRE UNA CAJA",
+     "y": 820,
+     "size": 110,
+     "color": "orange",
+     "at": 3.0,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Está en una casa abandonada. Para entrar, subís al techo y te tirás por un agujero.",
+   "noauto": true,
+   "clip": "c510.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "CASA",
+     "y": 450,
+     "size": 160,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "ABANDONADA",
+     "y": 620,
+     "size": 130,
+     "color": "teal",
+     "at": 0.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "se entra por el techo",
+     "y": 800,
+     "size": 70,
+     "color": "white",
+     "at": 2.6,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Y la clave está pintada arriba del baño de afuera, el que está al lado de la casa.",
+   "noauto": true,
+   "clip": "c010.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "PINTADA",
+     "y": 450,
+     "size": 150,
+     "color": "orange",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EN EL TECHO",
+     "y": 620,
+     "size": 120,
+     "color": "white",
+     "at": 0.8,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "del baño de afuera",
+     "y": 800,
+     "size": 70,
+     "color": "white",
+     "at": 2.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "¿Te acordás del número? Comentalo sin mirar.",
+   "noauto": true,
+   "clip": "c226.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿TE ACORDÁS",
+     "y": 470,
+     "size": 120,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "DEL NÚMERO?",
+     "y": 640,
+     "size": 120,
+     "color": "orange",
+     "at": 1.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentalo sin mirar",
+     "y": 800,
+     "size": 68,
+     "color": "white",
+     "at": 1.8,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

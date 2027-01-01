@@ -1,0 +1,156 @@
+{
+ "slug": "pixel_curioso_rof_mapa",
+ "bg_tags": [
+  "avion",
+  "playa",
+  "deportivo"
+ ],
+ "scenes": [
+  {
+   "say": "¿Real o falso? El mapa de papel de GTA 6 se vende aparte.",
+   "cd": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "¿REAL O FALSO?",
+     "y": 440,
+     "size": 116,
+     "color": "orange",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "EL MAPA DE GTA 6",
+     "y": 600,
+     "size": 96,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "SE PAGA APARTE",
+     "y": 740,
+     "size": 96,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    }
+   ],
+   "clip": "c225.mp4"
+  },
+  {
+   "say": "Real. GTA cinco lo traía en la caja. GTA 6, no.",
+   "els": [
+    {
+     "type": "pop",
+     "t": "REAL",
+     "y": 440,
+     "at": 0.1,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "t": "GTA 5: en la caja",
+     "y": 620,
+     "size": 76,
+     "color": "white",
+     "at": 1.0,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "GTA 6: NO",
+     "y": 740,
+     "size": 110,
+     "color": "orange",
+     "at": 2.4,
+     "font": "black"
+    }
+   ],
+   "clip": "c721.mp4"
+  },
+  {
+   "say": "Rockstar lo vende a noventa y nueve centavos de dólar.",
+   "els": [
+    {
+     "type": "text",
+     "t": "LO VENDEN A",
+     "y": 450,
+     "size": 90,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "US$ 0,99",
+     "y": 630,
+     "size": 160,
+     "color": "orange",
+     "at": 0.8,
+     "font": "black"
+    }
+   ],
+   "clip": "c855.mp4"
+  },
+  {
+   "say": "Pero en el Reino Unido, el envío sale unas siete veces más que el mapa.",
+   "els": [
+    {
+     "type": "text",
+     "t": "EL ENVÍO",
+     "y": 450,
+     "size": 110,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "×7",
+     "y": 640,
+     "size": 200,
+     "color": "orange",
+     "at": 1.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "en el Reino Unido",
+     "y": 800,
+     "size": 66,
+     "color": "dim",
+     "at": 0.6,
+     "font": "bold"
+    }
+   ],
+   "clip": "c724.mp4"
+  },
+  {
+   "say": "¿Vos lo pagarías? Comentá.",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿LO PAGARÍAS?",
+     "y": 470,
+     "size": 112,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "comentá",
+     "y": 630,
+     "size": 66,
+     "color": "white",
+     "at": 0.6,
+     "font": "bold"
+    }
+   ],
+   "clip": "c615.mp4"
+  }
+ ]
+}

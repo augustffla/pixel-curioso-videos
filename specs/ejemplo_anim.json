@@ -1,0 +1,15 @@
+{"slug": "ejemplo_animaciones", "bg_tags": ["deportivo", "skyline"],
+ "scenes": [
+  {"say": "GTA 5 vendió más copias que gente hay en Brasil.", "clip": "c223.mp4", "noauto": true,
+   "els": [{"type": "text", "t": "MÁS COPIAS", "y": 470, "size": 150, "color": "orange", "at": 0.0},
+           {"type": "text", "t": "QUE BRASIL", "y": 640, "size": 150, "at": 0.0}], "min": 3.0},
+  {"say": "Mirá: Brasil tiene unos doscientos trece millones de personas. Y GTA 5 ya pasó los doscientos treinta millones de copias.", "bg": "dark",
+   "els": [{"type": "people_vs", "a": {"label": "Brasil", "val": 213, "flag": "br"}, "b": {"label": "Copias de GTA 5", "val": 230}, "unit": 10, "suf": " M", "at": 0.2}], "min": 6.5},
+  {"say": "Pero GTA 6 arrancó más fuerte todavía: en un solo día vendió tres mil setecientos noventa millones de dólares.", "bg": "dark",
+   "els": [{"type": "text", "t": "EN UN SOLO DÍA", "y": 330, "size": 80, "font": "bold", "at": 0.1},
+           {"type": "money", "to": 3790, "pre": "US$ ", "suf": " M", "at": 1.0, "dur": 3.0}]},
+  {"say": "Posta: es más del triple de lo que hizo Avengers Endgame en su estreno.", "bg": "dark",
+   "els": [{"type": "versus", "title": "Estreno", "a": {"label": "Endgame", "val": "1.200 M", "sub": "fin de semana"}, "b": {"label": "GTA 6", "val": "3.790 M", "sub": "un día"}, "at": 0.2}]},
+  {"say": "¿Y en tu país? Decime de dónde sos.", "bg_tags": ["noche"], "noauto": true,
+   "els": [{"type": "text", "t": "¿Y EN TU PAÍS?", "y": 560, "size": 130, "color": "teal", "at": 0.1}]}
+ ]}
