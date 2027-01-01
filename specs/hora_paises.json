@@ -1,0 +1,221 @@
+{
+ "slug": "pixel_curioso_hora_paises",
+ "bg_tags": [
+  "avion",
+  "ciudad"
+ ],
+ "scenes": [
+  {
+   "say": "Colombia y Perú tienen la misma hora que la Florida de GTA 6.",
+   "noauto": true,
+   "one_clip": true,
+   "clip": "c345.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "MISMA HORA",
+     "y": 430,
+     "size": 150,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "QUE GTA 6",
+     "y": 610,
+     "size": 150,
+     "color": "orange",
+     "at": 0.15,
+     "font": "black"
+    },
+    {
+     "type": "flag",
+     "codes": [
+      "co",
+      "pe"
+     ],
+     "at": 0.6,
+     "x": 540,
+     "y": 860,
+     "w": 200
+    }
+   ]
+  },
+  {
+   "say": "Cuando en Miami son las diez de la mañana, en Bogotá y en Lima también.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "10:00",
+     "y": 470,
+     "size": 200,
+     "color": "teal",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "Florida · Colombia · Perú",
+     "y": 680,
+     "size": 64,
+     "color": "white",
+     "at": 0.8,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Pero en Uruguay, Argentina y Chile ya son las doce: dos horas más.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "flag",
+     "codes": [
+      "uy",
+      "ar"
+     ],
+     "at": 0.2,
+     "x": 540,
+     "y": 420,
+     "w": 200
+    },
+    {
+     "type": "text",
+     "t": "12:00",
+     "y": 650,
+     "size": 200,
+     "color": "orange",
+     "at": 0.9,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "+2 horas",
+     "y": 840,
+     "size": 90,
+     "color": "white",
+     "at": 2.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "(Chile, en verano)",
+     "y": 960,
+     "size": 52,
+     "color": "white",
+     "at": 2.6,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "México va para atrás: allá todavía son las nueve.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "flag",
+     "codes": [
+      "mx"
+     ],
+     "at": 0.2,
+     "x": 540,
+     "y": 430,
+     "w": 240
+    },
+    {
+     "type": "text",
+     "t": "09:00",
+     "y": 660,
+     "size": 200,
+     "color": "teal",
+     "at": 0.7,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "-1 hora",
+     "y": 850,
+     "size": 90,
+     "color": "white",
+     "at": 1.5,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "Y en España ya son las cuatro de la tarde.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "flag",
+     "codes": [
+      "es"
+     ],
+     "at": 0.2,
+     "x": 540,
+     "y": 430,
+     "w": 240
+    },
+    {
+     "type": "text",
+     "t": "16:00",
+     "y": 660,
+     "size": 200,
+     "color": "orange",
+     "at": 0.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "+6 horas",
+     "y": 850,
+     "size": 90,
+     "color": "white",
+     "at": 1.4,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "¿Cuántas horas le llevás a GTA 6 en tu país? Decime de dónde sos.",
+   "noauto": true,
+   "one_clip": true,
+   "clip": "c354.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿Y EN TU PAÍS?",
+     "y": 470,
+     "size": 130,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "¿QUÉ HORA ES?",
+     "y": 640,
+     "size": 130,
+     "color": "orange",
+     "at": 0.6,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "decime de dónde sos",
+     "y": 800,
+     "size": 66,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}

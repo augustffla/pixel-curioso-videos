@@ -924,5 +924,32 @@
   "secreto_n": 6,
   "fecha_publicacion": "2027-01-01 20:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8415052&openWithPostUuid=7858639678616389025"
+ },
+ {
+  "slug": "pixel_curioso_hora_paises",
+  "spec": "specs/hora_paises.json",
+  "gancho": "Colombia y Perú tienen la misma hora que la Florida de GTA 6.",
+  "formato": "países",
+  "fecha_publicacion": "2027-01-02 12:00",
+  "plannerUrl": "cola/2027-01-02.json",
+  "secreto_n": null
+ },
+ {
+  "slug": "pixel_curioso_teclado_vice_city",
+  "spec": "specs/teclado_vice_city.json",
+  "gancho": "En GTA 6 hay un teclado. Y toca la música del Vice City viejo.",
+  "formato": "frase sin terminar / secreto visual",
+  "fecha_publicacion": "2027-01-02 17:00",
+  "plannerUrl": "cola/2027-01-02.json",
+  "secreto_n": null
+ },
+ {
+  "slug": "pixel_curioso_vecino_animado",
+  "spec": "motor/animados/vecino/vecino.py",
+  "gancho": "En GTA 6, un vecino sabe que está en un videojuego.",
+  "formato": "animado",
+  "secreto_n": 7,
+  "fecha_publicacion": "2027-01-02 20:00",
+  "plannerUrl": "cola/2027-01-02.json"
  }
 ]

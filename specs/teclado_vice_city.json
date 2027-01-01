@@ -1,0 +1,173 @@
+{
+ "slug": "pixel_curioso_teclado_vice_city",
+ "bg_tags": [
+  "ciudad",
+  "noche"
+ ],
+ "scenes": [
+  {
+   "say": "En GTA 6 hay un teclado. Y toca la música del Vice City viejo.",
+   "noauto": true,
+   "one_clip": true,
+   "clip": "c354.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "UN TECLADO",
+     "y": 430,
+     "size": 150,
+     "color": "white",
+     "at": 0.0,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "QUE TOCA...",
+     "y": 610,
+     "size": 140,
+     "color": "orange",
+     "at": 0.15,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "la música del Vice City viejo",
+     "y": 780,
+     "size": 60,
+     "color": "white",
+     "at": 0.5,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Está en un estudio, en el garaje de una casa con cancha de básquet.",
+   "noauto": true,
+   "one_clip": true,
+   "clip": "c010.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "UN GARAJE",
+     "y": 440,
+     "size": 130,
+     "color": "teal",
+     "at": 0.2,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "con cancha de básquet",
+     "y": 600,
+     "size": 66,
+     "color": "white",
+     "at": 1.4,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "Tocás la demo, y cada vez suena otra: la del camión de los helados de GTA 3, un tema de GTA 4…",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "DEMO 1",
+     "y": 420,
+     "size": 110,
+     "color": "white",
+     "at": 0.3,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "camión de helados",
+     "y": 540,
+     "size": 64,
+     "color": "teal",
+     "at": 1.6,
+     "font": "bold"
+    },
+    {
+     "type": "text",
+     "t": "DEMO 2",
+     "y": 700,
+     "size": 110,
+     "color": "white",
+     "at": 3.4,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "un tema de GTA 4",
+     "y": 820,
+     "size": 64,
+     "color": "teal",
+     "at": 4.0,
+     "font": "bold"
+    }
+   ]
+  },
+  {
+   "say": "y la música de Vice City, la de dos mil dos.",
+   "bg": "dark",
+   "noauto": true,
+   "els": [
+    {
+     "type": "text",
+     "t": "DEMO 3",
+     "y": 440,
+     "size": 120,
+     "color": "white",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "VICE CITY",
+     "y": 620,
+     "size": 150,
+     "color": "orange",
+     "at": 0.8,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "2002",
+     "y": 800,
+     "size": 120,
+     "color": "white",
+     "at": 1.8,
+     "font": "black"
+    }
+   ]
+  },
+  {
+   "say": "¿Te acordás cómo era? Tarareala en los comentarios.",
+   "noauto": true,
+   "one_clip": true,
+   "clip": "c351.mp4",
+   "els": [
+    {
+     "type": "text",
+     "t": "¿TE ACORDÁS?",
+     "y": 470,
+     "size": 140,
+     "color": "teal",
+     "at": 0.1,
+     "font": "black"
+    },
+    {
+     "type": "text",
+     "t": "tarareala en los comentarios",
+     "y": 650,
+     "size": 62,
+     "color": "white",
+     "at": 0.9,
+     "font": "bold"
+    }
+   ]
+  }
+ ]
+}
