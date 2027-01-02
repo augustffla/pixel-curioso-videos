@@ -200,3 +200,9 @@ Pedido de Augusto: subir un video dibujado y animado de cero por día y ver cóm
 5. Programar a las 20:00 igual que los demás Shorts, con #animacion en el texto. En historial.json: `"formato": "animado"`.
 6. Si no pasa el control después de 3 rondas, NO publicarlo: poner un Short normal a las 20:00 y decirlo en el resumen.
 **Medir:** cada día comparar en aprendizajes.md los animados contra los otros Shorts (vistas, likes, comentarios, duración media ÷ largo; YouTube y TikTok por separado). El **2/1/2027** poner en el resumen un balance de los primeros 7 con recomendación: seguir, bajar a 2–3 por semana o cortar.
+
+## REGLA: NO REPETIR (2/1/2027, pedido de Augusto)
+- Antes de crear un video, revisar historial.json: no repetir un tema ya publicado, tampoco en versión animada (el mismo secreto contado otra vez cuenta como repetido).
+- Se sacaron de la cola por repetidos: vecino animado (2/1 20:00, ya salió el 20/12) y cangrejo animado (3/1, ya salió el 15/12). No volver a programarlos.
+- Metricool no se usa más para publicar ni programar.
+- Desde el 2/1 hay UNA sola tarea programada que crea, publica, responde comentarios y cambia miniaturas.
